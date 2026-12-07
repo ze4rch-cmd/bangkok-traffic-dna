@@ -1,0 +1,466 @@
+{
+  "dataset": {
+    "images_total": 61319,
+    "images_usable": 60232,
+    "cameras": 100,
+    "first": "2026-08-25 06:00:00+07:00",
+    "last": "2026-08-31 21:01:19+07:00",
+    "vehicle_detections": 652241,
+    "quality_flags": {
+      "ok": 60232,
+      "frozen": 550,
+      "blank": 504,
+      "no_signal": 33
+    }
+  },
+  "1_general": {
+    "weekday_morning_peak_hour": 7,
+    "weekday_morning_peak_density": 1.217,
+    "weekday_afternoon_peak_hour": 17,
+    "weekday_afternoon_peak_density": 1.381,
+    "weekday_quietest_day_hour": 6,
+    "weekday_quietest_density": 0.878,
+    "composition_share": {
+      "car": 0.6663,
+      "motorcycle": 0.117,
+      "bus": 0.0708,
+      "truck": 0.146
+    },
+    "busiest_cameras": [
+      {
+        "camera_id": "277",
+        "location_en": "Footbridge near Soi Rang Nam on Phayathai Road",
+        "median_vehicles": 25.0
+      },
+      {
+        "camera_id": "68",
+        "location_en": "In front of bangkokbank Worachak Branch on Worachak Road",
+        "median_vehicles": 24.0
+      },
+      {
+        "camera_id": "124",
+        "location_en": "Central barrier near the police box on Ratchadaphisek Road",
+        "median_vehicles": 22.0
+      },
+      {
+        "camera_id": "112",
+        "location_en": "near the police box on Thiam Ruam Mit Road",
+        "median_vehicles": 22.0
+      },
+      {
+        "camera_id": "11",
+        "location_en": "Traffic Lights near Soi Rajavithi  6 on Rajavithi  Road",
+        "median_vehicles": 22.0
+      }
+    ],
+    "quietest_cameras": [
+      {
+        "camera_id": "370",
+        "location_en": "Thewet Intersection",
+        "median_vehicles": 3.0
+      },
+      {
+        "camera_id": "1362",
+        "location_en": "Nakhon Chai Si Intersection",
+        "median_vehicles": 3.0
+      },
+      {
+        "camera_id": "196",
+        "location_en": "Footbridge in front of Makro on Narathiwas Road",
+        "median_vehicles": 3.0
+      },
+      {
+        "camera_id": "170",
+        "location_en": "Footbridge near  Nawati Somdet Ya Hospital on Phahon Yothin Road",
+        "median_vehicles": 2.0
+      },
+      {
+        "camera_id": "206",
+        "location_en": "Footbridge near Soi Narathiwas 20 on Narathiwas Road",
+        "median_vehicles": 1.0
+      }
+    ]
+  },
+  "2_weather": {
+    "relative_density": {
+      "matched_cells": 867,
+      "mean_dry": 1.0188,
+      "mean_rainy": 1.0035,
+      "mean_diff": -0.0153,
+      "ci95": [
+        -0.0353,
+        0.0045
+      ],
+      "wilcoxon_p": 0.17362
+    },
+    "motorcycle_ratio": {
+      "matched_cells": 866,
+      "mean_dry": 0.1098,
+      "mean_rainy": 0.1095,
+      "mean_diff": -0.0002,
+      "ci95": [
+        -0.0057,
+        0.006
+      ],
+      "wilcoxon_p": 0.23385
+    },
+    "mean_confidence": {
+      "matched_cells": 866,
+      "mean_dry": 0.3377,
+      "mean_rainy": 0.3404,
+      "mean_diff": 0.0027,
+      "ci95": [
+        -0.0011,
+        0.0064
+      ],
+      "wilcoxon_p": 0.16421
+    },
+    "by_condition": [
+      {
+        "weather_condition": "dry",
+        "images": 15587,
+        "mean_relative_density": 1.0634,
+        "motorcycle_ratio": 0.1158,
+        "mean_confidence": 0.3384
+      },
+      {
+        "weather_condition": "drizzle",
+        "images": 17005,
+        "mean_relative_density": 1.054,
+        "motorcycle_ratio": 0.1066,
+        "mean_confidence": 0.3402
+      },
+      {
+        "weather_condition": "light_rain",
+        "images": 16017,
+        "mean_relative_density": 1.022,
+        "motorcycle_ratio": 0.0974,
+        "mean_confidence": 0.3397
+      },
+      {
+        "weather_condition": "moderate_rain",
+        "images": 2836,
+        "mean_relative_density": 1.0544,
+        "motorcycle_ratio": 0.1027,
+        "mean_confidence": 0.3421
+      },
+      {
+        "weather_condition": "heavy_rain",
+        "images": 126,
+        "mean_relative_density": 1.1412,
+        "motorcycle_ratio": 0.1009,
+        "mean_confidence": 0.3163
+      }
+    ],
+    "by_period": [
+      {
+        "time_period": "early_morning",
+        "mean": -0.0389,
+        "count": 104,
+        "ci_low": -0.1004,
+        "ci_high": 0.0256
+      },
+      {
+        "time_period": "evening_rush",
+        "mean": -0.1015,
+        "count": 201,
+        "ci_low": -0.148,
+        "ci_high": -0.0533
+      },
+      {
+        "time_period": "midday",
+        "mean": 0.0022,
+        "count": 437,
+        "ci_low": -0.023,
+        "ci_high": 0.0264
+      },
+      {
+        "time_period": "morning_rush",
+        "mean": 0.0821,
+        "count": 125,
+        "ci_low": 0.0309,
+        "ci_high": 0.1328
+      }
+    ],
+    "hour_share_by_condition": {
+      "dry": 0.351,
+      "drizzle": 0.331,
+      "light_rain": 0.262,
+      "moderate_rain": 0.054,
+      "heavy_rain": 0.003
+    }
+  },
+  "3_day_of_week": {
+    "by_day": [
+      {
+        "day_of_week": "Monday",
+        "mean_relative_density": 1.0923,
+        "mean_vehicles": 11.9652,
+        "motorcycle_ratio": 0.1144,
+        "images": 7093,
+        "cameras": 100,
+        "rainy_share": 0.753
+      },
+      {
+        "day_of_week": "Tuesday",
+        "mean_relative_density": 1.1269,
+        "mean_vehicles": 12.3177,
+        "motorcycle_ratio": 0.109,
+        "images": 7060,
+        "cameras": 100,
+        "rainy_share": 0.2494
+      },
+      {
+        "day_of_week": "Wednesday",
+        "mean_relative_density": 1.1691,
+        "mean_vehicles": 12.8238,
+        "motorcycle_ratio": 0.1187,
+        "images": 6946,
+        "cameras": 100,
+        "rainy_share": 0.159
+      },
+      {
+        "day_of_week": "Thursday",
+        "mean_relative_density": 1.1097,
+        "mean_vehicles": 12.1701,
+        "motorcycle_ratio": 0.117,
+        "images": 5998,
+        "cameras": 100,
+        "rainy_share": 0.6104
+      },
+      {
+        "day_of_week": "Friday",
+        "mean_relative_density": 1.1991,
+        "mean_vehicles": 12.8386,
+        "motorcycle_ratio": 0.116,
+        "images": 6976,
+        "cameras": 100,
+        "rainy_share": 0.7219
+      },
+      {
+        "day_of_week": "Saturday",
+        "mean_relative_density": 0.9433,
+        "mean_vehicles": 10.8263,
+        "motorcycle_ratio": 0.0878,
+        "images": 7005,
+        "cameras": 100,
+        "rainy_share": 1.0
+      },
+      {
+        "day_of_week": "Sunday",
+        "mean_relative_density": 0.8573,
+        "mean_vehicles": 9.7214,
+        "motorcycle_ratio": 0.0864,
+        "images": 7046,
+        "cameras": 100,
+        "rainy_share": 0.449
+      }
+    ],
+    "busiest_day": "Friday",
+    "quietest_day": "Sunday",
+    "median_camera_weekend_ratio": 0.831,
+    "cameras_busier_on_weekend": 6,
+    "cameras_compared": 100,
+    "weekend_vs_weekday_wilcoxon_p": 0.0,
+    "usable_images_by_day": {
+      "Monday": 8918,
+      "Tuesday": 8828,
+      "Wednesday": 8723,
+      "Thursday": 7236,
+      "Friday": 8809,
+      "Saturday": 8833,
+      "Sunday": 8885
+    }
+  },
+  "4_holidays": {
+    "window": [
+      "2026-08-25",
+      "2026-08-31"
+    ],
+    "holidays_in_window": 0,
+    "nearest_before": [
+      {
+        "date": "2026-08-12",
+        "holiday_name": "H.M. Queen Mother's Birthday"
+      }
+    ],
+    "nearest_after": [
+      {
+        "date": "2026-10-13",
+        "holiday_name": "The Passing of King Bhumibol"
+      }
+    ],
+    "images_on_holidays": 0
+  },
+  "5_infrastructure": {
+    "significant_differences_p_lt_0.05": [
+      {
+        "category": "mall",
+        "metric": "morning_peak_ratio",
+        "cameras_near": 46,
+        "cameras_not_near": 54,
+        "median_near": 0.966,
+        "median_not_near": 1.092,
+        "difference": -0.126,
+        "mann_whitney_p": 0.0062
+      },
+      {
+        "category": "school",
+        "metric": "motorcycle_share",
+        "cameras_near": 66,
+        "cameras_not_near": 34,
+        "median_near": 0.0783,
+        "median_not_near": 0.0341,
+        "difference": 0.0442,
+        "mann_whitney_p": 0.0089
+      },
+      {
+        "category": "market",
+        "metric": "weekend_ratio",
+        "cameras_near": 57,
+        "cameras_not_near": 43,
+        "median_near": 0.8541,
+        "median_not_near": 0.7763,
+        "difference": 0.0778,
+        "mann_whitney_p": 0.0166
+      },
+      {
+        "category": "nightlife",
+        "metric": "morning_peak_ratio",
+        "cameras_near": 53,
+        "cameras_not_near": 47,
+        "median_near": 0.9861,
+        "median_not_near": 1.0755,
+        "difference": -0.0894,
+        "mann_whitney_p": 0.0175
+      },
+      {
+        "category": "school",
+        "metric": "heavy_share",
+        "cameras_near": 66,
+        "cameras_not_near": 34,
+        "median_near": 0.1897,
+        "median_not_near": 0.254,
+        "difference": -0.0643,
+        "mann_whitney_p": 0.0327
+      }
+    ],
+    "tests_run": 48
+  },
+  "combined": {
+    "rain_effect_by_category": [
+      {
+        "category": "school",
+        "matched_cells": 555,
+        "rain_effect": -0.0334,
+        "ci_low": -0.0588,
+        "ci_high": -0.0091
+      },
+      {
+        "category": "university",
+        "matched_cells": 256,
+        "rain_effect": -0.0373,
+        "ci_low": -0.0734,
+        "ci_high": -0.0016
+      },
+      {
+        "category": "mall",
+        "matched_cells": 397,
+        "rain_effect": -0.0228,
+        "ci_low": -0.0525,
+        "ci_high": 0.0065
+      },
+      {
+        "category": "office",
+        "matched_cells": 782,
+        "rain_effect": -0.0122,
+        "ci_low": -0.0343,
+        "ci_high": 0.0087
+      },
+      {
+        "category": "hospital",
+        "matched_cells": 233,
+        "rain_effect": -0.0336,
+        "ci_low": -0.0685,
+        "ci_high": 0.0018
+      },
+      {
+        "category": "station",
+        "matched_cells": 535,
+        "rain_effect": -0.0209,
+        "ci_low": -0.05,
+        "ci_high": 0.0068
+      },
+      {
+        "category": "market",
+        "matched_cells": 489,
+        "rain_effect": -0.0312,
+        "ci_low": -0.0592,
+        "ci_high": -0.0039
+      },
+      {
+        "category": "nightlife",
+        "matched_cells": 453,
+        "rain_effect": -0.0095,
+        "ci_low": -0.0378,
+        "ci_high": 0.0186
+      }
+    ]
+  },
+  "clusters": {
+    "clusters": {
+      "Daytime plateau": 44,
+      "Morning rush": 25,
+      "Busy into the night": 20,
+      "Sharp evening rush": 6
+    }
+  },
+  "robustness": {
+    "by_threshold": [
+      {
+        "counts": "primary (0.07)",
+        "rain_effect": -0.0153,
+        "rain_ci95": [
+          -0.0353,
+          0.0045
+        ],
+        "median_weekend_ratio": 0.831,
+        "weekday_peak_hour": 17,
+        "weekday_morning_peak_hour": 7
+      },
+      {
+        "counts": "threshold 0.05",
+        "rain_effect": -0.0184,
+        "rain_ci95": [
+          -0.0382,
+          0.0009
+        ],
+        "median_weekend_ratio": 0.831,
+        "weekday_peak_hour": 17,
+        "weekday_morning_peak_hour": 7
+      },
+      {
+        "counts": "threshold 0.10",
+        "rain_effect": -0.0176,
+        "rain_ci95": [
+          -0.0389,
+          0.0039
+        ],
+        "median_weekend_ratio": 0.829,
+        "weekday_peak_hour": 17,
+        "weekday_morning_peak_hour": 7
+      },
+      {
+        "counts": "threshold 0.25",
+        "rain_effect": -0.0087,
+        "rain_ci95": [
+          -0.0313,
+          0.0151
+        ],
+        "median_weekend_ratio": 0.828,
+        "weekday_peak_hour": 17,
+        "weekday_morning_peak_hour": 7
+      }
+    ]
+  }
+}

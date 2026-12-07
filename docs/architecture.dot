@@ -1,0 +1,22 @@
+digraph G {
+  rankdir=LR; bgcolor="white"; pad=0.3; nodesep=0.35; ranksep=0.55;
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, color="#C9D3DA", penwidth=1.2, margin="0.18,0.08"];
+  edge [color="#8A99A6", penwidth=1.3, arrowsize=0.7];
+  subgraph cluster_src { label="Sources"; fontname="Helvetica-Bold"; fontsize=13; color="#D5DDE3"; style="rounded";
+    zip [label="BMA CCTV images\n61,319 · 100 cameras\n(course Google Drive)", fillcolor="#E6F2F3"];
+    meta [label="cctv_info.csv\ncamera coordinates", fillcolor="#E6F2F3"];
+    om [label="Open-Meteo API\nhourly weather", fillcolor="#FDF0DC"];
+    hol [label="officeholidays.com\nscraped · BeautifulSoup", fillcolor="#FDF0DC"];
+    osm [label="OpenStreetMap\nOverpass API · 3,574 POIs", fillcolor="#FDF0DC"]; }
+  subgraph cluster_de { label="1 · Data engineering"; fontname="Helvetica-Bold"; fontsize=13; color="#D5DDE3"; style="rounded";
+    ext [label="Extract & rename\nmanifest", fillcolor="white"];
+    ins [label="Quality inspection\nblank · frozen · no-signal\nbrightness · blur", fillcolor="white"];
+    yolo [label="YOLO11s vehicle counts\nresumable · validated", fillcolor="white"];
+    build [label="Clean · merge · features\ncamera-normalised density", fillcolor="white"]; }
+  subgraph cluster_ds { label="2 · Data science"; fontname="Helvetica-Bold"; fontsize=13; color="#D5DDE3"; style="rounded";
+    ana [label="Matched comparisons\nstatistical tests · k-means\nrobustness checks", fillcolor="white"]; }
+  dash [label="3 · Streamlit dashboard\n8 pages · global filters", fillcolor="#0E7C86", fontcolor="white", color="#0E7C86"];
+  ins2 [label="4 · Insights\n& applications", fillcolor="#14212B", fontcolor="white", color="#14212B"];
+  zip -> ext -> ins -> yolo -> build; meta -> build; om -> build; hol -> build; osm -> build;
+  build -> ana -> dash -> ins2;
+}

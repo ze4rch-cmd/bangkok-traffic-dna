@@ -1,0 +1,2039 @@
+﻿camera_id,osm_type,osm_id,category,display_name,distance_m
+915,node,674670334,station,Wongwian Yai,242.0
+915,node,7856667647,hospital,Mittraphap Hospital,351.0
+915,node,12620703437,station,Wongwian Yai,232.0
+915,node,13769723011,office,"Thai Top Seo Co., Ltd.",418.0
+915,way,267939923,mall,Platform Wongwian yai,298.0
+915,way,352102197,market,ตลาดสดวงเวียนใหญ่,237.0
+915,way,1271219126,mall,อาคารเอ็มเพลส,177.0
+915,way,1271219610,mall,(unnamed),185.0
+137,node,5375855222,nightlife,play yard,387.0
+137,node,14159288240,office,ProPlugin Headquarters,302.0
+219,node,280239009,station,Huai Khwang,363.0
+219,node,3724152155,market,Kiat Thongchai Market,420.0
+219,node,3724152156,university,Phra Nakhon Polytechnic College,482.0
+219,node,4788162521,nightlife,Oxa Pub & Restaurant,62.0
+219,node,5356835821,nightlife,Board Game bar,50.0
+219,way,164044181,office,Thai Volunteer Service Building,312.0
+219,way,331795173,nightlife,Mansion 7 Night Alive,84.0
+219,way,366712932,school,Kunnatee Rutharam Wittayakhom School,147.0
+219,way,366712982,hospital,Saint Carlos Hospital,361.0
+219,way,369335004,office,(unnamed),402.0
+169,node,14209258446,office,President's Office,344.0
+169,way,986219907,university,College of Industrial Technology,271.0
+169,way,1411867269,office,Vanachai Group Public Company Limited,105.0
+169,way,1411867293,school,Wat Pracha Sattha Tham School,156.0
+169,way,1433798307,school,โรงเรียนวัดมัชฌันติการาม,382.0
+332,way,348423325,office,(unnamed),427.0
+332,way,1410828282,school,โรงเรียนอักษรเจริญ,301.0
+332,way,1410828294,school,Ampawan Suksa School,270.0
+332,way,1423221494,school,โรงเรียนสุโขทัย,351.0
+332,way,1423232717,market,Ratchawat Market,242.0
+332,way,1423232721,office,Excise Deparment,455.0
+332,way,1423249269,school,Setsatian School for the Deaf,281.0
+332,way,1423249270,school,Ratchawat Wittaya School,324.0
+542,node,9774392455,nightlife,The Crimson,277.0
+542,node,10581612348,school,Royal Symphony Music,339.0
+542,node,13997018402,nightlife,La Casa del Habano Sindhorn Kempinski,293.0
+542,node,14093820043,office,Ion Energy Company Limited,346.0
+542,way,27276459,school,Suan Lumpinee School,367.0
+542,way,31973200,office,Thai Red Cross AIDS Research Centre,452.0
+542,way,157522273,office,The Millennia Tower,469.0
+542,way,243729035,office,"Embassy of USA, Rajdamri Compound",410.0
+542,way,321074221,office,(unnamed),148.0
+542,way,331967741,office,(unnamed),362.0
+542,way,331967763,office,"Bangkok Cable Co., Ltd.",343.0
+542,way,332655867,office,The Embassy of the United States of America,480.0
+542,way,740132846,office,Lumphini Park Office,257.0
+542,way,1104891325,office,"Probike Co., Ltd.",224.0
+542,way,1193692161,mall,Velaa Sindhorn Village,319.0
+542,way,1220061838,office,(unnamed),351.0
+542,way,1220099090,office,Travex Travel Agency,162.0
+542,way,1220099093,office,The Bangkok Residence,169.0
+542,way,1225166488,school,ศูนย์ฝึกอาชีพสวนลุมพินี,128.0
+136,node,5375855222,nightlife,play yard,384.0
+136,node,14159288240,office,ProPlugin Headquarters,287.0
+1103,node,340133002,station,Talat Phlu,302.0
+1103,node,2093901408,station,Ratchaphruek,31.0
+1103,node,2094758892,school,โรงเรียนกันตทาราราม (สืบ-ลูกจันทร์ จึงประไพ),247.0
+1103,node,7688192009,hospital,Ratchada-Tha Phra Hospital,239.0
+1103,node,9734731001,office,"Numplus Co., Ltd.",167.0
+1103,way,30754265,mall,The Mall Lifestore Tha Phra,252.0
+1103,way,1300141347,market,ตลาด BTS ตลาดพลู,328.0
+32,node,13730281933,station,Naowachamnian,196.0
+32,way,139362149,school,โรงเรียนประถมสาธิตมหาวิทยาลัยราชภัฏบ้านสมเด็จเจ้าพระยา,469.0
+32,way,1569163816,school,โรงเรียนฤทธิณรงค์รอน,418.0
+32,relation,18567053,school,โรงเรียนวัดเวฬุราชิณ,172.0
+26,node,5881066285,nightlife,Attitude Cocktail Bar,371.0
+26,node,12442803775,office,Thai Smile Bus Company Limited,249.0
+26,node,12442803776,station,Siam Charoen Nakhon Pier,256.0
+26,node,13127480419,office,"Green Innovation & Maintenance Co.,Ltd",231.0
+26,way,157718389,mall,Riverside Plaza,378.0
+26,way,1284561807,school,Wat Bang Nam Chon School,290.0
+413,node,1618710941,nightlife,(unnamed),105.0
+413,node,2405894770,nightlife,Tak Sura,347.0
+413,node,4508724195,nightlife,Phra Nakorn Bar,398.0
+413,node,5291890521,nightlife,(unnamed),411.0
+413,node,6255804090,nightlife,Swing Bar,408.0
+413,node,7557965685,office,สภาหอการค้าแห่งประเทศไทย,444.0
+413,node,12651721701,market,Food market,306.0
+413,node,12915497488,market,Trok Mor Morning Market,408.0
+413,node,13333712281,office,"Damrongthan Justice Provision Center, Ministry of Interior",250.0
+413,node,13333712298,office,Anti-Corruption Center,346.0
+413,node,14074973753,office,ห้างหุ้นส่วนจำกัด นิวนอร์มอล ทราเวล แอนด์ ทัวร์,151.0
+413,way,88336374,school,"Phrapariyatthamma School, Ho Tissathevaphithan",497.0
+413,way,127290886,office,กรมพระธรรมนูญ,406.0
+413,way,234366082,office,มูลนิธิ 14 ตุลา,405.0
+413,way,490320289,market,Lang Wat Ratchanatda Community Flea Market,406.0
+413,way,1004865014,market,San Chao Pho Suea Lottery Market,100.0
+413,way,1013619860,office,Aksorn Charoen Tat A.C.T. (25) Company Limited,41.0
+413,way,1013619863,office,Aksorn Education Public Company Limited,40.0
+413,way,1191874033,hospital,The Red Cross Health Station 2,192.0
+413,way,1194923900,office,Wat Suthat Thepwararam Office,426.0
+413,way,1194923981,office,Attharama Rachanusorn Foundation,480.0
+413,way,1230259743,market,ตลาดนัดหลังศาลากลางฯ,404.0
+413,way,1453912733,office,บริษัท เจ.เค.ที. โอโตพาร์ท จำกัด,200.0
+413,way,1455533939,office,รัตนคดีทนายความ,146.0
+413,way,1455534779,office,สำนักงานกู้ศักดิ์และเพื่อนทนายความ,116.0
+413,way,1456678129,office,The Vighanesa Foundation,143.0
+413,way,1458114882,office,Chayapat Law Office,132.0
+413,way,1466731011,office,ป.วิศวะกร,412.0
+413,way,1485586113,office,Sri Muang Thai Company Limited,273.0
+413,way,1505611621,school,Wat Mahannapharam School,128.0
+413,way,1506652029,office,V.P.B. Commercial Company Limited,113.0
+413,way,1506652033,office,Great Wall Tours,84.0
+413,way,1528447793,office,บริษัท ไทยประสิทธิ์แมชชีนเนอรี่ จำกัด,156.0
+413,way,1530330202,office,Ak & A Legal Consultant Company Limited,259.0
+413,way,1536896615,office,Samark & Friend Consult Law,155.0
+413,way,1536898440,office,Chongsuphap Company Limited,150.0
+413,way,1547609984,office,Rakteh,189.0
+413,way,1547610209,office,Surawut Law Office And Friends,220.0
+413,way,1547612264,office,Inter Digital System Company Limited,176.0
+413,way,1547612266,office,สำนักงาน คำนวณ ชโลปถัมภ์ ทนายความ,185.0
+413,way,1562718220,university,Pranakorn Technological College,218.0
+413,way,1567928060,office,สำนักกฎหมายมารุต-รุจิระ บุนนาค,282.0
+413,way,1569468059,school,Benjamarachalai School,488.0
+413,relation,1307599,office,Ministry of Interior,312.0
+413,relation,1723757,office,Office of the Attorney General,404.0
+413,relation,2380281,office,Bangkok City Hall,369.0
+413,relation,21191016,office,Meelyn Company Limited,251.0
+206,node,3096831601,market,Homegate Real Estate Co. Ltd.,492.0
+206,node,5073216522,office,RTB Tech,237.0
+206,node,12848306159,station,Thanon Chan,111.0
+206,way,209472402,office,TPI Building,278.0
+206,way,1228943832,school,Thaweewattana School,327.0
+206,way,1228943833,school,Saint Joseph Yannawa School,320.0
+206,way,1419580121,office,Thai Jain Association,483.0
+1361,node,4346775770,nightlife,Snooze Coffee House,390.0
+1361,node,4532243704,market,Na Krung Thewes,265.0
+1361,node,4939488208,nightlife,Jools Bar,460.0
+1361,node,5291373513,office,มูลนิธิกฤตานุสรณ์,353.0
+1361,node,6287460721,school,โรงเรียนวัดใหม่อมตรส,428.0
+1361,node,11575695731,market,(unnamed),128.0
+1361,node,11575740659,market,(unnamed),259.0
+1361,node,11575743173,market,(unnamed),13.0
+1361,node,12620703194,station,Bang Khun Phrom,353.0
+1361,way,176820821,office,Privy Purse Bureau,379.0
+1361,way,295662373,office,Cooperatives Promotion Department,226.0
+1361,way,347551556,university,Rajamangala University of Technology Phra Nakhon Thewet Campus,281.0
+1361,way,347551562,office,Seameo Spafa,400.0
+1361,way,347980907,office,Bank of Thailand (Head Office),242.0
+1361,way,348357820,office,(unnamed),354.0
+1361,way,354927429,office,"Foundation of King Rama Nine, The Great",415.0
+1361,way,364953206,market,(unnamed),301.0
+1361,way,533087868,office,Bangkok Phetcharat (1957) Company Limited,438.0
+1361,way,533087885,school,Satri Woranat School,243.0
+1361,way,533597559,office,Phradabos Foundation,447.0
+1361,way,542888862,office,สมาคมชาวจันทบุรี,479.0
+1361,way,542888868,office,(unnamed),479.0
+1361,way,542892109,office,National Olympic Committee of Thailand,460.0
+1361,way,542892717,office,มูลนิธิโอลิมปิคแห่งประเทศไทย,446.0
+1361,way,542917851,office,"P.P, House",386.0
+1361,way,544469857,office,Sufficiency School Centre,451.0
+1361,way,544524375,office,(unnamed),377.0
+1361,way,544534271,office,(unnamed),366.0
+1361,way,550393274,office,P.S. Accounting Office Company Limited,230.0
+1361,way,550400494,office,(unnamed),291.0
+1361,way,566946975,office,Fine Arts Department,427.0
+1361,way,583681543,office,Krung Kasem Limited Partnership,156.0
+1361,way,1574419602,university,Rajamangala University of Technology Phra Nakhon Chotivet Campus,407.0
+126,node,280240577,station,Lat Phrao,471.0
+126,node,5159221826,office,"Tech to Bot Co., Ltd.",359.0
+126,node,8717933838,station,Lat Phrao,343.0
+126,way,1532727114,office,Office of the Judiciary,254.0
+126,relation,21034588,office,Judicial Training Institute,133.0
+1070,way,121199872,university,(unnamed),464.0
+1070,way,547651196,office,Sun tower,192.0
+1070,way,1422844699,university,มหาวิทยาลัยเซนต์จอห์น,474.0
+301,node,7054343386,nightlife,baan Bangkok local craft beer,327.0
+301,node,12620679797,station,National Library,417.0
+301,way,347551555,office,National Library,483.0
+301,way,347571185,university,Suan Sunandha Rajabhat University,380.0
+301,way,354927427,office,Suankularb Wittayalai Alumni Association,364.0
+301,way,354927429,office,"Foundation of King Rama Nine, The Great",494.0
+301,way,354932007,office,Department of Disaster Prevention and Mitigation,69.0
+301,way,531187841,office,Musical Association of Thailand,392.0
+301,way,533597559,office,Phradabos Foundation,434.0
+301,way,542888862,office,สมาคมชาวจันทบุรี,385.0
+301,way,542888868,office,(unnamed),388.0
+301,way,542892109,office,National Olympic Committee of Thailand,384.0
+301,way,542892717,office,มูลนิธิโอลิมปิคแห่งประเทศไทย,407.0
+301,way,542913133,office,Porn Prom Metal Public Company Limited,382.0
+301,way,542917851,office,"P.P, House",459.0
+301,way,544469857,office,Sufficiency School Centre,424.0
+301,way,544524375,office,(unnamed),459.0
+301,way,548357181,office,Solar PPM Company Limited,429.0
+301,way,552021994,office,Office of the Council of State,401.0
+301,way,1414104713,school,โรงเรียนสาธิตมหาวิทยาลัยราชภัฏสวนสุนันทา,254.0
+301,way,1414218662,office,กรมส่งเสริมการปกครองท้องถิ่น,139.0
+301,way,1414218665,office,สำนักงานกองทุนบำเหน็จบำนาญข้าราชการส่วนท้องถิ่น,139.0
+301,way,1418247699,office,มูลนิธิรัฐบุรุษ พลเอก เปรม ติณสูลานนท์,197.0
+301,relation,19401911,school,Rachawinit School,147.0
+301,relation,20002563,office,Metropolitan Police Bureau,428.0
+158,node,6398546485,office,(unnamed),346.0
+158,node,12506868973,school,โรงเรียนวัดราชวรินทร์,454.0
+158,way,337821776,school,รร.เกื้อวิทยา,152.0
+158,way,339387954,school,รร.อนุบาลสุวาวรรณ,112.0
+158,way,1350382295,school,Matthayom Wat Suttharam School,387.0
+1195,node,5881066285,nightlife,Attitude Cocktail Bar,341.0
+1195,node,12442803775,office,Thai Smile Bus Company Limited,238.0
+1195,node,12442803776,station,Siam Charoen Nakhon Pier,261.0
+1195,node,13127480419,office,"Green Innovation & Maintenance Co.,Ltd",222.0
+1195,way,157718389,mall,Riverside Plaza,347.0
+1195,way,1284561807,school,Wat Bang Nam Chon School,262.0
+70,node,4346775770,nightlife,Snooze Coffee House,398.0
+70,node,4532243704,market,Na Krung Thewes,255.0
+70,node,4939488208,nightlife,Jools Bar,467.0
+70,node,5291373513,office,มูลนิธิกฤตานุสรณ์,344.0
+70,node,6287460721,school,โรงเรียนวัดใหม่อมตรส,433.0
+70,node,11575695731,market,(unnamed),120.0
+70,node,11575740659,market,(unnamed),251.0
+70,node,11575743173,market,(unnamed),2.0
+70,node,12620703194,station,Bang Khun Phrom,361.0
+70,way,176820821,office,Privy Purse Bureau,368.0
+70,way,295662373,office,Cooperatives Promotion Department,230.0
+70,way,347551555,office,National Library,496.0
+70,way,347551556,university,Rajamangala University of Technology Phra Nakhon Thewet Campus,275.0
+70,way,347551562,office,Seameo Spafa,396.0
+70,way,347980907,office,Bank of Thailand (Head Office),252.0
+70,way,348357820,office,(unnamed),343.0
+70,way,354927429,office,"Foundation of King Rama Nine, The Great",408.0
+70,way,364953206,market,(unnamed),301.0
+70,way,533087868,office,Bangkok Phetcharat (1957) Company Limited,430.0
+70,way,533087885,school,Satri Woranat School,235.0
+70,way,533597559,office,Phradabos Foundation,439.0
+70,way,542888862,office,สมาคมชาวจันทบุรี,468.0
+70,way,542888868,office,(unnamed),469.0
+70,way,542892109,office,National Olympic Committee of Thailand,449.0
+70,way,542892717,office,มูลนิธิโอลิมปิคแห่งประเทศไทย,435.0
+70,way,542917851,office,"P.P, House",377.0
+70,way,544469857,office,Sufficiency School Centre,440.0
+70,way,544524375,office,(unnamed),367.0
+70,way,544534271,office,(unnamed),355.0
+70,way,550393274,office,P.S. Accounting Office Company Limited,220.0
+70,way,550400494,office,(unnamed),280.0
+70,way,566946975,office,Fine Arts Department,422.0
+70,way,583681543,office,Krung Kasem Limited Partnership,145.0
+70,way,1574419602,university,Rajamangala University of Technology Phra Nakhon Chotivet Campus,406.0
+224,node,4968634821,office,Faculty of Science,460.0
+224,node,4968683222,office,Alternative Medical College,474.0
+224,node,4968683223,office,อาคารสำนักงานอธิการบดี,432.0
+224,node,4969552121,hospital,สถานพยาบาลแพทย์แผนจีน มหาวิทยาลัยราชภัฏจันทรเกษม,416.0
+224,node,7085956959,office,อาคารมหาจักรีสิรินธร,350.0
+224,way,1532727114,office,Office of the Judiciary,392.0
+224,relation,21034588,office,Judicial Training Institute,488.0
+1408,node,280240574,station,Thailand Cultural Centre,497.0
+1408,node,3718445437,nightlife,Mustache Bar,496.0
+1408,node,10750002883,market,The Street Ratchada Night Market,103.0
+1408,node,13313361897,office,Minimice Group,52.0
+1408,way,25972563,mall,The Street Ratchada,175.0
+1408,way,274287223,school,Triam Udom Suksa Pattanakarn Ratchada School,422.0
+1408,way,1331925616,market,Jodd Fairs Ratchada,282.0
+1408,way,1331936539,office,Department of Cultural Promotion,258.0
+1408,way,1366433675,office,สำนักภาพยนต์และวิดิทัศน์,439.0
+603,node,257066790,station,Chong Nonsi,305.0
+603,node,447589951,office,Esri Thailand,453.0
+603,node,1932279682,nightlife,Woodball,333.0
+603,node,2156104165,market,Patpong Night Market,500.0
+603,node,3083236049,nightlife,Scarlett Wine Bar and Restaurant,235.0
+603,node,3399588652,office,Embassy of Greece,480.0
+603,node,4417875906,nightlife,Patpong show,381.0
+603,node,4541935392,nightlife,Revolucion Cocktailbar,436.0
+603,node,4783766643,nightlife,The Sun Tawan Club,391.0
+603,node,5219745322,nightlife,The Pintsman,376.0
+603,node,5303210927,nightlife,Whiteline,341.0
+603,node,5372329542,nightlife,Cloud9,271.0
+603,node,5607479421,office,AIA,385.0
+603,node,5626526522,nightlife,Golden Cock 2pm on,301.0
+603,node,5636863421,nightlife,(unnamed),327.0
+603,node,5774022453,nightlife,Meet Armand!,269.0
+603,node,5953220686,office,Embassy of Kuwait,441.0
+603,node,6032448685,nightlife,Alter Hours,338.0
+603,node,6312495435,office,Embassy of Belgium,433.0
+603,node,6909643686,nightlife,The Club at Koi,470.0
+603,node,8940321017,office,Thai Elite,474.0
+603,node,9821060917,nightlife,Old Other Place,300.0
+603,node,11012982042,nightlife,Super A,311.0
+603,node,11015243216,office,"PPN Natural Co., Ltd.",399.0
+603,node,11017166668,nightlife,New Twilight Man Club,239.0
+603,node,11017166687,nightlife,Golden Cock,259.0
+603,node,11047811376,nightlife,(unnamed),179.0
+603,node,11047824232,office,สยามเฟล็กซ์แพ็ค,227.0
+603,node,11047849319,office,Bangkok Employment Office 1,285.0
+603,node,11047849343,office,"S.P.S. Gems-Jewelry Co., Ltd.",194.0
+603,node,11048950453,office,Pioneer,297.0
+603,node,11070822043,nightlife,Om’s Living Room,405.0
+603,node,11080260523,office,Thai Witsawakij Limited Partnership,272.0
+603,node,11107400152,office,ARLO Co. Ltd.,218.0
+603,node,11107400153,office,K Johnny Limited Partnership,197.0
+603,node,11107400158,office,Wisma Forwarding Limited,227.0
+603,node,11107483210,office,World Surprise Travel,257.0
+603,node,11107483261,office,"Visal & Associates Law Co., Ltd.",274.0
+603,node,11107483277,office,"Lau Brothers International Co., Ltd",268.0
+603,node,11107483278,office,"United Surveyor & Adjusters Co., Ltd.",263.0
+603,node,11107483310,office,Bangkok Union Insurance Public Company Limited,313.0
+603,node,11107483316,office,ST. Deluxe Tour,327.0
+603,node,11107483330,office,"Central Development Co., Ltd.",305.0
+603,node,11141830366,office,บริษัท ทรัพย์สถาพร จำกัด,425.0
+603,node,11141830367,office,บริษัท เฉลิมนคร จำกัด,425.0
+603,node,11149558914,office,Bcomplete,481.0
+603,node,11155150565,nightlife,(unnamed),304.0
+603,node,11159339867,office,"President Chemical Co., Ltd.",372.0
+603,node,11159339868,office,Prasit Accounting Office,385.0
+603,node,11159339904,office,"Rung Siam Chem Trading Co., Ltd.",414.0
+603,node,11172556702,office,"C.H.Lapidaries Ltd., Part.",493.0
+603,node,11174894191,office,"Niks (Thailand) Co., Ltd.",157.0
+603,node,11174900074,nightlife,Buddy’s Bar and Grill,262.0
+603,node,11174900075,office,"Pioneer International Co., Ltd.",245.0
+603,node,11178983380,office,"Chomthong Mining Co., Ltd.",476.0
+603,node,11196372978,office,"Asia Fructose Co., Ltd.",264.0
+603,node,11197216574,office,"Siam Trade Equipment Co., Ltd.",481.0
+603,node,11255433348,nightlife,The Big Board,245.0
+603,node,11461801193,office,Kinokuniya Book Stores (Thailand) Company Limited,365.0
+603,node,11484488388,office,บริษัท คาราบาวกรุ๊ป จำกัด (มหาชน),100.0
+603,node,11484494451,nightlife,Happening,159.0
+603,node,11484494452,nightlife,Barley,165.0
+603,node,11510883859,office,บริษัท ซานวิซ กรุ๊ป จำกัด,196.0
+603,node,11945323169,nightlife,Heaven Rooftop Bar & Lounge,46.0
+603,node,14069607501,nightlife,Bar Sathorn,466.0
+603,way,149949497,office,(unnamed),385.0
+603,way,156569420,office,Sathorn Nakorn Tower,433.0
+603,way,156639194,office,Bangkok Bank HQ Building,257.0
+603,way,200980892,office,(unnamed),432.0
+603,way,200980898,office,(unnamed),472.0
+603,way,231405195,market,Silom Square,176.0
+603,way,231413622,hospital,Bangkok Christian Hospital,426.0
+603,way,231413683,office,อาคาร 393,111.0
+603,way,231413690,office,C.C.T. Building,495.0
+603,way,272539380,office,Embassy of Russia,367.0
+603,way,332851140,office,Residence of the Ambassador of Belgium,477.0
+603,way,376797216,mall,MahaNakhon CUBE,257.0
+603,way,1103682675,market,ตลาดนัดซอย 10,160.0
+603,way,1185523522,office,Social Security Bangkok Office Area 4,117.0
+603,way,1197048601,office,Angtrakul Foundation,285.0
+603,way,1197048618,office,Allianz Ayudhya,343.0
+603,way,1201731749,office,"L.S.Y Co., Ltd",425.0
+603,way,1208104046,office,AIA,383.0
+603,way,1208610268,school,Panyarat High School,491.0
+603,way,1211628776,office,Kamol Architect,431.0
+603,way,1211633325,office,"PS Victory System Enterprise Co., Ltd.",282.0
+603,way,1211833971,office,"Winner Realty Co., Ltd.",366.0
+603,way,1211927452,office,K.G. Building,426.0
+603,way,1211927454,office,บริษัท ทวีทรัพย์โบรคเกอร์ จำกัด,421.0
+603,way,1211927464,office,"P.A.S. Export & Silo Co.,Ltd.",443.0
+603,way,1211928543,office,King of Advertising and Graphic,409.0
+603,way,1211929052,office,"Public Photo & Advertising Co.,Ltd.",499.0
+603,way,1211933061,office,"Penta Impex Co., Ltd.",209.0
+603,way,1211935370,office,บจก. บางกอก โอเอ (2001),126.0
+603,way,1211935646,office,บจก. ไทย โอเอ บิสซิเนส,121.0
+603,way,1211935650,office,Umay+,135.0
+603,way,1212014273,office,"Bangkok Servex Co., Ltd.",318.0
+603,way,1212014604,office,Roongsarp Holiday,316.0
+603,way,1214837601,school,Kwong Chow School,252.0
+603,way,1234813984,office,"Thai-China Non-Ferrous Metals International Co.,Ltd.",350.0
+603,way,1234814001,office,Wong Klet Nak Foundation,388.0
+603,way,1234814002,office,(unnamed),388.0
+603,way,1236763760,office,(unnamed),339.0
+603,way,1236765197,market,Lalai Sap Market,186.0
+603,way,1237691443,office,สำนักงานใหญ่ไฮเทค,56.0
+603,way,1237710703,office,Bluebik Group Public Company Limited,88.0
+603,way,1237792108,office,บริษัท อนามัยภัณฑ์ จำกัด,173.0
+603,way,1237792120,mall,Silom Connect,226.0
+124,node,280240577,station,Lat Phrao,227.0
+124,node,4474488367,nightlife,Champions Sports Bar,445.0
+124,node,8717933838,station,Lat Phrao,156.0
+124,node,10960876230,office,Secure-D Center,286.0
+124,way,390232213,market,Suan Lum Night Bazaar,267.0
+1589,node,9596590331,office,Yongkee Co. Ltd,466.0
+1589,node,10792898503,office,"Hua Thai Brother Enteprise 2530 Co., Ltd.",456.0
+1589,node,11446397369,nightlife,Penquin Village chill bar,421.0
+1589,node,11953877412,nightlife,Taisoon Bar,475.0
+1589,node,12877562342,school,Wat Sitaram School,402.0
+1589,node,14306649486,office,Siam Autopart Export Limited Partnership,344.0
+1589,way,897449095,office,(unnamed),400.0
+1589,way,1468650645,school,Wat Disanukaram Schoot,339.0
+1589,way,1560744909,office,W&R Autocrats Company Limited,482.0
+1589,way,1560745028,office,บริษัท สวนมะลิเซ็นเตอร์ จำกัด,402.0
+1589,way,1560745032,office,Siam Ikeda Company Limited,421.0
+1589,way,1560745038,office,ห้างหุ้นส่วนจำกัด อามาด้า-วาชิ,449.0
+1589,way,1560745042,office,L.J.Kolkarn Limited Partnership,459.0
+1589,way,1560745046,office,บริษัท ที.เอส.เอช.คิทเช่นแวร์ จำกัด,479.0
+1589,way,1560747480,office,B.P. Sealtrack Company Limited,305.0
+1589,way,1560747493,office,CLS Supply Company Limited,492.0
+1589,way,1560752069,office,S.B. - Cera Company Limited,357.0
+1589,way,1560752071,office,PKP Electric Company Limited,356.0
+1589,way,1560754109,office,Yossayayont Company Limited,216.0
+1589,way,1560754116,office,บริษัท มหานครมิทอล จำกัด,245.0
+1589,way,1560754124,office,บริษัท ไทยรุ่งสตีล จำกัด,234.0
+1589,way,1560754125,office,Quatre Architect,225.0
+1589,way,1565843416,office,บริษัท นิวมิเล็นเนียม โปรดักส์ คาร์ จำกัด,408.0
+1589,way,1565843429,office,ห้างหุ้นส่วนจำกัด ไทยฮินฮวด,250.0
+1589,way,1565847548,office,Autolee Company Limited,497.0
+1589,way,1565848693,office,Thaitong International Company Limited,492.0
+1589,way,1565898697,office,บริษัท นิพัฒน์กลการ จำกัด,399.0
+1589,way,1565898704,office,ห้างหุ้นส่วนจำกัด โอชิกาวา แก๊สเกต,425.0
+1589,way,1565898707,office,บริษัท พี.วาย ออโต้ จำกัด,439.0
+1589,way,1565898712,office,Chiap Teck Long Limited Partnership,458.0
+1589,way,1565898714,office,Kia Textile Company Limited,466.0
+1589,way,1565898718,office,Lom Yen Company Limited,480.0
+1589,way,1565969626,office,P.T.Y. Auto Enterprise Company Limited,456.0
+1589,way,1565973163,office,V.A.T. Import Export Company Limited,446.0
+1589,way,1565973169,office,Kim Vanich Limited Partnership,474.0
+1589,way,1565973171,office,S.C.L Motor Part Public Company Limited,486.0
+1589,way,1565973192,office,Metro Gaskets (2011) Limited Partnetship,459.0
+1589,way,1565973195,office,Win Allird Company Limited,469.0
+1589,way,1565995241,office,H.T. (Bangkok) Trading Company Limited,421.0
+1589,way,1565997546,office,H.T. (Bangkok) Trading Company Limited,411.0
+1589,way,1565997548,office,Suanmali Trading Limited Partnership,414.0
+1589,way,1566010431,office,ห้างหุ้นส่วนจำกัด สหกิจเอเยนซี,420.0
+1589,way,1566010433,office,บริษัท กิจไพบูลย์ค้ากระดาษ จำกัด,428.0
+1589,way,1566034710,office,ห้างหุ้นส่วนจำกัด ส.สยามพานิช,244.0
+1589,way,1568183540,office,S Siriyont Trading Company Limited,291.0
+1589,way,1568183542,office,Runganant Autoparts Limited Partnership,287.0
+1589,way,1568183623,office,S. Vira Engineering Company Limited,285.0
+1589,way,1568184325,office,B.K. Stationery Center Limited Partnership,355.0
+1589,way,1568184331,office,T. Phong Chareon Paisal Limited Partnership,335.0
+1589,way,1568184334,office,Poly Belts Tech Company Limited,318.0
+1589,way,1570012686,office,Cavalier Golbal Logistics Company Limited,402.0
+1589,way,1570012687,office,Pinklao Marble & Granite Company Limited,335.0
+1589,way,1570013170,office,Sritong Industrial Supply Company Limited,354.0
+1589,way,1570013171,office,Aung Kim Teck Limited Partnership,359.0
+1589,way,1570013180,office,Chaimungman Trading Company Limited,392.0
+1589,way,1570018517,office,North Pole Light Trading Company Limited,413.0
+1589,way,1570020965,office,Global Part Company Limited,295.0
+1589,way,1570020967,office,M.C.P. Intertrade Limited Partnership,288.0
+1589,way,1570020971,office,Teerachaiphaisarn Company Limited,280.0
+1589,way,1570020998,office,We & Je Spareparts Company Limited,317.0
+1589,way,1570029989,office,T.P.Rubber Industry Company Limited,210.0
+1589,way,1570029990,office,Chua Brothers' Auto Supplies Limited Partnership,203.0
+1589,way,1570033471,office,Seco Auto Part (Thailand) Company Limited,142.0
+1589,way,1570033477,office,Unigrain Company Limited,144.0
+1589,way,1570039150,office,บริษัท วัฒนาทูลแมชชีนเนอรี่ จำกัด,123.0
+1589,way,1570428526,office,บริษัท น่ำเซ่งเฮง จำกัด,267.0
+1589,way,1570435742,office,N.O.K. Autopart Company Limited,364.0
+1589,way,1570436284,office,บริษัท มาลัย ฟู้ด แอนด์ ดริ๊งค์ จำกัด,421.0
+1589,way,1570436286,office,Hang Siang Tong Limited Partnership,430.0
+1589,way,1570436289,office,Bell T.S.M. Company Limited,428.0
+1589,way,1570436305,office,Wattana Tool Commerce Company Limited,371.0
+1589,way,1570436308,office,Chaluck Trading Company Limited,413.0
+1589,way,1570436310,office,Thai Lily Towel Company Limited,422.0
+1589,way,1570436312,office,Thai Pherm Sin Aoto Company Limited,431.0
+1589,relation,19197396,school,Wat Saket School,139.0
+1589,relation,20605923,market,Wood Market,341.0
+177,node,280240585,station,Chatuchak Park,153.0
+177,node,5388599065,station,Mo Chit,138.0
+177,node,7407702704,nightlife,Sodchuen Bar,258.0
+177,node,10093297117,nightlife,(unnamed),498.0
+177,node,12428810731,market,Living animals,422.0
+177,way,37911198,market,Chatuchak Market,315.0
+177,way,121239918,mall,JJ Mall,422.0
+177,way,204144790,university,Civil Aviation Institute,214.0
+177,way,204144799,office,Department of Land Transport,431.0
+177,way,389907865,mall,Mixture Chatuchak,250.0
+595,node,7856667647,hospital,Mittraphap Hospital,251.0
+595,node,12620703436,station,Memorial Bridge,199.0
+595,node,13769723011,office,"Thai Top Seo Co., Ltd.",455.0
+595,way,267939923,mall,Platform Wongwian yai,408.0
+595,way,1194911652,school,Suksanari School,474.0
+1132,node,5812248586,station,Charoen Nakhon,280.0
+1132,node,6150815344,station,Icon Siam Pier 2,416.0
+1132,node,9778499774,nightlife,HOBS Iconsiam the Pleasing Taste By the River,373.0
+1132,node,10568083534,mall,SOOKSIAM,274.0
+1132,node,11081439031,office,"LK and Son Co., Ltd.",195.0
+1132,way,680735864,mall,ICONSIAM,344.0
+1132,way,723505090,mall,ICS,269.0
+1132,way,1193789382,school,Wat Suwan School,116.0
+1132,way,1193791842,mall,Vue Lifestyle,272.0
+1112,node,12165810472,office,Bliss House Bangkok,275.0
+1112,node,12210708407,market,BoltRing - BoltKey,96.0
+1112,node,13071813034,office,Layer House,88.0
+1112,node,14069825185,office,Thai Nexus Point,217.0
+1112,way,1431671105,market,ตลาดมิ่งขวัญบ้านนา,336.0
+572,way,1428542777,university,Princess Maha Chakri Sirindhorn Anthropology Centre,387.0
+572,way,1428665162,school,โรงเรียนวัดไก่เตี้ย,422.0
+125,node,280240577,station,Lat Phrao,267.0
+125,node,4474488367,nightlife,Champions Sports Bar,438.0
+125,node,8717933838,station,Lat Phrao,172.0
+125,node,10960876230,office,Secure-D Center,246.0
+125,way,390232213,market,Suan Lum Night Bazaar,262.0
+112,node,280240574,station,Thailand Cultural Centre,475.0
+112,node,3718445437,nightlife,Mustache Bar,469.0
+112,node,10750002883,market,The Street Ratchada Night Market,69.0
+112,node,13313361897,office,Minimice Group,77.0
+112,way,25972563,mall,The Street Ratchada,137.0
+112,way,274287223,school,Triam Udom Suksa Pattanakarn Ratchada School,431.0
+112,way,1331925616,market,Jodd Fairs Ratchada,247.0
+112,way,1331936539,office,Department of Cultural Promotion,266.0
+112,way,1366433675,office,สำนักภาพยนต์และวิดิทัศน์,462.0
+1078,node,5812248586,station,Charoen Nakhon,280.0
+1078,node,6150815344,station,Icon Siam Pier 2,426.0
+1078,node,9778499774,nightlife,HOBS Iconsiam the Pleasing Taste By the River,382.0
+1078,node,10568083534,mall,SOOKSIAM,279.0
+1078,node,11081439031,office,"LK and Son Co., Ltd.",195.0
+1078,way,680735864,mall,ICONSIAM,350.0
+1078,way,723505090,mall,ICS,266.0
+1078,way,1193789382,school,Wat Suwan School,129.0
+1078,way,1193791842,mall,Vue Lifestyle,272.0
+556,node,6391889308,office,Thai Journalist Association,138.0
+556,node,6391901497,mall,Market Place Dusit,344.0
+556,node,6477479985,nightlife,The Ramo Cat  - cat bar,402.0
+556,node,12620663626,station,Vajira Hospital,203.0
+556,way,348427336,university,"Faculty of Medicine Vajira Hospital, Navamindradhiraj University",202.0
+556,way,348428073,school,โรงเรียนทีปังกรวิทยาพัฒน์,168.0
+556,way,348428782,office,Internal Security Operations Command,289.0
+556,way,699384805,office,สำนักงานเลขาธิการสภาการศึกษา,305.0
+556,way,1086882861,mall,Market Place Dusit,339.0
+556,way,1382955989,market,ตลาดศรีย่าน,450.0
+556,way,1382955993,mall,เอดิสัน,322.0
+556,way,1383261475,university,วิทยาลัยเทคโนโลยีวิมล ศรีย่าน,475.0
+556,way,1414564014,office,สำนักงานกฎหมายศักดิ์สิทธิ์ทนายความ,396.0
+556,way,1418076585,market,(unnamed),330.0
+556,relation,19408133,university,Suan Dusit University,480.0
+363,way,1410828282,school,โรงเรียนอักษรเจริญ,269.0
+363,way,1410828287,office,The National Council of Thailand,479.0
+363,way,1410828294,school,Ampawan Suksa School,384.0
+363,way,1423221494,school,โรงเรียนสุโขทัย,165.0
+363,way,1423232717,market,Ratchawat Market,389.0
+363,relation,19305796,school,Vajiravudh College,291.0
+75,node,3096831601,market,Homegate Real Estate Co. Ltd.,479.0
+75,node,12199215508,station,ถนนจันทน์ใต้ (ขาเข้า),63.0
+75,node,12199215509,station,ถนนจันทน์ใต้ (ขาออก),67.0
+75,node,13112538849,office,Advance Systems Co. Ltd.,477.0
+75,way,154773946,mall,Central Rama 3,498.0
+75,way,320617483,mall,The Up Rama 3,94.0
+75,way,1225006738,office,(unnamed),133.0
+75,way,1227719729,office,อาคารโกลเด้นกรุ๊พ,464.0
+75,way,1419580121,office,Thai Jain Association,238.0
+529,node,9561902029,station,Borommaratchachonnani Bus Depot,499.0
+529,way,1184973355,station,กลุ่มปฏิบัติการเดินรถที่ 2-3 เขตการเดินรถที่ 6 (อู่บรมราชชนนี),470.0
+529,way,1229625889,school,โรงเรียนเพลินพัฒนา,471.0
+529,way,1229625907,market,(unnamed),319.0
+604,node,257066790,station,Chong Nonsi,325.0
+604,node,447589951,office,Esri Thailand,474.0
+604,node,1932279682,nightlife,Woodball,346.0
+604,node,3083236049,nightlife,Scarlett Wine Bar and Restaurant,213.0
+604,node,4417875906,nightlife,Patpong show,360.0
+604,node,4541935392,nightlife,Revolucion Cocktailbar,443.0
+604,node,4783766643,nightlife,The Sun Tawan Club,396.0
+604,node,5219745322,nightlife,The Pintsman,394.0
+604,node,5303210927,nightlife,Whiteline,359.0
+604,node,5372329542,nightlife,Cloud9,292.0
+604,node,5607479421,office,AIA,360.0
+604,node,5626526522,nightlife,Golden Cock 2pm on,307.0
+604,node,5636863421,nightlife,(unnamed),306.0
+604,node,5774022453,nightlife,Meet Armand!,264.0
+604,node,5953220686,office,Embassy of Kuwait,462.0
+604,node,6032448685,nightlife,Alter Hours,354.0
+604,node,6312495435,office,Embassy of Belgium,450.0
+604,node,6909643686,nightlife,The Club at Koi,487.0
+604,node,8940321017,office,Thai Elite,485.0
+604,node,9821060917,nightlife,Old Other Place,276.0
+604,node,11012982042,nightlife,Super A,319.0
+604,node,11015243216,office,"PPN Natural Co., Ltd.",404.0
+604,node,11017166668,nightlife,New Twilight Man Club,241.0
+604,node,11017166687,nightlife,Golden Cock,261.0
+604,node,11047811376,nightlife,(unnamed),159.0
+604,node,11047824232,office,สยามเฟล็กซ์แพ็ค,203.0
+604,node,11047849319,office,Bangkok Employment Office 1,263.0
+604,node,11047849343,office,"S.P.S. Gems-Jewelry Co., Ltd.",173.0
+604,node,11048950453,office,Pioneer,273.0
+604,node,11070822043,nightlife,Om’s Living Room,397.0
+604,node,11080260523,office,Thai Witsawakij Limited Partnership,261.0
+604,node,11107400152,office,ARLO Co. Ltd.,193.0
+604,node,11107400153,office,K Johnny Limited Partnership,172.0
+604,node,11107400158,office,Wisma Forwarding Limited,202.0
+604,node,11107483210,office,World Surprise Travel,233.0
+604,node,11107483261,office,"Visal & Associates Law Co., Ltd.",250.0
+604,node,11107483277,office,"Lau Brothers International Co., Ltd",244.0
+604,node,11107483278,office,"United Surveyor & Adjusters Co., Ltd.",239.0
+604,node,11107483310,office,Bangkok Union Insurance Public Company Limited,289.0
+604,node,11107483316,office,ST. Deluxe Tour,303.0
+604,node,11107483330,office,"Central Development Co., Ltd.",281.0
+604,node,11141830366,office,บริษัท ทรัพย์สถาพร จำกัด,410.0
+604,node,11141830367,office,บริษัท เฉลิมนคร จำกัด,409.0
+604,node,11149558914,office,Bcomplete,469.0
+604,node,11155150565,nightlife,(unnamed),294.0
+604,node,11159339867,office,"President Chemical Co., Ltd.",351.0
+604,node,11159339868,office,Prasit Accounting Office,365.0
+604,node,11159339904,office,"Rung Siam Chem Trading Co., Ltd.",393.0
+604,node,11172556702,office,"C.H.Lapidaries Ltd., Part.",480.0
+604,node,11174894191,office,"Niks (Thailand) Co., Ltd.",138.0
+604,node,11174900074,nightlife,Buddy’s Bar and Grill,243.0
+604,node,11174900075,office,"Pioneer International Co., Ltd.",226.0
+604,node,11178983380,office,"Chomthong Mining Co., Ltd.",469.0
+604,node,11196372978,office,"Asia Fructose Co., Ltd.",244.0
+604,node,11197216574,office,"Siam Trade Equipment Co., Ltd.",457.0
+604,node,11197216575,office,Cheeze,484.0
+604,node,11255433348,nightlife,The Big Board,261.0
+604,node,11461801193,office,Kinokuniya Book Stores (Thailand) Company Limited,388.0
+604,node,11484488388,office,บริษัท คาราบาวกรุ๊ป จำกัด (มหาชน),123.0
+604,node,11484494451,nightlife,Happening,181.0
+604,node,11484494452,nightlife,Barley,185.0
+604,node,11510883859,office,บริษัท ซานวิซ กรุ๊ป จำกัด,221.0
+604,node,11945323169,nightlife,Heaven Rooftop Bar & Lounge,49.0
+604,node,14069607501,nightlife,Bar Sathorn,481.0
+604,way,149949497,office,(unnamed),405.0
+604,way,156569420,office,Sathorn Nakorn Tower,454.0
+604,way,156639194,office,Bangkok Bank HQ Building,279.0
+604,way,200980892,office,(unnamed),451.0
+604,way,200980898,office,(unnamed),492.0
+604,way,231405195,market,Silom Square,178.0
+604,way,231413622,hospital,Bangkok Christian Hospital,440.0
+604,way,231413683,office,อาคาร 393,133.0
+604,way,272539380,office,Embassy of Russia,352.0
+604,way,376797216,mall,MahaNakhon CUBE,273.0
+604,way,1103682675,market,ตลาดนัดซอย 10,160.0
+604,way,1185523522,office,Social Security Bangkok Office Area 4,132.0
+604,way,1197048601,office,Angtrakul Foundation,260.0
+604,way,1197048618,office,Allianz Ayudhya,318.0
+604,way,1201731749,office,"L.S.Y Co., Ltd",410.0
+604,way,1208104046,office,AIA,359.0
+604,way,1208610268,school,Panyarat High School,470.0
+604,way,1211628776,office,Kamol Architect,425.0
+604,way,1211633325,office,"PS Victory System Enterprise Co., Ltd.",258.0
+604,way,1211833971,office,"Winner Realty Co., Ltd.",379.0
+604,way,1211927452,office,K.G. Building,401.0
+604,way,1211927454,office,บริษัท ทวีทรัพย์โบรคเกอร์ จำกัด,397.0
+604,way,1211927464,office,"P.A.S. Export & Silo Co.,Ltd.",418.0
+604,way,1211928543,office,King of Advertising and Graphic,384.0
+604,way,1211929052,office,"Public Photo & Advertising Co.,Ltd.",475.0
+604,way,1211933061,office,"Penta Impex Co., Ltd.",187.0
+604,way,1211935370,office,บจก. บางกอก โอเอ (2001),133.0
+604,way,1211935646,office,บจก. ไทย โอเอ บิสซิเนส,129.0
+604,way,1211935650,office,Umay+,150.0
+604,way,1212014273,office,"Bangkok Servex Co., Ltd.",333.0
+604,way,1212014604,office,Roongsarp Holiday,332.0
+604,way,1214837601,school,Kwong Chow School,249.0
+604,way,1234813984,office,"Thai-China Non-Ferrous Metals International Co.,Ltd.",373.0
+604,way,1234814001,office,Wong Klet Nak Foundation,411.0
+604,way,1234814002,office,(unnamed),411.0
+604,way,1236763760,office,(unnamed),359.0
+604,way,1236765197,market,Lalai Sap Market,210.0
+604,way,1237691443,office,สำนักงานใหญ่ไฮเทค,78.0
+604,way,1237710703,office,Bluebik Group Public Company Limited,112.0
+604,way,1237792108,office,บริษัท อนามัยภัณฑ์ จำกัด,197.0
+604,way,1237792120,mall,Silom Connect,248.0
+150,node,4540128389,office,True Vision,444.0
+150,node,13720234156,office,"Tripforge Co., Ltd.",485.0
+150,way,192361654,office,(unnamed),468.0
+150,way,300621950,school,Samsenwittayalai School,153.0
+150,way,300621956,hospital,Vichaiyut Hospital (Old [North] Building),99.0
+150,way,368110372,hospital,Vichaiyut Hospital (New [South] Building),396.0
+150,way,792829050,office,(unnamed),460.0
+150,way,1189539307,office,Ministry of Finance,374.0
+150,way,1373238511,office,(unnamed),405.0
+150,way,1374625206,office,สำนักงานปลัดกระทรวงการคลัง,231.0
+150,way,1374625208,office,สำนักงานงบประมาณ (เก่า),308.0
+150,way,1374625209,office,State Audit Office of the Kingdom of Thailand,378.0
+150,way,1374636368,office,กรมธนารักษ์,408.0
+150,way,1374636376,office,Fiscal Policy Office,221.0
+150,way,1374636387,office,Comptroller General's Department,324.0
+150,way,1374657335,office,Department of Climate Change and Environment,463.0
+150,way,1374667455,market,คลาดแม่ฟุ้ง,375.0
+150,way,1374920162,hospital,ศูนย์สุขภาพช่องปากขั้นสูง,100.0
+150,way,1387773006,office,WE Workspace,217.0
+150,way,1396734623,market,Ministry of Finance Back Flea Market,297.0
+150,way,1396734624,market,(unnamed),334.0
+150,way,1490293227,mall,Aree Garden,392.0
+432,node,444402355,university,Faculty of Science,443.0
+432,node,444402362,university,Faculty of Political Science,494.0
+432,node,444402369,university,Faculty of Economics,339.0
+432,node,444402371,university,Faculty of Commerce and Accountancy,219.0
+432,node,444402374,university,Faculty of Communication Arts,405.0
+432,node,444402376,university,Faculty of Law,322.0
+432,node,444402401,office,Sci Space,467.0
+432,node,1799274689,office,Ruamkatanyu Foundation,48.0
+432,node,4740942521,office,AIS,127.0
+432,node,4783766643,nightlife,The Sun Tawan Club,405.0
+432,node,4825202823,nightlife,Telephone Bar,193.0
+432,node,5394515521,nightlife,Pink Panther,433.0
+432,node,5626526522,nightlife,Golden Cock 2pm on,465.0
+432,node,5774022453,nightlife,Meet Armand!,448.0
+432,node,6399939185,office,Immigration Office,214.0
+432,node,6512256291,nightlife,Fresh Boys,441.0
+432,node,6976115523,office,"I.C.P. Chemicals Co.,Ltd",402.0
+432,node,7090675458,nightlife,Shenanigans Irish Sportsbar,418.0
+432,node,7310763085,office,อาคารเฉลิม บูรณะนนท์,496.0
+432,node,8613951664,office,Uni+,151.0
+432,node,9623013317,office,Learn Space ( CoWorking),234.0
+432,node,9702921494,station,Wat Hua Lamphong Bus Terminal,148.0
+432,node,10072839707,office,Science society of Thailand,496.0
+432,node,10072839710,office,CU Smovidya,454.0
+432,node,10638664715,office,PLEARN Space,438.0
+432,node,10693793812,office,Hipstect Studio,323.0
+432,node,10693793824,office,Slowmotion,235.0
+432,node,10716069231,office,Go International Translation Center,341.0
+432,node,10716069244,office,Autobot Food,379.0
+432,node,10958212086,market,Chula Flea Market,464.0
+432,node,10958224067,office,Neversitup Software,403.0
+432,node,10960662791,office,C asean Samyan CO-OP,168.0
+432,node,11012982042,nightlife,Super A,478.0
+432,node,11015243216,office,"PPN Natural Co., Ltd.",392.0
+432,node,11017166668,nightlife,New Twilight Man Club,493.0
+432,node,11017166687,nightlife,Golden Cock,473.0
+432,node,11080260523,office,Thai Witsawakij Limited Partnership,456.0
+432,node,11083758420,office,Student Government of Chulalongkorn University,427.0
+432,node,11127493338,mall,Montien Mall,382.0
+432,node,11141830366,office,บริษัท ทรัพย์สถาพร จำกัด,377.0
+432,node,11141830367,office,บริษัท เฉลิมนคร จำกัด,388.0
+432,node,11147899201,office,"Thai Village Product Co., Ltd.",129.0
+432,node,11147899202,office,A.J.P. Accounting Limited Partnership,118.0
+432,node,11148038338,office,"Pumpa Marketing Ltd., Part.",171.0
+432,node,11148038339,office,AMSBB Group,181.0
+432,node,11149558914,office,Bcomplete,276.0
+432,node,11152409908,office,"Advance Medical Technology Co., Ltd.",319.0
+432,node,11155150565,nightlife,(unnamed),421.0
+432,node,11158552850,office,บริษัท ไทยชูรส จำกัด,229.0
+432,node,11158552851,office,หจก. เฮงนำเทรดดิ้ง,230.0
+432,node,11159339868,office,Prasit Accounting Office,495.0
+432,node,11159339904,office,"Rung Siam Chem Trading Co., Ltd.",492.0
+432,node,11172556702,office,"C.H.Lapidaries Ltd., Part.",284.0
+432,node,11178983380,office,"Chomthong Mining Co., Ltd.",244.0
+432,node,11179012923,office,พาตะวันการ์ด,217.0
+432,node,11196391155,office,(unnamed),493.0
+432,node,12298356783,nightlife,Old Other Office Bar,485.0
+432,node,12640894703,nightlife,Chit Hole Surawong,394.0
+432,node,12803915078,station,Sam Yan,138.0
+432,node,14324926859,office,Stockholm Environment Institute Asia center,462.0
+432,way,31971877,office,Thai Red Cross Society,411.0
+432,way,31973647,school,"Chulalongkorn University Demonstration School, secondary section",430.0
+432,way,33071027,mall,(unnamed),142.0
+432,way,157591121,mall,Samyan Mitrtown,201.0
+432,way,231413690,office,C.C.T. Building,406.0
+432,way,272539380,office,Embassy of Russia,401.0
+432,way,356186779,office,(unnamed),403.0
+432,way,356189566,office,U-center Office,434.0
+432,way,737051307,school,Buddhajakwittaya,223.0
+432,way,1195001114,office,Silptawee Printing,443.0
+432,way,1199777945,office,King Wai Insurance Public Company Limited,373.0
+432,way,1200042631,school,Hua Lum Pong School,80.0
+432,way,1200817718,office,มูลนิธิส่งเสริมศีลธรรมสงเคราะห์,168.0
+432,way,1201660097,office,"Perfect Tap Co., Ltd",272.0
+432,way,1201664275,office,The Tanarak Company Ltd.,274.0
+432,way,1201731749,office,"L.S.Y Co., Ltd",368.0
+432,way,1211628776,office,Kamol Architect,286.0
+432,way,1219325638,office,"Mitr Phairach and Son Co., Ltd.",116.0
+432,way,1220676855,office,สังเคราห์แสง,279.0
+432,way,1221236181,office,Chinupakorn Power Transmission,451.0
+178,node,1395881952,office,SM Tower,202.0
+178,node,3280551361,mall,SM Tower,177.0
+178,node,5388638318,station,Sanam Pao,384.0
+178,way,124851954,hospital,Phyathai 2 Hospital,109.0
+371,node,4532243704,market,Na Krung Thewes,219.0
+371,node,5291373513,office,มูลนิธิกฤตานุสรณ์,184.0
+371,node,7054343386,nightlife,baan Bangkok local craft beer,445.0
+371,node,11575695731,market,(unnamed),42.0
+371,node,11575740659,market,(unnamed),93.0
+371,node,11575743173,market,(unnamed),158.0
+371,node,12620679797,station,National Library,375.0
+371,way,176820821,office,Privy Purse Bureau,277.0
+371,way,295662373,office,Cooperatives Promotion Department,255.0
+371,way,333233961,office,National Archives,402.0
+371,way,347551555,office,National Library,349.0
+371,way,347551556,university,Rajamangala University of Technology Phra Nakhon Thewet Campus,140.0
+371,way,347551562,office,Seameo Spafa,270.0
+371,way,347980907,office,Bank of Thailand (Head Office),382.0
+371,way,348357820,office,(unnamed),242.0
+371,way,354927427,office,Suankularb Wittayalai Alumni Association,459.0
+371,way,354927429,office,"Foundation of King Rama Nine, The Great",255.0
+371,way,364953206,market,(unnamed),247.0
+371,way,533087868,office,Bangkok Phetcharat (1957) Company Limited,410.0
+371,way,533087885,school,Satri Woranat School,266.0
+371,way,533597559,office,Phradabos Foundation,280.0
+371,way,542888862,office,สมาคมชาวจันทบุรี,332.0
+371,way,542888868,office,(unnamed),334.0
+371,way,542892109,office,National Olympic Committee of Thailand,304.0
+371,way,542892717,office,มูลนิธิโอลิมปิคแห่งประเทศไทย,296.0
+371,way,542913133,office,Porn Prom Metal Public Company Limited,427.0
+371,way,542917851,office,"P.P, House",218.0
+371,way,544469857,office,Sufficiency School Centre,312.0
+371,way,544524375,office,(unnamed),215.0
+371,way,544534271,office,(unnamed),279.0
+371,way,548357181,office,Solar PPM Company Limited,412.0
+371,way,550393274,office,P.S. Accounting Office Company Limited,72.0
+371,way,550400494,office,(unnamed),185.0
+371,way,552021994,office,Office of the Council of State,346.0
+371,way,566946975,office,Fine Arts Department,289.0
+371,way,583681543,office,Krung Kasem Limited Partnership,57.0
+371,way,1574419601,school,Wat Thewarat Kunchon School,456.0
+371,way,1574419602,university,Rajamangala University of Technology Phra Nakhon Chotivet Campus,325.0
+1039,node,1756609826,nightlife,White Line,230.0
+1039,node,11446397369,nightlife,Penquin Village chill bar,457.0
+1039,node,12877562342,school,Wat Sitaram School,83.0
+1039,node,13517035401,nightlife,AsSajan,364.0
+1039,node,13980424268,station,Lan Luang,227.0
+1039,way,897449095,office,(unnamed),76.0
+1039,way,898017626,office,กองกำกับการสวัสดิภาพเด็กและสตรี,401.0
+1039,way,1560747480,office,B.P. Sealtrack Company Limited,498.0
+1039,way,1560754109,office,Yossayayont Company Limited,454.0
+1039,way,1560754116,office,บริษัท มหานครมิทอล จำกัด,471.0
+1039,way,1560754124,office,บริษัท ไทยรุ่งสตีล จำกัด,449.0
+1039,way,1560754125,office,Quatre Architect,444.0
+1039,way,1566034710,office,ห้างหุ้นส่วนจำกัด ส.สยามพานิช,491.0
+1039,way,1570033471,office,Seco Auto Part (Thailand) Company Limited,439.0
+1039,way,1570033477,office,Unigrain Company Limited,424.0
+1039,way,1570039150,office,บริษัท วัฒนาทูลแมชชีนเนอรี่ จำกัด,418.0
+1039,relation,18721909,office,Agricultural Land Reform Office,490.0
+1039,relation,19197396,school,Wat Saket School,191.0
+1039,relation,20605923,market,Wood Market,78.0
+233,way,1451086915,office,Bureau of the Royal Household,297.0
+233,way,1451105105,university,สถาบันเทคโนโลยีจิตรลดา,346.0
+233,way,1451105159,school,โรงเรียนจิตรลดาวิชาชีพ,295.0
+939,node,5898781046,office,การกีฬาแห่งประเทศไทย,249.0
+939,node,13980320809,station,SAT,220.0
+939,way,624670948,office,สมาคมกีฬาฟุตบอลแห่งประเทศไทยฯ,272.0
+630,node,7141808836,market,ตลาดวัดน้อยนพคุณ,401.0
+630,way,175683949,university,Royal Thai Army Command and General Staff College,313.0
+630,way,1423249267,school,Watnoinoppakhun School,393.0
+630,way,1423249269,school,Setsatian School for the Deaf,221.0
+913,node,3977890869,market,Market - telephone parts,182.0
+913,node,4460207573,office,Muang Thai Life Assurance,273.0
+913,node,6267584485,office,(unnamed),304.0
+913,node,9596590331,office,Yongkee Co. Ltd,319.0
+913,node,12339197499,nightlife,Lee La,402.0
+913,node,12618636812,nightlife,LEB_BAR_BKK,264.0
+913,node,12618636813,nightlife,Glass Half Full Bar Yaowarat เยาวราช,257.0
+913,node,12618636820,office,"บริษัท ชุมชนเลื่อนฤทธิ์ จำกัด - Luenrit Co., Ltd.",242.0
+913,node,12803915076,station,Sam Yot,398.0
+913,way,121554545,mall,China world,429.0
+913,way,164008838,hospital,Klang Hospital,385.0
+913,way,301157261,school,Wat Kanika Pol school,476.0
+913,way,333223549,mall,(unnamed),312.0
+913,way,349648572,school,Wat Chakrawatat School,370.0
+913,way,950315091,market,Khlong Ong Ang Walking Street,333.0
+913,way,1385059038,school,โรงเรียนวัดชัยชนะสงคราม,182.0
+913,way,1391199964,school,Wat Phra Phiren School,216.0
+913,way,1468650645,school,Wat Disanukaram Schoot,455.0
+913,relation,15688652,mall,Klongthom Center,147.0
+913,relation,20440796,market,Sampeng Lane Market,494.0
+212,node,280240574,station,Thailand Cultural Centre,240.0
+212,node,6291823885,nightlife,VW Bus Cocktail Bar,360.0
+212,node,10101111615,station,(unnamed),424.0
+212,node,10750002883,market,The Street Ratchada Night Market,280.0
+212,node,12504445801,nightlife,Maomai,400.0
+212,node,13313361897,office,Minimice Group,307.0
+212,way,25972563,mall,The Street Ratchada,304.0
+212,way,160080887,mall,Esplanade Ratchadapisek,278.0
+212,way,368893104,market,Train Night Market Ratchada,346.0
+212,way,1331925616,market,Jodd Fairs Ratchada,102.0
+212,way,1331936539,office,Department of Cultural Promotion,164.0
+212,way,1366433675,office,สำนักภาพยนต์และวิดิทัศน์,377.0
+11,node,2988811733,office,Office of the narcotics control board,341.0
+11,node,5291946521,nightlife,(unnamed),389.0
+11,node,5391611863,station,Victory Monument,443.0
+11,node,11189886758,market,Fashion walk,281.0
+11,way,47062931,market,Victory Point,288.0
+11,way,158185684,mall,Century The Movie Plaza,478.0
+11,way,176332761,mall,Center One,198.0
+11,way,203906311,mall,Victory Hub,231.0
+11,way,203906321,office,The Girl Guide Association of Thailand,349.0
+11,way,203908553,school,Dusit Commercial School,141.0
+11,way,626817132,nightlife,Saxophone Pub and Restaurant,322.0
+11,way,676982744,school,The Brain,87.0
+82,node,6711026524,station,Ratchaprarop,179.0
+82,node,7787093466,station,Ratchaprarop,174.0
+82,node,9427651306,office,manulife agency,257.0
+82,node,13980403807,station,Ratchaprarop,399.0
+82,way,31141613,mall,Platinum Fashion Mall,456.0
+82,way,229970775,mall,The Palladium World Shopping,337.0
+82,way,230860264,mall,City Complex Pratunam,354.0
+82,way,230860266,mall,Krungthong Plaza,397.0
+82,way,241883576,mall,Grand Diamond Plaza,487.0
+82,way,303230139,mall,Shibuya 19,456.0
+82,way,333176453,office,Gypsum Metropolitan,352.0
+82,way,391929732,market,One food market,306.0
+82,way,406447104,mall,Baiyoke Gallery,185.0
+82,way,1022245028,office,(unnamed),446.0
+82,way,1385565907,school,Kovit Thamrong School,473.0
+82,way,1525861045,market,(unnamed),282.0
+82,way,1533007942,hospital,Phyathai 1 Hospital,370.0
+82,way,1562804273,mall,Watergate Pavillion,232.0
+82,relation,10915800,mall,Indra Square,104.0
+88,node,482008615,school,Jintek School,304.0
+88,way,340063160,market,(unnamed),169.0
+88,way,1236622449,university,Kitti Business College,398.0
+88,way,1239345526,office,บริษัท ไทยเรือนทอง จำกัด,430.0
+88,way,1239855459,school,Triamudomsuksapattanakarn Yannawate School,334.0
+88,way,1239857623,office,"Reangwa Standard Industry Co.,Ltd.",299.0
+88,way,1239857626,market,Sathu Flea Market,257.0
+88,relation,17016313,school,โรงเรียนพระแม่มารี,329.0
+251,node,7856667639,hospital,Burachat Chaiyakon Hospital,248.0
+251,way,331967768,office,Vanit Building 1,401.0
+251,way,340721980,office,Residence of Ambassador of Japan,469.0
+251,way,536840052,office,Vanit Building 2,396.0
+251,way,1208663578,hospital,(unnamed),321.0
+251,way,1448652216,office,บริษัท ดี ไทย จำกัด,299.0
+251,way,1560093908,school,Makkasanpittaya School,152.0
+251,relation,19809956,hospital,Bumrungrad International Hospital,385.0
+1804,node,4285688789,school,Watpakbor School,480.0
+135,node,4576828990,office,บริษัท ทีซี ฟาร์มา เคม จำกัด,327.0
+135,node,4968634921,office,Faculty of Management Science,485.0
+135,node,7085956958,office,สำนักงานศูนย์บ่มเพาะวิสาหกิจ,479.0
+135,way,1532727116,office,Office of the Attorney General,478.0
+500,node,2900166437,nightlife,Red Sky Bar,365.0
+500,node,3839364813,office,Muang Thai Life Assurance,422.0
+500,node,5048967322,office,Apple,371.0
+500,node,5354592622,office,LINE,439.0
+500,node,5354706623,office,Meta,444.0
+500,node,5694774825,nightlife,(unnamed),374.0
+500,node,5936284885,office,JD,435.0
+500,node,10690941211,mall,MUJI,296.0
+500,node,12713942842,mall,Hug Thai Zone,436.0
+500,node,13980424259,station,Pratunam,484.0
+500,way,25745689,mall,Big C Supercenter,335.0
+500,way,31141565,mall,Phenix,409.0
+500,way,31141613,mall,Platinum Fashion Mall,145.0
+500,way,157482067,mall,Central world,445.0
+500,way,229970775,mall,The Palladium World Shopping,141.0
+500,way,230860264,mall,City Complex Pratunam,200.0
+500,way,230860266,mall,Krungthong Plaza,238.0
+500,way,241883576,mall,Grand Diamond Plaza,277.0
+500,way,303230139,mall,Shibuya 19,336.0
+500,way,332660369,office,(unnamed),455.0
+500,way,332660407,office,(unnamed),351.0
+500,way,332660413,office,(unnamed),464.0
+500,way,333177987,office,(unnamed),458.0
+500,way,391929732,market,One food market,458.0
+500,way,406447104,mall,Baiyoke Gallery,277.0
+500,way,539806478,mall,Platinum Pop,240.0
+500,way,1153294648,school,Wat Pathum Wanaram School,497.0
+500,way,1525861045,market,(unnamed),312.0
+500,way,1562804273,mall,Watergate Pavillion,214.0
+500,relation,10915800,mall,Indra Square,376.0
+576,node,1346720681,nightlife,Center Khao Sarn,385.0
+576,node,1359758188,nightlife,Gazebo,457.0
+576,node,1359843426,nightlife,Brick Bar,397.0
+576,node,1562114562,office,Maliwan Thai Cooking Class,176.0
+576,node,2162462905,nightlife,Asahi,115.0
+576,node,2398818334,nightlife,Bangkok Bar,314.0
+576,node,2398818339,nightlife,Cinnamon Bar,324.0
+576,node,2398821652,nightlife,Noodle Soup,286.0
+576,node,2398833125,nightlife,Lucky Beer,365.0
+576,node,2398844419,nightlife,Mulligans,416.0
+576,node,2398862893,nightlife,(unnamed),281.0
+576,node,2402013970,nightlife,(unnamed),170.0
+576,node,2402016149,nightlife,Little Bar,240.0
+576,node,2402047597,nightlife,Red Deep,278.0
+576,node,2404586668,nightlife,Hippie de Bar,405.0
+576,node,2405819499,nightlife,The Club,363.0
+576,node,2405887484,nightlife,Sanook,349.0
+576,node,2405888431,nightlife,Sunset Bar,365.0
+576,node,2425075615,nightlife,(unnamed),450.0
+576,node,2428799934,nightlife,Sabai Bar,362.0
+576,node,2428799938,nightlife,Wakanda,381.0
+576,node,2428973176,mall,D&D Plaza,389.0
+576,node,2428973190,nightlife,Shamrock,324.0
+576,node,2429807777,nightlife,(unnamed),295.0
+576,node,2429807833,nightlife,Au-Thong,269.0
+576,node,2429807837,nightlife,(unnamed),265.0
+576,node,2777701643,nightlife,Happy bar,334.0
+576,node,3536107975,nightlife,Cha's Bar,153.0
+576,node,3536107978,nightlife,Monster Bar,162.0
+576,node,3600379622,nightlife,Superflow Beach Club,438.0
+576,node,3894809422,school,Baanchao Yoga,397.0
+576,node,4257984189,nightlife,Khao San Road,393.0
+576,node,4346775770,nightlife,Snooze Coffee House,462.0
+576,node,4356839992,nightlife,Cheap buckets,378.0
+576,node,4356841691,nightlife,La Lance,364.0
+576,node,4793620322,nightlife,The Bar Has No Name,198.0
+576,node,4939488208,nightlife,Jools Bar,392.0
+576,node,4967157524,nightlife,Dock 13 / Sheepshank,463.0
+576,node,5234480623,nightlife,Beer & Cider House,104.0
+576,node,5394515522,nightlife,Gangster Bar,483.0
+576,node,5615013121,nightlife,Seb's Bar A.R. Travel,286.0
+576,node,5835645103,station,Kllong Banglamphu (not operated),62.0
+576,node,5841535087,nightlife,At-Mosphere skycafé,215.0
+576,node,6054062003,office,DHL,342.0
+576,node,6167718985,station,Phra Sumen Fort,305.0
+576,node,6241894685,nightlife,Alley cat,476.0
+576,node,6287460721,school,โรงเรียนวัดใหม่อมตรส,457.0
+576,node,6288262086,nightlife,(unnamed),376.0
+576,node,6315516885,nightlife,Gun cocktails (cheap cocktails and beer),249.0
+576,node,6326834286,nightlife,Thon Buri Bar,118.0
+576,node,6365652188,nightlife,Madame Musur,342.0
+576,node,7054560386,nightlife,sunset rooftop bar,97.0
+576,node,7068181705,nightlife,Dowan lobby,237.0
+576,node,7100002085,nightlife,Boom boom shop,244.0
+576,node,7116911085,nightlife,The Exile,171.0
+576,node,7124228685,nightlife,Khao San Pub Crawl,464.0
+576,node,10536354910,nightlife,Tropical Galaxy,424.0
+576,node,11235379062,nightlife,Pakalolo Cannabis Bar & Dispensary - Khaosan,349.0
+576,node,11584136673,nightlife,Rocco Club,408.0
+576,node,12655913501,nightlife,Steve,216.0
+576,node,13805441860,nightlife,On Top,434.0
+576,node,13845392512,nightlife,Change,387.0
+576,node,13845392513,office,Rainbow Export Office,390.0
+576,node,14111546801,nightlife,"Juices, fruits",498.0
+576,way,121462566,mall,Buddy Shopping Plaza,402.0
+576,way,134003273,nightlife,999 West,340.0
+576,way,169952884,nightlife,Molly Bar,333.0
+576,way,169953607,nightlife,Gecko Bar,407.0
+576,way,198458856,mall,Tang Hua Seng,133.0
+576,way,204273319,office,UN Industrial Development Organization,148.0
+576,way,206198132,nightlife,Adhere the 13th Rules,107.0
+576,way,206198154,nightlife,Murmur,179.0
+576,way,234351065,office,สำนักสีลจารินี,474.0
+576,way,234351081,school,Kumon,162.0
+576,way,234374859,nightlife,Madame Musur,363.0
+576,way,234738700,nightlife,Rocco Station,370.0
+576,way,234856668,mall,บางลำภูสรรพสินค้า,168.0
+576,way,342454536,school,Watsungwej School,235.0
+576,way,617439400,office,Central Dharma Testing Service Headquarters of Thailand,271.0
+576,way,623495702,office,Mahamakuta Rajavidyalaya Foundation,218.0
+576,way,626686384,office,MADD,372.0
+576,way,661623726,market,Norrarat Market,55.0
+576,way,1510184029,nightlife,Khok Wua,442.0
+576,way,1510184030,school,โรงเรียนพิมานวิทย์,450.0
+576,way,1510184034,nightlife,Is Orange,424.0
+576,way,1510189890,nightlife,Urbar,412.0
+576,way,1516178377,nightlife,Chart,389.0
+576,way,1516178394,nightlife,The One @ Khaosan,350.0
+576,way,1516352755,nightlife,Khaosan Bar,391.0
+576,way,1516352760,nightlife,Empire,363.0
+576,way,1516352763,nightlife,The Bucket2,364.0
+576,way,1516369239,nightlife,Rocco Bar (1976),429.0
+576,way,1517464368,school,Wat Chanasongkhram School,428.0
+228,node,3977890869,market,Market - telephone parts,328.0
+228,node,4460207573,office,Muang Thai Life Assurance,379.0
+228,node,5380087921,nightlife,Let the boy die,209.0
+228,node,5412275623,nightlife,Let the boy die,213.0
+228,node,6267584485,office,(unnamed),479.0
+228,node,9596590331,office,Yongkee Co. Ltd,329.0
+228,node,11703060914,market,Street food and fruits,206.0
+228,node,14306649486,office,Siam Autopart Export Limited Partnership,236.0
+228,way,164008838,hospital,Klang Hospital,77.0
+228,way,301157261,school,Wat Kanika Pol school,279.0
+228,way,333223549,mall,(unnamed),163.0
+228,way,628951506,office,สำนักงานวัดเทพศิรินทร์,460.0
+228,way,634921797,school,Wat Plubplachai School,426.0
+228,way,1391199964,school,Wat Phra Phiren School,402.0
+228,way,1468650645,school,Wat Disanukaram Schoot,258.0
+228,way,1510812671,market,Talat Kao,493.0
+228,way,1560745028,office,บริษัท สวนมะลิเซ็นเตอร์ จำกัด,466.0
+228,way,1560745032,office,Siam Ikeda Company Limited,473.0
+228,way,1560745038,office,ห้างหุ้นส่วนจำกัด อามาด้า-วาชิ,484.0
+228,way,1560745042,office,L.J.Kolkarn Limited Partnership,488.0
+228,way,1560745046,office,บริษัท ที.เอส.เอช.คิทเช่นแวร์ จำกัด,497.0
+228,way,1560747480,office,B.P. Sealtrack Company Limited,462.0
+228,way,1560752069,office,S.B. - Cera Company Limited,451.0
+228,way,1560752071,office,PKP Electric Company Limited,459.0
+228,way,1560754109,office,Yossayayont Company Limited,440.0
+228,way,1560754116,office,บริษัท มหานครมิทอล จำกัด,439.0
+228,way,1560754124,office,บริษัท ไทยรุ่งสตีล จำกัด,460.0
+228,way,1560754125,office,Quatre Architect,460.0
+228,way,1565822165,office,Boom Import Export Company Limited,452.0
+228,way,1565822170,office,Sriyont Phatana (1978) Company Limited,480.0
+228,way,1565822174,office,Prasert Sombat & Son Company Limited,436.0
+228,way,1565827530,office,Union Therm Company Limited,432.0
+228,way,1565827548,office,ห้างหุ้นส่วนจำกัด เหรียญบุญการพิมพ์ (1988),466.0
+228,way,1565827553,office,บริษัท อริยะ เอส.ที.เค. จำกัด,477.0
+228,way,1565827555,office,ห้างหุ้นส่วนจำกัด ช้วนเม่งเส็ง,484.0
+228,way,1565835408,office,(unnamed),415.0
+228,way,1565835409,office,บริษัท ไทยวิวัฒน์เกษม จำกัด,442.0
+228,way,1565843416,office,บริษัท นิวมิเล็นเนียม โปรดักส์ คาร์ จำกัด,307.0
+228,way,1565843429,office,ห้างหุ้นส่วนจำกัด ไทยฮินฮวด,388.0
+228,way,1565847548,office,Autolee Company Limited,461.0
+228,way,1565848693,office,Thaitong International Company Limited,481.0
+228,way,1565898697,office,บริษัท นิพัฒน์กลการ จำกัด,424.0
+228,way,1565898704,office,ห้างหุ้นส่วนจำกัด โอชิกาวา แก๊สเกต,425.0
+228,way,1565898707,office,บริษัท พี.วาย ออโต้ จำกัด,431.0
+228,way,1565898712,office,Chiap Teck Long Limited Partnership,440.0
+228,way,1565898714,office,Kia Textile Company Limited,444.0
+228,way,1565898718,office,Lom Yen Company Limited,451.0
+228,way,1565969626,office,P.T.Y. Auto Enterprise Company Limited,374.0
+228,way,1565973163,office,V.A.T. Import Export Company Limited,369.0
+228,way,1565973169,office,Kim Vanich Limited Partnership,387.0
+228,way,1565973171,office,S.C.L Motor Part Public Company Limited,393.0
+228,way,1565973176,office,Orantavee Company Limited,400.0
+228,way,1565973186,office,บริษัท พี.อาร์.ที.ซัพพลาย จำกัด,431.0
+228,way,1565973192,office,Metro Gaskets (2011) Limited Partnetship,409.0
+228,way,1565973195,office,Win Allird Company Limited,414.0
+228,way,1565995241,office,H.T. (Bangkok) Trading Company Limited,358.0
+228,way,1565997546,office,H.T. (Bangkok) Trading Company Limited,383.0
+228,way,1565997548,office,Suanmali Trading Limited Partnership,374.0
+228,way,1566010431,office,ห้างหุ้นส่วนจำกัด สหกิจเอเยนซี,396.0
+228,way,1566010433,office,บริษัท กิจไพบูลย์ค้ากระดาษ จำกัด,400.0
+228,way,1566034710,office,ห้างหุ้นส่วนจำกัด ส.สยามพานิช,408.0
+228,way,1568183540,office,S Siriyont Trading Company Limited,389.0
+228,way,1568183542,office,Runganant Autoparts Limited Partnership,400.0
+228,way,1568183623,office,S. Vira Engineering Company Limited,404.0
+228,way,1568184325,office,B.K. Stationery Center Limited Partnership,401.0
+228,way,1568184331,office,T. Phong Chareon Paisal Limited Partnership,396.0
+228,way,1568184334,office,Poly Belts Tech Company Limited,392.0
+228,way,1568187964,office,Food Dee Company Limited,417.0
+228,way,1568187968,office,Areeya S.T.K. Company Limited,428.0
+228,way,1568437152,office,Yuchiang (1992) Company Limited,377.0
+228,way,1568441309,office,มูลนิธิส่งเสริมวัฒนธรรม,385.0
+228,way,1568441828,office,Petch Phai Sarn Auto Parts Limited Partnership,392.0
+228,way,1568441833,office,B.B (1994) Company Limited,407.0
+228,way,1570012686,office,Cavalier Golbal Logistics Company Limited,296.0
+228,way,1570012687,office,Pinklao Marble & Granite Company Limited,296.0
+228,way,1570013170,office,Sritong Industrial Supply Company Limited,287.0
+228,way,1570013171,office,Aung Kim Teck Limited Partnership,288.0
+228,way,1570013180,office,Chaimungman Trading Company Limited,293.0
+228,way,1570018517,office,North Pole Light Trading Company Limited,299.0
+228,way,1570020965,office,Global Part Company Limited,303.0
+228,way,1570020967,office,M.C.P. Intertrade Limited Partnership,314.0
+228,way,1570020971,office,Teerachaiphaisarn Company Limited,328.0
+228,way,1570020998,office,We & Je Spareparts Company Limited,289.0
+228,way,1570029989,office,T.P.Rubber Industry Company Limited,338.0
+228,way,1570029990,office,Chua Brothers' Auto Supplies Limited Partnership,346.0
+228,way,1570033471,office,Seco Auto Part (Thailand) Company Limited,424.0
+228,way,1570033477,office,Unigrain Company Limited,442.0
+228,way,1570039150,office,บริษัท วัฒนาทูลแมชชีนเนอรี่ จำกัด,446.0
+228,way,1570428526,office,บริษัท น่ำเซ่งเฮง จำกัด,318.0
+228,way,1570435742,office,N.O.K. Autopart Company Limited,258.0
+228,way,1570436284,office,บริษัท มาลัย ฟู้ด แอนด์ ดริ๊งค์ จำกัด,227.0
+228,way,1570436286,office,Hang Siang Tong Limited Partnership,230.0
+228,way,1570436289,office,Bell T.S.M. Company Limited,252.0
+228,way,1570436305,office,Wattana Tool Commerce Company Limited,258.0
+228,way,1570436308,office,Chaluck Trading Company Limited,207.0
+228,way,1570436310,office,Thai Lily Towel Company Limited,209.0
+228,way,1570436312,office,Thai Pherm Sin Aoto Company Limited,211.0
+228,relation,15688652,mall,Klongthom Center,291.0
+179,node,1395881952,office,SM Tower,204.0
+179,node,3280551361,mall,SM Tower,180.0
+179,node,5388638318,station,Sanam Pao,391.0
+179,way,124851954,hospital,Phyathai 2 Hospital,104.0
+250,node,4416932793,school,Satit Prasarnmit School International Programme,389.0
+250,node,6115990586,office,Shopee,209.0
+250,node,6801730685,office,"Four Wheel Travel Co., Ltd. 4WT",398.0
+250,node,7787093465,station,Asok,231.0
+250,node,9602471706,office,Expressway Authority of Thailand Building,288.0
+250,node,9604633542,office,"Deethavorn Accounting Co., Ltd.",408.0
+250,node,10578821541,nightlife,Q&A Bar,460.0
+250,node,11360394188,office,Student Council Office,431.0
+250,node,12282629875,school,Wat Uthai Tharam School,398.0
+250,node,12805950167,station,Phetchaburi,286.0
+250,node,13700225563,office,Ingenieurbüro 4WT,403.0
+250,way,329745925,hospital,Rutnin Eye Hospital,383.0
+250,way,329745926,university,Srinakharinwirot University Prasarnmit Campus,422.0
+250,way,331967740,hospital,Asoke Skin Hospital,311.0
+250,way,560325425,office,Panasonic,495.0
+250,way,783792713,nightlife,La Belle Entertainment Comples,89.0
+250,way,1158719599,market,Mix Market,229.0
+250,way,1272047869,office,Bangkok Expressway Public Company Limited,257.0
+1076,node,305693940,station,Pho Nimit,255.0
+1076,way,296528239,school,โรงเรียนวัดโพธินิมิตร,294.0
+188,node,12362448848,office,Pisuthkomol Company Limited,280.0
+188,node,12362448865,office,Trio Trading Company Limited,266.0
+188,node,12362449052,office,Kree-Thai Construction Company Limited,355.0
+188,way,157477075,office,L.P.N. Tower,203.0
+188,way,198801994,school,Nonsi Withaya School,453.0
+188,way,1216883032,school,Wat Chong Lom School,159.0
+188,way,1225006738,office,(unnamed),482.0
+188,way,1227719729,office,อาคารโกลเด้นกรุ๊พ,225.0
+186,node,3096831601,market,Homegate Real Estate Co. Ltd.,497.0
+186,node,12199215508,station,ถนนจันทน์ใต้ (ขาเข้า),261.0
+186,node,12199215509,station,ถนนจันทน์ใต้ (ขาออก),337.0
+186,node,13112538849,office,Advance Systems Co. Ltd.,397.0
+186,way,154773946,mall,Central Rama 3,300.0
+186,way,320617483,mall,The Up Rama 3,228.0
+186,way,1216878471,office,"Thaifil Technology Co., Ltd.",385.0
+186,way,1225006738,office,(unnamed),408.0
+186,way,1419580121,office,Thai Jain Association,347.0
+1063,way,1451086915,office,Bureau of the Royal Household,297.0
+1063,way,1451105105,university,สถาบันเทคโนโลยีจิตรลดา,346.0
+1063,way,1451105159,school,โรงเรียนจิตรลดาวิชาชีพ,298.0
+120,node,280239362,station,Sutthisan,41.0
+120,node,9169146887,office,Serve Click,279.0
+120,way,331795216,office,Phatra Securities Public Company Limited,290.0
+120,way,635566323,office,(unnamed),330.0
+120,way,1326152770,office,Advanced Information Technology PCL,221.0
+414,node,4592386490,mall,Lam Zin Thai,490.0
+414,node,12506857264,school,โรงเรียนวัดประยุรวงศาวาส,481.0
+414,node,12506857265,school,Santacruzsuksa School,424.0
+414,node,13377689098,station,Santa Cruz Church,410.0
+414,node,14038808477,market,Flower Market,265.0
+414,way,349647339,school,Suankularb Wittayalai School,299.0
+414,way,616310543,university,"Poh-Chang Academy of Arts, Rajamangala University of Technology Rattanakosin",474.0
+414,way,1382638055,market,I.C.P. Flower market,382.0
+414,way,1382638064,market,ตลาดส่งเสริมเกษตรไทย,307.0
+414,way,1384562937,office,การไฟฟ้านครหลวงเขตวัดเลียบ,293.0
+414,way,1423814928,market,Pak Khlong Talat,240.0
+414,way,1467760162,office,City Law Enforcement Department,320.0
+414,way,1467760173,nightlife,white space,378.0
+414,relation,20583533,market,(unnamed),351.0
+1060,node,3977890871,nightlife,El Chiringuito,442.0
+1060,node,3977891363,nightlife,Tep bar,400.0
+1060,node,4462974992,office,มังกร2. จิระโรยขนส่ง,284.0
+1060,node,5119301583,office,State Railway of Thailand,316.0
+1060,node,5119307958,office,Railway Police Division,317.0
+1060,node,5230304422,nightlife,Ba Hao,350.0
+1060,node,5365430335,nightlife,Pi Jiu Bar - craft beer,345.0
+1060,node,5411866268,nightlife,Asia today cocktail bar,386.0
+1060,node,5540582321,nightlife,yauwara,459.0
+1060,node,6036779085,nightlife,Beer Bar,373.0
+1060,node,7769630266,station,Bangkok,417.0
+1060,node,10578821441,nightlife,Shuushuu.hiddenplace,431.0
+1060,node,10905313159,office,Pornchai Siam Company Limited,380.0
+1060,node,10911339518,office,"PARKPUME STEEL TRADE CO., LTD.",378.0
+1060,node,10911339542,office,"Rianthong Tool Co., Ltd.",408.0
+1060,node,10911339596,office,"RUAM PAIBOON LOHA CO., LTD.",499.0
+1060,node,10911339598,office,บริษัท สหสันติ์ จำกัด,347.0
+1060,node,10998234682,station,Bangkok Station (Hua Lamphong),350.0
+1060,node,11377008318,nightlife,Thansamai room,256.0
+1060,node,11764738269,nightlife,TAX,374.0
+1060,node,12330755205,office,State Railway of Thailand HQ,441.0
+1060,node,12409925501,nightlife,Independence Cocktail Bar,383.0
+1060,node,14069651001,nightlife,G.O.D (Genius in Drugs),379.0
+1060,way,333223515,school,Debsirin School,423.0
+1060,way,628951506,office,สำนักงานวัดเทพศิรินทร์,490.0
+1060,way,634921797,school,Wat Plubplachai School,419.0
+1060,way,664016873,office,(unnamed),474.0
+1060,way,664331018,school,Wat Duang Khae School,418.0
+1060,way,737051298,school,Saipanya School Under the Royal Patronage of her Majesty the Queen,73.0
+1060,way,1173704753,office,"YONGCHAROEN STATIONERY CENTER CO., LTD.",408.0
+1060,way,1196719708,office,Kim Seng Thai,328.0
+1060,way,1223810765,office,"Chanaphant Industry Co., Ltd.",441.0
+1060,way,1241297503,office,อ็กเซ้ง,486.0
+1060,way,1305599193,nightlife,Chinatown Yacht Club,416.0
+1060,way,1305599200,nightlife,ToT,398.0
+1060,way,1305599202,nightlife,Brown Sugar,393.0
+1060,way,1305599204,nightlife,HE.HA.PA.MAO,388.0
+1060,way,1365467948,office,บริษัท โสภณเอ็นเตอร์ไพรส์ จำกัด,485.0
+1060,way,1453806860,mall,I’m Chinatown,497.0
+127,node,280240577,station,Lat Phrao,459.0
+127,node,5159221826,office,"Tech to Bot Co., Ltd.",377.0
+127,node,8717933838,station,Lat Phrao,338.0
+127,way,1532727114,office,Office of the Judiciary,247.0
+127,relation,21034588,office,Judicial Training Institute,124.0
+277,node,4411709995,nightlife,Sky Train Jazz Bar,410.0
+277,node,4414930192,school,MORU Epidemiology,498.0
+277,node,5391611863,station,Victory Monument,244.0
+277,node,11189886758,market,Fashion walk,74.0
+277,way,47062931,market,Victory Point,55.0
+277,way,125735340,hospital,Rajavithi Hospital,294.0
+277,way,156924967,hospital,(unnamed),351.0
+277,way,158185684,mall,Century The Movie Plaza,336.0
+277,way,176332761,mall,Center One,74.0
+277,way,178788073,hospital,Dermatological Institute,348.0
+277,way,178788075,hospital,Queen Sirikit National Institute of Child Health,414.0
+277,way,203906311,mall,Victory Hub,117.0
+277,way,203906321,office,The Girl Guide Association of Thailand,136.0
+277,way,203908553,school,Dusit Commercial School,243.0
+277,way,203908554,university,Boromarajonani College of Nursing,324.0
+277,way,230903171,mall,King Power Duty Free Complex,494.0
+277,way,626817132,nightlife,Saxophone Pub and Restaurant,97.0
+277,way,676982744,school,The Brain,204.0
+370,node,4532243704,market,Na Krung Thewes,240.0
+370,node,5291373513,office,มูลนิธิกฤตานุสรณ์,190.0
+370,node,7054343386,nightlife,baan Bangkok local craft beer,463.0
+370,node,11575695731,market,(unnamed),37.0
+370,node,11575740659,market,(unnamed),95.0
+370,node,11575743173,market,(unnamed),155.0
+370,node,12620679797,station,National Library,374.0
+370,way,176820821,office,Privy Purse Bureau,299.0
+370,way,295662373,office,Cooperatives Promotion Department,234.0
+370,way,333233961,office,National Archives,394.0
+370,way,347551555,office,National Library,344.0
+370,way,347551556,university,Rajamangala University of Technology Phra Nakhon Thewet Campus,130.0
+370,way,347551562,office,Seameo Spafa,258.0
+370,way,347980907,office,Bank of Thailand (Head Office),368.0
+370,way,348357820,office,(unnamed),264.0
+370,way,354927427,office,Suankularb Wittayalai Alumni Association,459.0
+370,way,354927429,office,"Foundation of King Rama Nine, The Great",253.0
+370,way,364953206,market,(unnamed),226.0
+370,way,533087868,office,Bangkok Phetcharat (1957) Company Limited,431.0
+370,way,533087885,school,Satri Woranat School,282.0
+370,way,533597559,office,Phradabos Foundation,283.0
+370,way,542888862,office,สมาคมชาวจันทบุรี,350.0
+370,way,542888868,office,(unnamed),352.0
+370,way,542892109,office,National Olympic Committee of Thailand,320.0
+370,way,542892717,office,มูลนิธิโอลิมปิคแห่งประเทศไทย,314.0
+370,way,542913133,office,Porn Prom Metal Public Company Limited,447.0
+370,way,542917851,office,"P.P, House",226.0
+370,way,544469857,office,Sufficiency School Centre,331.0
+370,way,544524375,office,(unnamed),228.0
+370,way,544534271,office,(unnamed),301.0
+370,way,548357181,office,Solar PPM Company Limited,433.0
+370,way,550393274,office,P.S. Accounting Office Company Limited,91.0
+370,way,550400494,office,(unnamed),207.0
+370,way,552021994,office,Office of the Council of State,347.0
+370,way,566946975,office,Fine Arts Department,280.0
+370,way,583681543,office,Krung Kasem Limited Partnership,75.0
+370,way,1574419601,school,Wat Thewarat Kunchon School,436.0
+370,way,1574419602,university,Rajamangala University of Technology Phra Nakhon Chotivet Campus,307.0
+619,node,311073584,nightlife,Molly Malones,400.0
+619,node,444402362,university,Faculty of Political Science,400.0
+619,node,444402369,university,Faculty of Economics,423.0
+619,node,444402371,university,Faculty of Commerce and Accountancy,490.0
+619,node,451697335,station,Sala Daeng,288.0
+619,node,1678653018,nightlife,Sunrise Tacos Mexican Grill 24 hours,308.0
+619,node,1799274689,office,Ruamkatanyu Foundation,493.0
+619,node,1856585259,nightlife,(unnamed),332.0
+619,node,1932279682,nightlife,Woodball,480.0
+619,node,2106372780,university,Faculty of Medicine,456.0
+619,node,2108520181,mall,Central Silom Complex,380.0
+619,node,2156104165,market,Patpong Night Market,322.0
+619,node,2398070813,nightlife,O'Reilly's Irish Pub,276.0
+619,node,2398070817,nightlife,Telephone Pub,282.0
+619,node,2398070818,nightlife,The Balcony,274.0
+619,node,2402667070,nightlife,Star of Light,264.0
+619,node,3083236042,nightlife,DJ Station,270.0
+619,node,3083236044,nightlife,G.O.D. Club,249.0
+619,node,3083236052,nightlife,The Barbican,147.0
+619,node,4356324894,nightlife,Music Cafe,297.0
+619,node,4665562594,nightlife,Bada Bing,317.0
+619,node,4665562595,nightlife,Black Pagoda,293.0
+619,node,4665569199,nightlife,Rainbow Dragon Silom,307.0
+619,node,4665569200,nightlife,Crystal Palace,302.0
+619,node,4665576495,nightlife,Electricblue,306.0
+619,node,4665580292,nightlife,The Strip,320.0
+619,node,4665596791,nightlife,BarBar Fetish Club,327.0
+619,node,4665597494,nightlife,Glamour,297.0
+619,node,4665598094,nightlife,Taruto,345.0
+619,node,4665598098,nightlife,King's Garden,281.0
+619,node,4665598392,office,True,388.0
+619,node,4665598393,nightlife,Cosmos,289.0
+619,node,4665599089,office,True,327.0
+619,node,4665599092,nightlife,Crowne Royal,304.0
+619,node,4740942521,office,AIS,423.0
+619,node,4783766643,nightlife,The Sun Tawan Club,439.0
+619,node,4825202823,nightlife,Telephone Bar,338.0
+619,node,4841595724,office,The Work Loft,328.0
+619,node,4945796921,nightlife,Telephone Bar,283.0
+619,node,4954022521,nightlife,Fork & Cork Jazz Bar,263.0
+619,node,5219745322,nightlife,The Pintsman,486.0
+619,node,5303210927,nightlife,Whiteline,496.0
+619,node,5394515521,nightlife,Pink Panther,226.0
+619,node,6032448685,nightlife,Alter Hours,490.0
+619,node,6263926889,nightlife,Me wine shop,338.0
+619,node,6399939185,office,Immigration Office,346.0
+619,node,6512253788,nightlife,JJ’s Music Bar,269.0
+619,node,6512256290,nightlife,The Paddy Field,309.0
+619,node,6512256291,nightlife,Fresh Boys,231.0
+619,node,6976115523,office,"I.C.P. Chemicals Co.,Ltd",180.0
+619,node,7029346686,nightlife,The Stranger Bar (House of Drag Queens),277.0
+619,node,7090675458,nightlife,Shenanigans Irish Sportsbar,267.0
+619,node,7310763085,office,อาคารเฉลิม บูรณะนนท์,305.0
+619,node,9626503617,office,Dtac,358.0
+619,node,9676230924,office,Horizon Software Bangkok,205.0
+619,node,9702921494,station,Wat Hua Lamphong Bus Terminal,383.0
+619,node,10288755909,office,ANA Airlines Office,395.0
+619,node,10296502409,nightlife,(unnamed),277.0
+619,node,10638664715,office,PLEARN Space,475.0
+619,node,10872929617,office,Dr. Boonsanong Boonyothayan Meeting Room,447.0
+619,node,10872929618,office,Wichitchai Amornkul Meeting Room,454.0
+619,node,11015243216,office,"PPN Natural Co., Ltd.",436.0
+619,node,11127493338,mall,Montien Mall,222.0
+619,node,11179012923,office,พาตะวันการ์ด,344.0
+619,node,11228672008,nightlife,Atmos,299.0
+619,node,11228672010,nightlife,Hyde & Seek,304.0
+619,node,11228672011,nightlife,throwback,310.0
+619,node,11228718249,nightlife,Top G,304.0
+619,node,11337807770,nightlife,Silver Sand Silom,338.0
+619,node,11454972675,nightlife,Vesper,445.0
+619,node,11454972677,office,"FMA Group Co.,Ltd.",449.0
+619,node,12298356783,nightlife,Old Other Office Bar,232.0
+619,node,12640894703,nightlife,Chit Hole Surawong,243.0
+619,node,12803589960,station,Si Lom,431.0
+619,node,12803915078,station,Sam Yan,388.0
+619,node,13844079924,nightlife,Horn,294.0
+619,node,13972154101,nightlife,TUFF Bar,97.0
+619,node,14324926859,office,Stockholm Environment Institute Asia center,364.0
+619,way,30135300,mall,Silom Complex,363.0
+619,way,31971877,office,Thai Red Cross Society,195.0
+619,way,31974134,hospital,King Chulalongkorn Memorial Hospital,332.0
+619,way,31989428,university,Srisavarindhira Thai Red Cross Institute of Nursing,142.0
+619,way,33071027,mall,(unnamed),423.0
+619,way,39724262,mall,Silom Edge,303.0
+619,way,43268017,mall,Thaniya Building,259.0
+619,way,200890473,office,(unnamed),425.0
+619,way,200890475,mall,Thaniya Tower,217.0
+619,way,200980891,office,Jim Thompson Thai Silk,72.0
+619,way,200980892,office,(unnamed),458.0
+619,way,200980893,office,(unnamed),381.0
+619,way,200980898,office,(unnamed),454.0
+619,way,231413622,hospital,Bangkok Christian Hospital,388.0
+619,way,231413690,office,C.C.T. Building,322.0
+619,way,737051307,school,Buddhajakwittaya,434.0
+619,way,1199777945,office,King Wai Insurance Public Company Limited,161.0
+619,way,1211833971,office,"Winner Realty Co., Ltd.",448.0
+619,way,1212014273,office,"Bangkok Servex Co., Ltd.",499.0
+619,way,1221009989,office,S. Silom Store Limited Partnership,403.0
+619,way,1226660066,nightlife,Top House BKK,280.0
+619,way,1234233445,office,"Silom Forest Co., Ltd.",450.0
+619,way,1234233465,office,"FMA Group Co.,Ltd.",454.0
+619,way,1234233844,nightlife,Mash,413.0
+619,way,1266545783,office,Central Park Offices,442.0
+619,way,1286210639,market,(unnamed),407.0
+1071,node,280240589,station,Kamphaeng Phet,358.0
+1071,node,1285516977,station,Saphan Khwai,478.0
+1071,node,2107224382,station,Phet Kamphaeng MRT,273.0
+1071,node,7407702704,nightlife,Sodchuen Bar,214.0
+1071,node,7407702795,nightlife,Brio Bistro & Bar,223.0
+1071,node,10093297117,nightlife,(unnamed),284.0
+1071,way,37911198,market,Chatuchak Market,294.0
+1071,way,156639205,market,Or Tor Kor Market,400.0
+1071,way,204144790,university,Civil Aviation Institute,373.0
+1071,way,204144799,office,Department of Land Transport,286.0
+1071,way,209558878,mall,Bangsue Junction,400.0
+1071,way,389358685,school,Wat Phai Tan School,366.0
+1071,way,389907865,mall,Mixture Chatuchak,407.0
+1071,way,1293425919,market,The Camp Vintage Flea Market,347.0
+256,node,5694644158,nightlife,Fat Cow On The Roof,312.0
+256,way,25745689,mall,Big C Supercenter,378.0
+256,way,31141613,mall,Platinum Fashion Mall,472.0
+256,way,200742728,office,(unnamed),360.0
+256,way,201068611,hospital,Jetanin Institute for Assisted Reproduction,276.0
+256,way,229970775,mall,The Palladium World Shopping,223.0
+256,way,331967768,office,Vanit Building 1,412.0
+256,way,332660363,office,(unnamed),177.0
+256,way,332660369,office,(unnamed),129.0
+256,way,332660407,office,(unnamed),51.0
+256,way,332660408,office,(unnamed),220.0
+256,way,332660413,office,(unnamed),142.0
+256,way,332660414,office,(unnamed),437.0
+256,way,333177987,office,(unnamed),168.0
+256,way,406447104,mall,Baiyoke Gallery,498.0
+256,way,536840052,office,Vanit Building 2,428.0
+256,way,538798647,office,(unnamed),490.0
+256,way,539806478,mall,Platinum Pop,267.0
+256,way,539808416,mall,The 19th @ Chidlom,356.0
+256,way,1525861045,market,(unnamed),230.0
+256,way,1562804273,mall,Watergate Pavillion,286.0
+395,node,1618710941,nightlife,(unnamed),384.0
+395,node,5291890521,nightlife,(unnamed),257.0
+395,node,6255804090,nightlife,Swing Bar,101.0
+395,node,7041806402,market,Amulet Market,449.0
+395,node,7557965685,office,สภาหอการค้าแห่งประเทศไทย,359.0
+395,node,10792898503,office,"Hua Thai Brother Enteprise 2530 Co., Ltd.",314.0
+395,node,10792926749,office,Ekpaisan Machinetool Company Limited,311.0
+395,node,11102310980,office,World Safety Alarm,328.0
+395,node,11102316434,office,จื้อเฮียบเฮง,371.0
+395,node,11102316480,office,"Thana Siri Diesel Co., Ltd.",396.0
+395,node,11446397369,nightlife,Penquin Village chill bar,457.0
+395,node,11953877412,nightlife,Taisoon Bar,314.0
+395,node,12339197499,nightlife,Lee La,423.0
+395,node,12651721701,market,Food market,297.0
+395,node,12915497488,market,Trok Mor Morning Market,358.0
+395,node,13333712281,office,"Damrongthan Justice Provision Center, Ministry of Interior",455.0
+395,node,13333712298,office,Anti-Corruption Center,468.0
+395,node,13901766573,office,มูลนิธิสัตยาไส,474.0
+395,way,88336374,school,"Phrapariyatthamma School, Ho Tissathevaphithan",334.0
+395,way,490320289,market,Lang Wat Ratchanatda Community Flea Market,353.0
+395,way,1004865014,market,San Chao Pho Suea Lottery Market,462.0
+395,way,1013619860,office,Aksorn Charoen Tat A.C.T. (25) Company Limited,350.0
+395,way,1013619863,office,Aksorn Education Public Company Limited,423.0
+395,way,1191874033,hospital,The Red Cross Health Station 2,485.0
+395,way,1194923900,office,Wat Suthat Thepwararam Office,245.0
+395,way,1194923979,school,Wat Suthat School,311.0
+395,way,1194923981,office,Attharama Rachanusorn Foundation,316.0
+395,way,1230259743,market,ตลาดนัดหลังศาลากลางฯ,332.0
+395,way,1265989684,office,บริษัท เจ เอช แอล เทรดดิ้ง จำกัด,499.0
+395,way,1265989690,office,บริษัท สหพัฒนากระดาษ จำกัด,475.0
+395,way,1265989693,office,ห้างหุ้นส่วนจำกัด ไทยมิตรอาภรณ์,462.0
+395,way,1453912733,office,บริษัท เจ.เค.ที. โอโตพาร์ท จำกัด,247.0
+395,way,1455533939,office,รัตนคดีทนายความ,257.0
+395,way,1455534779,office,สำนักงานกู้ศักดิ์และเพื่อนทนายความ,280.0
+395,way,1456678129,office,The Vighanesa Foundation,248.0
+395,way,1458114882,office,Chayapat Law Office,365.0
+395,way,1466731011,office,ป.วิศวะกร,159.0
+395,way,1505611621,school,Wat Mahannapharam School,418.0
+395,way,1506652029,office,V.P.B. Commercial Company Limited,357.0
+395,way,1506652033,office,Great Wall Tours,408.0
+395,way,1525151066,school,Wat Ratchanaddaram School,472.0
+395,way,1525152264,nightlife,There Bar,482.0
+395,way,1536898440,office,Chongsuphap Company Limited,500.0
+395,way,1569468058,school,Bharat Vidyalaya School,146.0
+395,way,1569468059,school,Benjamarachalai School,108.0
+395,relation,2380281,office,Bangkok City Hall,253.0
+395,relation,20505835,market,Samran Rat Fresh Market,277.0
+569,node,1756609826,nightlife,White Line,398.0
+569,node,2305925283,nightlife,Zoo bar,498.0
+569,node,3977891081,market,Street food market,455.0
+569,node,5473901525,nightlife,Kū bar,442.0
+569,node,10303754710,nightlife,Decommune,454.0
+569,node,12518604310,nightlife,Two Palms Taproom,411.0
+569,node,13517035401,nightlife,AsSajan,309.0
+569,way,31987455,office,Economic And Social Commission For Asia And The Pacific Headquarter,412.0
+569,way,176755823,office,(unnamed),312.0
+569,way,203053776,school,Mathayom Wat Makutkasat School,474.0
+569,way,333223514,school,Wat Sommanat School,403.0
+569,way,348393897,office,Ministry of Agriculture and Cooperatives,111.0
+569,way,348393898,office,Ministry of Transport,107.0
+569,way,348395077,office,Ministry of Tourism and Sports,82.0
+569,way,898017626,office,กองกำกับการสวัสดิภาพเด็กและสตรี,262.0
+569,way,1227631974,office,Suriyatham Notary,500.0
+569,way,1227631977,office,C.A.T. Pharmaceutical Limited Partnership,492.0
+569,way,1352954210,nightlife,Two Palms Taproom,410.0
+569,way,1527453354,office,Forest Industry Organization,266.0
+569,relation,18721909,office,Agricultural Land Reform Office,293.0
+411,node,1097723846,nightlife,Jazz Happens,191.0
+411,node,1359758188,nightlife,Gazebo,442.0
+411,node,2162462905,nightlife,Asahi,411.0
+411,node,2398862893,nightlife,(unnamed),354.0
+411,node,2402042275,nightlife,Gypsy's Lips,343.0
+411,node,2404586668,nightlife,Hippie de Bar,455.0
+411,node,2405819499,nightlife,The Club,484.0
+411,node,2425075615,nightlife,(unnamed),134.0
+411,node,2428973176,mall,D&D Plaza,494.0
+411,node,2428973190,nightlife,Shamrock,492.0
+411,node,2429807833,nightlife,Au-Thong,403.0
+411,node,2429807837,nightlife,(unnamed),372.0
+411,node,2777701643,nightlife,Happy bar,475.0
+411,node,3536107975,nightlife,Cha's Bar,497.0
+411,node,3600379622,nightlife,Superflow Beach Club,467.0
+411,node,3894809422,school,Baanchao Yoga,12.0
+411,node,4257984189,nightlife,Khao San Road,405.0
+411,node,4356839992,nightlife,Cheap buckets,480.0
+411,node,4356841691,nightlife,La Lance,471.0
+411,node,4793620322,nightlife,The Bar Has No Name,460.0
+411,node,4967157524,nightlife,Dock 13 / Sheepshank,83.0
+411,node,5234480623,nightlife,Beer & Cider House,428.0
+411,node,5394515522,nightlife,Gangster Bar,329.0
+411,node,5835645103,station,Kllong Banglamphu (not operated),379.0
+411,node,6167718985,station,Phra Sumen Fort,184.0
+411,node,6241894685,nightlife,Alley cat,227.0
+411,node,6315516885,nightlife,Gun cocktails (cheap cocktails and beer),375.0
+411,node,6326834286,nightlife,Thon Buri Bar,283.0
+411,node,6365652188,nightlife,Madame Musur,122.0
+411,node,7054560386,nightlife,sunset rooftop bar,330.0
+411,node,7100002085,nightlife,Boom boom shop,354.0
+411,node,7116911085,nightlife,The Exile,441.0
+411,node,10536354910,nightlife,Tropical Galaxy,464.0
+411,node,11584136673,nightlife,Rocco Club,412.0
+411,node,13845392512,nightlife,Change,453.0
+411,node,13845392513,office,Rainbow Export Office,455.0
+411,node,13980424271,station,Sanam Luang,492.0
+411,node,14111546801,nightlife,"Juices, fruits",296.0
+411,way,169953605,office,Office of the Council of State Building 2,387.0
+411,way,169953607,nightlife,Gecko Bar,156.0
+411,way,169953616,office,United Nations Children's Fund Thailand,289.0
+411,way,198458856,mall,Tang Hua Seng,363.0
+411,way,204273319,office,UN Industrial Development Organization,265.0
+411,way,206198132,nightlife,Adhere the 13th Rules,402.0
+411,way,206198154,nightlife,Murmur,446.0
+411,way,206855824,office,UN Food & Agriculture Organization,167.0
+411,way,229964018,office,Regional Revenue Office 3,427.0
+411,way,234351065,office,สำนักสีลจารินี,314.0
+411,way,234351081,school,Kumon,223.0
+411,way,234374859,nightlife,Madame Musur,114.0
+411,way,234856668,mall,บางลำภูสรรพสินค้า,470.0
+411,way,342454536,school,Watsungwej School,259.0
+411,way,661623726,market,Norrarat Market,433.0
+411,way,1501742286,university,มหาวิทยาลัยมหิดล (เชิงสะพานสมเด็จพระปิ่นเกล้า),492.0
+411,way,1516178377,nightlife,Chart,468.0
+411,way,1516178394,nightlife,The One @ Khaosan,487.0
+411,way,1516352755,nightlife,Khaosan Bar,459.0
+411,way,1517464368,school,Wat Chanasongkhram School,354.0
+176,node,280240585,station,Chatuchak Park,151.0
+176,node,5388599065,station,Mo Chit,121.0
+176,node,7407702704,nightlife,Sodchuen Bar,280.0
+176,node,12428810731,market,Living animals,457.0
+176,way,37911198,market,Chatuchak Market,347.0
+176,way,121239918,mall,JJ Mall,457.0
+176,way,204144790,university,Civil Aviation Institute,198.0
+176,way,204144799,office,Department of Land Transport,424.0
+176,way,389907865,mall,Mixture Chatuchak,285.0
+139,node,4617393496,office,Ais,381.0
+139,node,6966466946,station,Ha Yaek Lat Phrao,198.0
+139,node,11369871949,market,Liabduan Danneramit Night Market,335.0
+139,way,157668553,mall,Central Ladprao,294.0
+139,way,157668564,mall,The One Park,387.0
+139,way,208501778,school,Horwang School,239.0
+139,way,395155243,office,Spaces,296.0
+230,way,175683949,university,Royal Thai Army Command and General Staff College,355.0
+230,way,1374620208,school,โรงเรียนวัดประชาระบือธรรม,277.0
+230,way,1383252071,university,วิทยาลัยการทัพบก,382.0
+230,way,1387427469,office,B.C.P. Construction Limited Partnership,206.0
+230,way,1393471986,office,"Phai Boon Comercial Co., Ltd",483.0
+230,way,1410382650,university,International College of Dentistry Walailak University,323.0
+230,way,1434654412,office,สำนักงานสรรพากรพื้นที่สาขาดุสิต,27.0
+123,node,280240577,station,Lat Phrao,263.0
+123,node,4474488367,nightlife,Champions Sports Bar,424.0
+123,node,8717933838,station,Lat Phrao,182.0
+123,node,10960876230,office,Secure-D Center,254.0
+123,way,390232213,market,Suan Lum Night Bazaar,248.0
+1368,way,176820822,office,Government House of Thailand,220.0
+1368,way,176820827,university,Rajamangala University of Technology Phra Nakhon,140.0
+1368,way,333223514,school,Wat Sommanat School,334.0
+1368,way,348393135,office,Office of the Civil Service Commission,130.0
+1368,way,348393136,office,Office of the National Anti-Corruption Commission,210.0
+1368,way,348393137,office,Office of the Public Sector Development Commission,185.0
+1368,way,348422628,school,Matthayom Wat Benchamabophit School,323.0
+1368,way,348422630,school,โรงเรียนเบญจมบพิตร,178.0
+1368,way,349019456,school,Rajavinit Matthayom School,137.0
+1368,way,1227629880,office,Thai-Khu-Fah Building,162.0
+1368,way,1227631974,office,Suriyatham Notary,377.0
+1368,way,1227631977,office,C.A.T. Pharmaceutical Limited Partnership,384.0
+1368,way,1451105105,university,สถาบันเทคโนโลยีจิตรลดา,474.0
+1368,way,1527453354,office,Forest Industry Organization,498.0
+412,node,1097723846,nightlife,Jazz Happens,193.0
+412,node,1359758188,nightlife,Gazebo,443.0
+412,node,2162462905,nightlife,Asahi,410.0
+412,node,2398862893,nightlife,(unnamed),354.0
+412,node,2402042275,nightlife,Gypsy's Lips,344.0
+412,node,2404586668,nightlife,Hippie de Bar,455.0
+412,node,2405819499,nightlife,The Club,484.0
+412,node,2425075615,nightlife,(unnamed),136.0
+412,node,2428973176,mall,D&D Plaza,494.0
+412,node,2428973190,nightlife,Shamrock,493.0
+412,node,2429807833,nightlife,Au-Thong,403.0
+412,node,2429807837,nightlife,(unnamed),372.0
+412,node,2777701643,nightlife,Happy bar,476.0
+412,node,3536107975,nightlife,Cha's Bar,496.0
+412,node,3600379622,nightlife,Superflow Beach Club,468.0
+412,node,3894809422,school,Baanchao Yoga,13.0
+412,node,4257984189,nightlife,Khao San Road,406.0
+412,node,4356839992,nightlife,Cheap buckets,480.0
+412,node,4356841691,nightlife,La Lance,471.0
+412,node,4793620322,nightlife,The Bar Has No Name,458.0
+412,node,4967157524,nightlife,Dock 13 / Sheepshank,83.0
+412,node,5234480623,nightlife,Beer & Cider House,427.0
+412,node,5394515522,nightlife,Gangster Bar,331.0
+412,node,5835645103,station,Kllong Banglamphu (not operated),378.0
+412,node,6167718985,station,Phra Sumen Fort,183.0
+412,node,6241894685,nightlife,Alley cat,229.0
+412,node,6315516885,nightlife,Gun cocktails (cheap cocktails and beer),376.0
+412,node,6326834286,nightlife,Thon Buri Bar,282.0
+412,node,6365652188,nightlife,Madame Musur,123.0
+412,node,7054560386,nightlife,sunset rooftop bar,330.0
+412,node,7100002085,nightlife,Boom boom shop,355.0
+412,node,7116911085,nightlife,The Exile,440.0
+412,node,10536354910,nightlife,Tropical Galaxy,464.0
+412,node,11584136673,nightlife,Rocco Club,413.0
+412,node,13845392512,nightlife,Change,454.0
+412,node,13845392513,office,Rainbow Export Office,456.0
+412,node,13980424271,station,Sanam Luang,494.0
+412,node,14111546801,nightlife,"Juices, fruits",297.0
+412,way,169953605,office,Office of the Council of State Building 2,389.0
+412,way,169953607,nightlife,Gecko Bar,157.0
+412,way,169953616,office,United Nations Children's Fund Thailand,290.0
+412,way,198458856,mall,Tang Hua Seng,362.0
+412,way,204273319,office,UN Industrial Development Organization,264.0
+412,way,206198132,nightlife,Adhere the 13th Rules,401.0
+412,way,206198154,nightlife,Murmur,445.0
+412,way,206855824,office,UN Food & Agriculture Organization,168.0
+412,way,229964018,office,Regional Revenue Office 3,428.0
+412,way,234351065,office,สำนักสีลจารินี,316.0
+412,way,234351081,school,Kumon,222.0
+412,way,234374859,nightlife,Madame Musur,115.0
+412,way,234856668,mall,บางลำภูสรรพสินค้า,470.0
+412,way,342454536,school,Watsungwej School,257.0
+412,way,661623726,market,Norrarat Market,432.0
+412,way,1501742286,university,มหาวิทยาลัยมหิดล (เชิงสะพานสมเด็จพระปิ่นเกล้า),493.0
+412,way,1516178377,nightlife,Chart,469.0
+412,way,1516178394,nightlife,The One @ Khaosan,487.0
+412,way,1516352755,nightlife,Khaosan Bar,460.0
+412,way,1517464368,school,Wat Chanasongkhram School,355.0
+119,node,280239362,station,Sutthisan,24.0
+119,node,9169146887,office,Serve Click,289.0
+119,way,331795216,office,Phatra Securities Public Company Limited,301.0
+119,way,635566323,office,(unnamed),350.0
+119,way,1326152770,office,Advanced Information Technology PCL,255.0
+118,node,280239362,station,Sutthisan,36.0
+118,node,3724581567,nightlife,60's Tree Bar,498.0
+118,node,9169146887,office,Serve Click,302.0
+118,way,331795216,office,Phatra Securities Public Company Limited,314.0
+118,way,635566323,office,(unnamed),355.0
+118,way,1326152770,office,Advanced Information Technology PCL,271.0
+68,node,3977890869,market,Market - telephone parts,474.0
+68,node,9596590331,office,Yongkee Co. Ltd,140.0
+68,node,10792898503,office,"Hua Thai Brother Enteprise 2530 Co., Ltd.",426.0
+68,node,10792926749,office,Ekpaisan Machinetool Company Limited,373.0
+68,node,11953877412,nightlife,Taisoon Bar,491.0
+68,node,12339197499,nightlife,Lee La,321.0
+68,node,14306649486,office,Siam Autopart Export Limited Partnership,278.0
+68,way,164008838,hospital,Klang Hospital,362.0
+68,way,333223549,mall,(unnamed),216.0
+68,way,1391199964,school,Wat Phra Phiren School,271.0
+68,way,1468650645,school,Wat Disanukaram Schoot,67.0
+68,way,1560747480,office,B.P. Sealtrack Company Limited,450.0
+68,way,1560752069,office,S.B. - Cera Company Limited,476.0
+68,way,1560752071,office,PKP Electric Company Limited,481.0
+68,way,1560754109,office,Yossayayont Company Limited,371.0
+68,way,1560754116,office,บริษัท มหานครมิทอล จำกัด,391.0
+68,way,1560754124,office,บริษัท ไทยรุ่งสตีล จำกัด,400.0
+68,way,1560754125,office,Quatre Architect,395.0
+68,way,1565843416,office,บริษัท นิวมิเล็นเนียม โปรดักส์ คาร์ จำกัด,408.0
+68,way,1565843429,office,ห้างหุ้นส่วนจำกัด ไทยฮินฮวด,348.0
+68,way,1565898697,office,บริษัท นิพัฒน์กลการ จำกัด,484.0
+68,way,1565969626,office,P.T.Y. Auto Enterprise Company Limited,489.0
+68,way,1565973163,office,V.A.T. Import Export Company Limited,479.0
+68,way,1565995241,office,H.T. (Bangkok) Trading Company Limited,454.0
+68,way,1565997546,office,H.T. (Bangkok) Trading Company Limited,464.0
+68,way,1565997548,office,Suanmali Trading Limited Partnership,460.0
+68,way,1566010431,office,ห้างหุ้นส่วนจำกัด สหกิจเอเยนซี,479.0
+68,way,1566010433,office,บริษัท กิจไพบูลย์ค้ากระดาษ จำกัด,487.0
+68,way,1566034710,office,ห้างหุ้นส่วนจำกัด ส.สยามพานิช,362.0
+68,way,1568183540,office,S Siriyont Trading Company Limited,382.0
+68,way,1568183542,office,Runganant Autoparts Limited Partnership,388.0
+68,way,1568183623,office,S. Vira Engineering Company Limited,390.0
+68,way,1568184325,office,B.K. Stationery Center Limited Partnership,438.0
+68,way,1568184331,office,T. Phong Chareon Paisal Limited Partnership,420.0
+68,way,1568184334,office,Poly Belts Tech Company Limited,405.0
+68,way,1570012686,office,Cavalier Golbal Logistics Company Limited,394.0
+68,way,1570012687,office,Pinklao Marble & Granite Company Limited,334.0
+68,way,1570013170,office,Sritong Industrial Supply Company Limited,345.0
+68,way,1570013171,office,Aung Kim Teck Limited Partnership,350.0
+68,way,1570013180,office,Chaimungman Trading Company Limited,385.0
+68,way,1570018517,office,North Pole Light Trading Company Limited,405.0
+68,way,1570020965,office,Global Part Company Limited,299.0
+68,way,1570020967,office,M.C.P. Intertrade Limited Partnership,304.0
+68,way,1570020971,office,Teerachaiphaisarn Company Limited,312.0
+68,way,1570020998,office,We & Je Spareparts Company Limited,308.0
+68,way,1570029989,office,T.P.Rubber Industry Company Limited,217.0
+68,way,1570029990,office,Chua Brothers' Auto Supplies Limited Partnership,222.0
+68,way,1570033471,office,Seco Auto Part (Thailand) Company Limited,287.0
+68,way,1570033477,office,Unigrain Company Limited,314.0
+68,way,1570039150,office,บริษัท วัฒนาทูลแมชชีนเนอรี่ จำกัด,297.0
+68,way,1570428526,office,บริษัท น่ำเซ่งเฮง จำกัด,284.0
+68,way,1570435742,office,N.O.K. Autopart Company Limited,327.0
+68,way,1570436284,office,บริษัท มาลัย ฟู้ด แอนด์ ดริ๊งค์ จำกัด,356.0
+68,way,1570436286,office,Hang Siang Tong Limited Partnership,366.0
+68,way,1570436289,office,Bell T.S.M. Company Limited,382.0
+68,way,1570436305,office,Wattana Tool Commerce Company Limited,335.0
+68,way,1570436308,office,Chaluck Trading Company Limited,331.0
+68,way,1570436310,office,Thai Lily Towel Company Limited,342.0
+68,way,1570436312,office,Thai Pherm Sin Aoto Company Limited,353.0
+68,relation,15688652,mall,Klongthom Center,337.0
+68,relation,19197396,school,Wat Saket School,464.0
+196,node,5073216522,office,RTB Tech,443.0
+196,node,11434287862,office,Consulate of the Republic of the Congo,217.0
+196,node,12848306160,station,Technic Krungthep,340.0
+196,way,30715477,university,Rajamangala University of Technology Krungthep,432.0
+196,way,209472402,office,TPI Building,276.0
+196,way,1223396620,office,Pipatanasin Building,131.0
+196,way,1223405328,office,Green Building,230.0
+194,node,311073584,nightlife,Molly Malones,496.0
+194,node,2108520181,mall,Central Silom Complex,488.0
+194,node,6992673708,office,Embassy of Saudi Arabia,372.0
+194,node,11359907378,nightlife,Mambo Mambo,398.0
+194,node,11359907398,office,ห้างหุ้นส่วนจำกัด ไทย เป้ง ย้ง,494.0
+194,node,11359907399,office,บริษัท ไดเทคเจอร์ จำกัด,499.0
+194,node,11419961276,office,theCanvas,371.0
+194,node,11454972675,nightlife,Vesper,462.0
+194,node,11454972677,office,"FMA Group Co.,Ltd.",462.0
+194,node,13432107301,office,MFU Bangkok Coordinating Office,187.0
+194,node,14255780394,office,Embassy of the Kingdom of Morocco,454.0
+194,way,156569418,office,(unnamed),475.0
+194,way,157345264,office,ASIA Centre,412.0
+194,way,157360779,office,Embassy of Singapore,355.0
+194,way,319082661,office,(unnamed),354.0
+194,way,332671213,office,(unnamed),257.0
+194,way,332851140,office,Residence of the Ambassador of Belgium,464.0
+194,way,332851141,office,(unnamed),302.0
+194,way,342829471,school,Saint Joseph Convent School,299.0
+194,way,343007088,office,Embassy of Malaysia,403.0
+194,way,343085478,office,(unnamed),220.0
+194,way,770277401,office,บริษัท บิวตี้เจมส์เซนเตอร์ จำกัด,418.0
+194,way,1197051606,hospital,BNH Hospital,173.0
+194,way,1219970041,office,"Xhabition Co., Ltd.",464.0
+194,way,1220299421,nightlife,Junker and Bar,424.0
+194,way,1220299923,nightlife,Smalls,405.0
+194,way,1220299928,nightlife,LBBBBU,389.0
+194,way,1220332109,office,(unnamed),210.0
+194,way,1220334163,office,"Harshen Cooperation Co., Ltd.",234.0
+194,way,1220348108,office,(unnamed),188.0
+194,way,1221375788,office,(unnamed),310.0
+194,way,1224401395,office,บริษัท ไทรอัมฟ์ เอ็นยิเนียริ่ง จำกัด,306.0
+194,way,1224696638,office,Adams International Bldg.,392.0
+194,way,1224798747,market,Rom Khiao Market,338.0
+194,way,1224798749,market,Klang Soi Market,449.0
+194,way,1224803764,office,เวิลด์ไวด์ อินชัวรันซ์ โบรคเกอร์,318.0
+194,way,1224973551,office,(unnamed),497.0
+194,way,1230611677,office,Salesian Sisters Foundation,237.0
+194,way,1230809472,nightlife,Craft Room Sathorn,449.0
+194,way,1231334530,mall,The Commons Saladaeng,377.0
+194,way,1234233445,office,"Silom Forest Co., Ltd.",483.0
+194,way,1234233465,office,"FMA Group Co.,Ltd.",497.0
+194,way,1286210639,market,(unnamed),489.0
+194,relation,16713920,school,St. Andrews Sathorn International School,171.0
+211,node,280179427,station,Phra Ram 9,458.0
+211,node,1754044843,mall,Robinson,269.0
+211,node,4439984322,office,Donuts Bangkok,245.0
+211,node,5222491022,office,Schneider Electric,242.0
+211,node,5375413721,office,DHL,382.0
+211,node,9405251417,office,Peoples Republic of China Office of Passport and Consular Service,114.0
+211,node,10101111615,station,(unnamed),431.0
+211,node,10694186859,office,Cleverse,176.0
+211,node,12394019459,office,Office AT,476.0
+211,node,12394166178,office,บริษัท รุ่งโรจน์ธนกุล จำกัด,208.0
+211,node,13911317328,office,Bangkok Bighousekeeper,349.0
+211,way,176298718,office,(unnamed),84.0
+211,way,176298728,mall,Central Rama 9,357.0
+211,way,176298735,mall,Fortune Town,375.0
+211,way,182002890,office,True Tower Ratchada,191.0
+211,way,242107357,nightlife,Hollywood,164.0
+211,way,242107359,nightlife,Snop,73.0
+211,way,242107360,nightlife,Sote,135.0
+211,way,331281104,office,(unnamed),222.0
+211,way,331281112,office,GHBank Building A,340.0
+211,way,368637428,office,(unnamed),344.0
+211,way,368893106,office,Embassy of the People's Republic of China,155.0
+211,way,974907259,office,GHBank Building B,305.0
+211,way,974907260,office,GHBank Parking bld,377.0
+211,way,1339874482,office,The Ninth Tower,355.0
+211,way,1339874483,office,The Ninth Tower,311.0
+211,way,1339874512,office,(unnamed),190.0
+211,way,1339874513,office,(unnamed),210.0
+211,way,1339874514,office,(unnamed),188.0
+211,way,1366803803,office,ห้างหุ้นส่วนจำกัด กิจมงคลเซ็นเตอร์,492.0
+211,way,1369588888,office,บริษัท ถนัดกิจอุปกรณ์ศิลป์ จำกัด,384.0
+211,way,1377401274,office,บริษัท ทิพยประกันภัย จำกัด มหาชน,444.0
+211,way,1388736289,office,Urban,489.0
+211,way,1388999626,office,บริษัท ไชน่า เรลเวย์ นัมเบอร์ 10 (ประเทศไทย) จำกัด,383.0
+211,way,1389878665,office,บริษัท สมิทธิ์เทค จำกัด,217.0
+211,relation,16342364,nightlife,Zaleng,231.0
+211,relation,16342365,nightlife,Baku,206.0
+1362,node,70753469,station,Sam Sen,399.0
+1362,node,13078022102,nightlife,Craft Beer House (So good.),498.0
+1362,way,348423325,office,(unnamed),333.0
+1362,way,1423232721,office,Excise Deparment,324.0
+1362,relation,20348290,office,กรมโยธาธิการและผังเมือง,210.0
+239,node,444402341,university,Faculty of Engineering,500.0
+239,node,444402355,university,Faculty of Science,391.0
+239,node,444402357,university,Faculty of Architecture,102.0
+239,node,444402359,university,Faculty of Arts,432.0
+239,node,444402360,university,Faculty of Fine and Applied Arts,328.0
+239,node,444402373,university,Faculty of Education,325.0
+239,node,444402374,university,Faculty of Communication Arts,425.0
+239,node,444402381,university,Sasin Business Administration School,431.0
+239,node,444402383,university,Faculty of Pharmaceutical Sciences,441.0
+239,node,444402401,office,Sci Space,373.0
+239,node,3072788133,office,Conference Room,452.0
+239,node,4740933523,office,AIS,417.0
+239,node,7314493762,school,Triamudom Suksa School,49.0
+239,node,10072839704,office,POSN Foudation Office,341.0
+239,node,10072839705,office,Dean Office,317.0
+239,node,10072839707,office,Science society of Thailand,341.0
+239,node,10072839710,office,CU Smovidya,367.0
+239,node,10958212086,market,Chula Flea Market,470.0
+239,node,11083758420,office,Student Government of Chulalongkorn University,468.0
+239,node,12618308150,office,Property Management of Chulalongkorn University,73.0
+239,node,12618308151,office,โรงพิมพ์แห่งจุฬาลงกรณ์มหาวิทยาลัย,110.0
+239,way,31971262,school,Triam Udom Suksa School,314.0
+239,way,31971450,school,"Patumwan Demonstration School, Srinakharinwirot University",461.0
+239,way,31972720,university,Rajamangala University of Technology Uthenthawai,261.0
+239,way,31973636,school,"Chulalongkorn University Demonstration School, primary section",392.0
+239,way,261079975,office,สมาคมนิสิตเก่าจุฬาลงกรณ์มหาวิทยาลัย ในพระบรมราชูปถัมภ์,237.0
+239,relation,90337,university,Chulalongkorn University,205.0
+239,relation,20058967,school,Chulalongkorn University Demonstration School,449.0
+215,node,3718445437,nightlife,Mustache Bar,225.0
+215,node,4142852844,nightlife,Emmanuelle,449.0
+215,node,10750002883,market,The Street Ratchada Night Market,309.0
+215,node,13313361897,office,Minimice Group,330.0
+215,way,25972563,mall,The Street Ratchada,289.0
+215,way,274287223,school,Triam Udom Suksa Pattanakarn Ratchada School,155.0
+215,way,331795199,office,Tossapon Building,305.0
+215,way,368559627,school,Samsen Nok School,211.0
+36,node,340133002,station,Talat Phlu,150.0
+36,node,2093901408,station,Ratchaphruek,157.0
+36,node,2094758892,school,โรงเรียนกันตทาราราม (สืบ-ลูกจันทร์ จึงประไพ),320.0
+36,node,7688192009,hospital,Ratchada-Tha Phra Hospital,243.0
+36,node,9734731001,office,"Numplus Co., Ltd.",158.0
+36,node,12509850682,school,โรงเรียนวัดบางสะแกใน,452.0
+36,way,30754265,mall,The Mall Lifestore Tha Phra,280.0
+36,way,1300141347,market,ตลาด BTS ตลาดพลู,177.0
+938,node,7688192227,hospital,Phaet Panya Hospital,447.0
+599,node,257066779,station,Surasak,487.0
+599,node,2156864010,nightlife,Sky Bar,315.0
+599,node,3676274854,nightlife,Maggie Choo,87.0
+599,node,4411938763,mall,Jewelry Trade Center Thailand,100.0
+599,node,5305811124,nightlife,Revolution Cocktail,20.0
+599,node,6512256288,nightlife,Craft,58.0
+599,node,6653372286,mall,everything store,461.0
+599,node,6821576676,office,WarmUp,249.0
+599,node,6821614209,office,WhatsUp,250.0
+599,node,6821615239,office,MeetUp,256.0
+599,node,7695372191,nightlife,Nineteens Up,182.0
+599,node,9821070617,nightlife,Belle’s Room,60.0
+599,node,11049088659,office,บริษัท แสงเจริญเปเปอร์ จำกัด,493.0
+599,node,11245362473,office,"Galassia Co., Ltd.",277.0
+599,node,11246143415,office,"C & Baker Co., Ltd.",239.0
+599,node,11259835617,office,"Sun Sun Jewelry Co., Ltd.",181.0
+599,node,11394066312,office,Dek-D,438.0
+599,node,11432324901,office,สมาคมอันยุมันอิสลาม,438.0
+599,node,11432324902,office,สำนักอภิธรรมอันยุมันอิสลาม,427.0
+599,node,11432324903,office,มูลนิธิตะลีมุดดีน,427.0
+599,node,12556384780,office,"Asian Honda Motor Co., Ltd.",105.0
+599,node,13120948802,nightlife,Attitude Fusion Tapas & Cocktail Bar,460.0
+599,node,13358790572,office,International Gemstone Association Laboratory(IGA),93.0
+599,way,128300838,office,Bangkok Commercial Asset Management Co.,321.0
+599,way,146461579,school,Assumption Suksa school,423.0
+599,way,157220005,school,Assumption College,361.0
+599,way,231405192,mall,O.P. Place,429.0
+599,way,261487465,office,AIA Sathon office,442.0
+599,way,332853826,office,(unnamed),242.0
+599,way,342271324,mall,Bangkok Fashion Outlet,167.0
+599,way,546023194,mall,Baan Silom,188.0
+599,way,1103683325,office,(unnamed),309.0
+599,way,1103683326,office,(unnamed),345.0
+599,way,1189946075,school,Yumin Phattana School,467.0
+599,way,1211800454,office,"T.Trakulsub Lim., Part.",489.0
+599,way,1211816895,office,"U.K. Like Insurance Broker Co., Ltd,",473.0
+599,way,1211828725,market,Soi Prachum Market,452.0
+599,way,1211919983,office,"Wat Thai Gems Co., Ltd.",418.0
+599,way,1211921461,office,"Sin Siam Plus Co., Ltd.",484.0
+599,way,1211921466,mall,Akihabara,493.0
+599,way,1213654139,office,"Total Mason Co., Ltd.;M.A.Creation Co., Ltd",421.0
+599,way,1213661147,office,บริษัท แม่จันไวเนอรี่ จำกัด,402.0
+599,way,1213664285,office,"P.A.K. Gems Trading Co., Ltd.",357.0
+599,way,1213664287,office,"Lilina Co., Ltd.",365.0
+599,way,1213667349,mall,Silom Village Trade Center,347.0
+599,way,1213669446,office,Shopee Express (Thailand) Co. Ltd,329.0
+599,way,1213759190,office,"H S B Silom Co., Ltd.",339.0
+599,way,1213761168,office,"Yeretso Co., Ltd.",311.0
+599,way,1213761170,office,"Siam protection Security Guard Co., Ltd.",316.0
+599,way,1213761171,office,DelMaya Collection,318.0
+599,way,1213761183,office,"One Stop Jewelry Co., Ltd.",352.0
+599,way,1213778143,office,"K.P. Inter (Thailand) Co., Ltd.",309.0
+599,way,1213782367,office,บริษัท โกลบอล ไทย คอร์ป จำกัด,294.0
+599,way,1213782370,office,บริษัท อลียาอินเตอร์เนชั่นแนล จำกัด,300.0
+599,way,1213783781,office,Soi Pramote Guardhouse,366.0
+599,way,1213791435,office,Songphon Kiatapiwat Attorney's Office,410.0
+599,way,1213791439,office,VNP Building,401.0
+599,way,1213791441,office,"Saeng Thai Gems Lid., Part.",393.0
+599,way,1213841147,office,"Mochdara Co., Ltd.",293.0
+599,way,1213872967,hospital,Mahaesak Hospital,257.0
+599,way,1214054556,office,"Veerasaksri Estate Co., Ltd.",318.0
+599,way,1214064934,office,"App-Bit Studio Co.,Ltd.",207.0
+599,way,1214064941,office,"C.T.I. Siam Corp Co., Ltd.",180.0
+599,way,1214065616,office,"Lim Gems Factory Co., Ltd.",226.0
+599,way,1214129114,mall,Central Silom Tower,146.0
+599,way,1214129151,office,(unnamed),120.0
+599,way,1214131036,office,"Hinet Computer System Co., Ltd.",182.0
+599,way,1214131819,office,"Cubic World Co., Ltd.",146.0
+599,way,1214131821,office,"Rainbow Mineral crystal Co., Ltd.",154.0
+599,way,1214174783,office,AsiaLounges,229.0
+599,way,1214174784,office,"Hatam Co., Ltd.",221.0
+599,way,1214174787,office,Tayuta Building,175.0
+599,way,1214174788,office,(unnamed),173.0
+599,way,1214186618,nightlife,Chui Chaek,134.0
+599,way,1215111410,office,The Residence of The Italian Ambassador,261.0
+599,way,1215114890,school,Assumption Convent Silom School,305.0
+599,way,1215337198,office,Silom 19 Building,225.0
+599,way,1215337209,office,Sun Sun Jewellery Building,185.0
+599,way,1215337210,office,"Veerasak Gems Co., Ltd.",193.0
+599,way,1215337211,office,(unnamed),190.0
+599,way,1215337214,office,"Viva Collection Co., Ltd.",237.0
+599,way,1215337218,office,(unnamed),205.0
+599,way,1228618262,office,"Security Diamond Services Co., Ltd.",348.0
+599,way,1228623857,office,บริษัท ออสสิริส จำกัด,205.0
+599,way,1228623859,office,WOLF Co-Working Space,203.0
+599,way,1232065736,office,"TGS Colour Gems Co., Ltd.",280.0
+599,way,1232066265,office,บริษัท ปิง ดีไซน์ จำกัด,278.0
+599,way,1232066271,office,ห้างหุ้นส่วนจำกัด การ์ราดจิวเวลเล่อร์,277.0
+599,way,1232066273,office,ห้างหุ้นส่วนจำกัด เมเจสติค อาร์ต,277.0
+599,way,1232069641,office,"Wahid Jewellers Co., Ltd.",309.0
+599,way,1232069690,office,"Bakhtar Co., Ltd.",309.0
+599,way,1232069696,office,ห้างหุ้นส่วนจำกัด ชัยสุวัลย์ไฮโป,308.0
+599,way,1232069697,office,"Century Arts Co.,Ltd.",308.0
+599,way,1232069698,office,"Sahil Beads Co., Ltd.",308.0
+599,way,1232407770,mall,Central: The Original Store,365.0
+599,way,1232425771,office,"Bukhara International Co., Ltd.",354.0
+599,way,1232458842,office,International Gemological Institute,415.0
+599,way,1232461360,nightlife,Siwilai Sound Club,385.0
+599,way,1232461365,office,บริษัท เอส.วี.จิวเวลรี่ จำกัด,378.0
+599,way,1232561059,office,TLoft,318.0
+599,way,1232567190,office,บริษัท เอ.อาร์.คิว. ไทย จำกัด,358.0
+599,way,1236058489,office,(unnamed),268.0
+599,way,1236059201,office,"Maneekan Siam Co., Ltd.",226.0
+599,way,1236059212,office,ห้างหุ้นส่วนจำกัด สมศักดิ์ แฟคตอรี่ อิมปอร์ต เอ็กซ์ปอร์ต,202.0
+599,way,1236059215,office,"G.E.O. International Co., Ltd.",214.0
+599,way,1236783012,office,บริษัท เงินกอง มาร์เก็ตติ้ง จำกัด,327.0
+599,way,1497863792,hospital,Lerdsin Hospital,239.0
+599,relation,20425793,school,Bangkok Christian College,441.0
+141,node,4617393496,office,Ais,348.0
+141,node,6966466946,station,Ha Yaek Lat Phrao,425.0
+141,node,9053912704,office,GPSC EnCo Office,264.0
+141,node,9553491443,office,Energy Complex Building B,273.0
+141,node,9553601083,office,Energy Complex,223.0
+141,node,9553873236,office,Energy Complex Building C,220.0
+141,way,157668553,mall,Central Ladprao,318.0
+141,way,157668564,mall,The One Park,394.0
+141,way,176304626,office,PTT Public Company Limited,105.0
+141,way,176304627,office,PTT Public Company Limited,77.0
+141,way,176304628,office,PTT Public Company Limited,143.0
+141,way,176304629,office,PTT Public Company Limited,173.0
+141,way,208501778,school,Horwang School,273.0
+225,node,4968634821,office,Faculty of Science,467.0
+225,node,4968683222,office,Alternative Medical College,486.0
+225,node,4968683223,office,อาคารสำนักงานอธิการบดี,443.0
+225,node,4969552121,hospital,สถานพยาบาลแพทย์แผนจีน มหาวิทยาลัยราชภัฏจันทรเกษม,418.0
+225,node,7085956959,office,อาคารมหาจักรีสิรินธร,359.0
+225,way,1532727114,office,Office of the Judiciary,383.0
+225,relation,21034588,office,Judicial Training Institute,483.0
+546,way,176820822,office,Government House of Thailand,214.0
+546,way,176820827,university,Rajamangala University of Technology Phra Nakhon,143.0
+546,way,333223514,school,Wat Sommanat School,331.0
+546,way,348393135,office,Office of the Civil Service Commission,126.0
+546,way,348393136,office,Office of the National Anti-Corruption Commission,205.0
+546,way,348393137,office,Office of the Public Sector Development Commission,181.0
+546,way,348422628,school,Matthayom Wat Benchamabophit School,319.0
+546,way,348422630,school,โรงเรียนเบญจมบพิตร,176.0
+546,way,349019456,school,Rajavinit Matthayom School,143.0
+546,way,1194738001,office,Office of the Vocational Education Commission,499.0
+546,way,1227629880,office,Thai-Khu-Fah Building,157.0
+546,way,1227631974,office,Suriyatham Notary,377.0
+546,way,1227631977,office,C.A.T. Pharmaceutical Limited Partnership,384.0
+546,way,1451105105,university,สถาบันเทคโนโลยีจิตรลดา,474.0
+546,way,1527453354,office,Forest Industry Organization,493.0
+170,node,270666805,station,Sena Ruam,228.0
+170,node,2071777006,nightlife,Hobs Away,469.0
+170,node,7972689785,office,ALGO Architects,448.0
+170,node,10578821442,nightlife,The key room No 72,227.0
+170,node,13127981115,office,Phaya Thai Area Revenue Branch Office,488.0
+170,node,13127981116,office,Bangkok Area Revenue Office 4,479.0
+170,node,14128627391,nightlife,Afterlife Rooftop Bar,444.0
+170,way,164624948,office,Shinawatra Tower 2,270.0
+170,way,164625405,mall,La Villa,473.0
+170,way,303502123,mall,Sanunnapa Market,407.0
+170,way,306787557,office,Phahonyothin Place,151.0
+170,way,306787561,office,Shinawatra 1 Bldg.,66.0
+170,way,1067048636,office,สมาคมนักวิทยุและโทรทัศน์แห่งประเทศไทยในพระบรมราชูปถัมภ์,493.0
+170,way,1370803919,mall,ธนชาญวิศิษฐ์,485.0
+170,way,1374672872,hospital,โรงพยาบาลโรคปอดกรุงเทพ,95.0
+170,way,1374672908,office,สำนักอำนวยการกองอาสารักษาดินแดน,135.0
+170,way,1374672910,office,มูลนิธิอาสารักษาดินแดน,152.0
+170,way,1376379957,office,บริษัท 46 โปรดักส์ชั่น จำกัด,367.0
+170,way,1427963085,market,(unnamed),468.0
+170,way,1449667321,office,สำนักป้องกันและบรรเทาสาธารณภัย,374.0
+170,way,1449667325,office,(unnamed),344.0
+1815,node,280179427,station,Phra Ram 9,214.0
+1815,node,1754044843,mall,Robinson,405.0
+1815,node,2689341903,office,Chamnan Phenjati Business Center,426.0
+1815,node,2987127004,market,(unnamed),156.0
+1815,node,3251640377,office,Knight Frank Thailand,468.0
+1815,node,4210250589,office,Jungka Bangkok,311.0
+1815,node,5163167626,office,Allianz Technology (Thailand) Company Limited,122.0
+1815,node,5260285321,office,2C2P Park,126.0
+1815,node,5375375321,office,Huawei,148.0
+1815,node,5375413721,office,DHL,301.0
+1815,node,6131025691,nightlife,Utopia Massage,254.0
+1815,node,9604610879,office,Digital Com Company Limited - บริษัท ดิจิตอลคอม จำกัด,202.0
+1815,node,9604633542,office,"Deethavorn Accounting Co., Ltd.",431.0
+1815,node,11099718475,office,TomTom,171.0
+1815,node,12394166178,office,บริษัท รุ่งโรจน์ธนกุล จำกัด,469.0
+1815,node,13911317328,office,Bangkok Bighousekeeper,459.0
+1815,node,14145116080,office,Thoughtworks (Thailand) Company Limited,118.0
+1815,way,176298728,mall,Central Rama 9,320.0
+1815,way,176298735,mall,Fortune Town,308.0
+1815,way,448074556,office,"Rockworth Public Co., Ltd.",183.0
+1815,way,519465518,office,Uniliver House,288.0
+1815,way,1334208650,office,ชำนาญเพ็ญชาติ บิสเนสเซ็นเตอร์,458.0
+1815,way,1339874482,office,The Ninth Tower,455.0
+1815,way,1339874514,office,(unnamed),498.0
+1815,way,1420209847,office,"H. Pattana Panich (2015) Co.,Ltd",265.0

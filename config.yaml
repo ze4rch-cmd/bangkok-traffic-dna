@@ -1,0 +1,40 @@
+# Bangkok Traffic DNA — shared configuration
+# All paths are relative to the project root (the folder containing this file).
+
+paths:
+  raw_cctv: data/raw/images          # filled by: python -m src.extract_images --zip <path>
+  raw_metadata: data/raw/metadata    # any camera metadata files (csv/json/xlsx)
+  external_weather: data/external/weather
+  external_holidays: data/external/holidays
+  external_osm: data/external/osm
+  intermediate: data/intermediate
+  processed: data/processed
+  outputs: outputs
+
+timezone: Asia/Bangkok
+
+inspection:
+  image_extensions: [".jpg", ".jpeg", ".png", ".bmp", ".webp"]
+  metadata_extensions: [".csv", ".json", ".xlsx", ".xls", ".txt", ".geojson", ".kml"]
+  # "auto": use the first-level sub-folder as camera id if images sit in per-camera
+  # folders, otherwise use the filename prefix before the timestamp.
+  camera_id_source: auto            # auto | folder | filename
+  sample_images: 24                 # images copied to outputs/inspection/samples for viewing
+  overlay_strip_fraction: 0.12      # height of top/bottom crops saved to check timestamp overlays
+  gap_multiplier: 3.0               # a gap > multiplier x median interval is reported as a gap
+
+detection:                          # used later by src/detect_vehicles.py
+  model: yolo11s.pt                 # chosen after timing test (see docs)
+  confidence: 0.07                  # primary threshold, chosen on the 40-image validation set
+  extra_thresholds: [0.05, 0.10, 0.25]   # also saved, for sensitivity checks (YOLO runs once at the lowest)
+  image_size: 416                 # images are 352x288; 416 balances speed and recall
+  batch_size: 16
+  vehicle_classes: {car: 2, motorcycle: 3, bus: 5, truck: 7}   # COCO class ids
+
+osm:
+  radius_m: 500
+
+weather:
+  drizzle_threshold_mm: 0.1         # 0.1-0.5 mm/h = drizzle (excluded from rain vs dry tests)
+  rain_threshold_mm: 0.5            # hourly precipitation >= this counts as raining
+  heavy_rain_threshold_mm: 7.6      # mm/h, common "heavy rain" cut-off

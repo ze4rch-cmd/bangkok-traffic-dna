@@ -1,0 +1,41 @@
+sample_no,reference_total,reference_motorcycle,scene_density,note
+1,33,18,dense,junction under skytrain; many motorcycles in clusters
+2,30,3,dense,night queue on two roads; headlights merge
+3,25,8,dense,aerial view; many small distant vehicles
+4,10,2,light,
+5,5,1,light,dark yellow street light; parked cars at edge
+6,8,0,light,night wet road
+7,3,1,light,bus in foreground; glare
+8,6,2,light,night
+9,17,14,medium,motorcycles waiting at stop line + parked motorcycles
+10,5,1,light,night under skytrain
+11,22,10,dense,night shopping street
+12,7,0,light,rain
+13,1,1,empty,night; one distant headlight
+14,6,1,light,night wet road
+15,15,7,medium,night junction
+16,14,4,medium,night
+17,18,3,medium,
+18,19,5,medium,wide junction; buses in background
+19,25,5,dense,queue
+20,12,6,medium,night square
+21,12,0,medium,mostly parked cars at right edge
+22,37,25,dense,twilight jam; motorcycles packed between cars; tuk-tuks
+23,6,3,light,night
+24,17,2,medium,
+25,12,3,medium,
+26,7,3,light,dusk rain
+27,8,3,light,parked pickups at edge
+28,0,0,empty,empty road
+29,4,1,light,
+30,11,0,medium,night rain; bus
+31,18,5,medium,
+32,1,0,empty,camera overlay clock shows 01 Feb 1970 (wrong clock)
+33,16,1,medium,parked cars and coach at right
+34,4,2,light,haze
+35,21,12,dense,motorcycle cluster at pillar
+36,14,2,medium,wide junction
+37,10,0,medium,parked cars left edge
+38,40,10,dense,heavy queue
+39,18,3,medium,
+40,24,6,dense,night interchange

@@ -1,0 +1,5 @@
+time_period,mean,count,ci_low,ci_high
+early_morning,-0.0389,104,-0.1004,0.0256
+evening_rush,-0.1015,201,-0.148,-0.0533
+midday,0.0022,437,-0.023,0.0264
+morning_rush,0.0821,125,0.0309,0.1328

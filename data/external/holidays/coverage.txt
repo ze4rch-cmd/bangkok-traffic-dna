@@ -1,0 +1,4 @@
+CCTV window: 2026-08-25 to 2026-08-31
+Holidays of any type inside window: 0
+Nearest public holiday before: ['2026-08-12'] ["H.M. Queen Mother's Birthday"]
+Nearest public holiday after:  ['2026-10-13'] ['The Passing of King Bhumibol']

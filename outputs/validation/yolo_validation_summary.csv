@@ -1,0 +1,11 @@
+group,images,MAE (vehicles),mean error (bias),YOLO / reference total,motorcycles found / reference,rank correlation
+all,40.0,4.62,-4.03,0.71,0.22,0.81
+light: day,22.0,4.95,-4.14,0.73,0.26,0.66
+light: night,12.0,4.5,-4.33,0.66,0.26,0.89
+light: twilight,6.0,3.67,-3.0,0.74,0.03,0.81
+rain: False,24.0,6.12,-5.29,0.68,0.18,0.72
+rain: True,16.0,2.38,-2.12,0.79,0.33,0.92
+scene: dense,9.0,13.44,-13.44,0.53,0.09,0.51
+scene: empty,3.0,0.67,-0.67,0.0,0.0,
+scene: light,13.0,2.31,-1.23,0.8,0.3,0.48
+scene: medium,15.0,2.13,-1.47,0.9,0.42,0.48

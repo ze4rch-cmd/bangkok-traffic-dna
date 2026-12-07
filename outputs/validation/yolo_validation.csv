@@ -1,0 +1,41 @@
+sample_no,image_id,light_condition,is_raining,yolo_total,yolo_motorcycle,reference_total,reference_motorcycle,scene_density,note,error,abs_error,moto_error
+1,604_20260825_105059,day,False,19,4,33,18,dense,junction under skytrain; many motorcycles in clusters,-14,14,-14
+2,141_20260826_194118,night,False,11,0,30,3,dense,night queue on two roads; headlights merge,-19,19,-3
+3,939_20260826_175506,day,False,6,0,25,8,dense,aerial view; many small distant vehicles,-19,19,-8
+4,572_20260829_132513,day,True,9,0,10,2,light,,-1,1,-2
+5,411_20260828_184527,twilight,True,7,0,5,1,light,dark yellow street light; parked cars at edge,2,2,-1
+6,529_20260828_194011,night,False,4,0,8,0,light,night wet road,-4,4,0
+7,1028_20260825_185558,twilight,False,3,0,3,1,light,bus in foreground; glare,0,0,-1
+8,211_20260830_205108,night,True,3,0,6,2,light,night,-3,3,-2
+9,118_20260831_142549,day,True,17,11,17,14,medium,motorcycles waiting at stop line + parked motorcycles,0,0,-3
+10,178_20260829_185614,twilight,True,0,0,5,1,light,night under skytrain,-5,5,-1
+11,119_20260827_205050,night,False,18,3,22,10,dense,night shopping street,-4,4,-7
+12,188_20260830_152106,day,True,6,0,7,0,light,rain,-1,1,0
+13,370_20260825_205537,night,False,0,0,1,1,empty,night; one distant headlight,-1,1,-1
+14,619_20260829_190026,night,True,4,0,6,1,light,night wet road,-2,2,-1
+15,120_20260827_190549,night,False,14,5,15,7,medium,night junction,-1,1,-2
+16,1103_20260826_200548,night,False,11,1,14,4,medium,night,-3,3,-3
+17,225_20260826_163614,day,False,12,0,18,3,medium,,-6,6,-3
+18,277_20260829_070023,day,True,19,4,19,5,medium,wide junction; buses in background,0,0,-1
+19,599_20260825_070557,day,False,20,0,25,5,dense,queue,-5,5,-5
+20,395_20260828_194059,night,True,10,0,12,6,medium,night square,-2,2,-6
+21,542_20260830_061020,twilight,False,12,0,12,0,medium,mostly parked cars at right edge,0,0,0
+22,432_20260827_182022,twilight,False,25,1,37,25,dense,twilight jam; motorcycles packed between cars; tuk-tuks,-12,12,-24
+23,363_20260825_205534,night,False,7,2,6,3,light,night,1,1,-1
+24,139_20260829_122617,day,True,17,0,17,2,medium,,0,0,-2
+25,1804_20260826_114031,day,True,12,1,12,3,medium,,0,0,-2
+26,137_20260830_181614,twilight,True,4,0,7,3,light,dusk rain,-3,3,-3
+27,913_20260830_072505,day,False,8,2,8,3,light,parked pickups at edge,0,0,-1
+28,196_20260830_071116,day,False,0,0,0,0,empty,empty road,0,0,0
+29,1063_20260825_172513,day,False,8,2,4,1,light,,4,4,1
+30,75_20260830_203047,night,True,10,0,11,0,medium,night rain; bus,-1,1,0
+31,135_20260830_133116,day,False,9,0,18,5,medium,,-9,9,-5
+32,212_20260826_071128,day,True,0,0,1,0,empty,camera overlay clock shows 01 Feb 1970 (wrong clock),-1,1,0
+33,1408_20260825_072538,day,False,19,0,16,1,medium,parked cars and coach at right,3,3,-1
+34,170_20260828_123622,day,True,0,0,4,2,light,haze,-4,4,-2
+35,1071_20260827_173531,day,False,8,0,21,12,dense,motorcycle cluster at pillar,-13,13,-12
+36,915_20260825_064505,day,False,16,1,14,2,medium,wide junction,2,2,-1
+37,569_20260825_122033,day,False,10,0,10,0,medium,parked cars left edge,0,0,0
+38,26_20260831_084541,day,False,18,1,40,10,dense,heavy queue,-22,22,-9
+39,127_20260828_074615,day,False,13,0,18,3,medium,,-5,5,-3
+40,938_20260830_203506,night,True,11,0,24,6,dense,night interchange,-13,13,-6
