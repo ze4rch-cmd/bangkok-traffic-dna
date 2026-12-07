@@ -1,35 +1,22 @@
-"""Stage 4: the five analyses + combined analyses, computed once from the final dataset.
-
-Reads   data/processed/traffic_dataset.parquet, data/processed/cameras.csv
-Writes  data/processed/analysis/*.csv    tables the dashboard reads
-        outputs/findings.md             every headline number, with sample sizes
-
-Method notes (also shown in the dashboard):
-- Only usable images (image_quality_flag == ok and detection ok) are analysed.
-- "relative_density" = vehicles in an image / that camera's median daytime count. It lets
-  cameras with different road areas be compared. 1.0 = a normal moment for that camera.
-- Weather effects use MATCHED comparisons: rainy vs dry images from the same camera, same
-  hour of day and same weekday/weekend, so time of day and location cannot explain the gap.
-- Statistical tests: Wilcoxon signed-rank on matched cells, Mann-Whitney U between camera
-  groups. With one week of data, p-values describe this week, not Bangkok in general.
-
-Usage:  python -m src.analysis
-"""
-from __future__ import annotations
-
+# Step 4: the 5 analyses + combined analyses -> data/processed/analysis/*.csv + findings.json
+#
+#   python -m src.analysis
+#
+# Only usable images are analysed. relative_density = vehicles / camera's median daytime count
+# (1.0 = normal for that camera). Rain effects compare rainy vs dry images of the SAME camera,
+# hour and weekday/weekend ("matched"), tested with Wilcoxon; camera groups with Mann-Whitney.
 import json
 
 import numpy as np
 import pandas as pd
 from scipy import stats
 
-from src.common import get_logger, load_config
+from src.helpers import ANALYSIS, CATEGORIES as CATS, IMPORT_DIR, PROCESSED
 
-CATS = ["school", "university", "mall", "office", "hospital", "station", "market", "nightlife"]
 VEHICLES = ["car_count", "motorcycle_count", "bus_count", "truck_count"]
 
 
-def bootstrap_ci(values: np.ndarray, n: int = 2000, seed: int = 0) -> tuple[float, float]:
+def bootstrap_ci(values, n=2000, seed=0):
     values = np.asarray(values, dtype=float)
     values = values[~np.isnan(values)]
     if len(values) < 3:
@@ -41,7 +28,7 @@ def bootstrap_ci(values: np.ndarray, n: int = 2000, seed: int = 0) -> tuple[floa
 
 
 # ---------------------------------------------------------------- 1. general conditions
-def general(df: pd.DataFrame, cams: pd.DataFrame, out) -> dict:
+def general(df, cams, out):
     hourly = (df.groupby(["hour", "is_weekend"])
               .agg(mean_relative_density=("relative_density", "mean"), mean_vehicles=("total_vehicles", "mean"),
                    mean_traffic_index=("traffic_index", "mean"), images=("image_id", "size"))
@@ -70,8 +57,8 @@ def general(df: pd.DataFrame, cams: pd.DataFrame, out) -> dict:
 
 
 # ---------------------------------------------------------------- 2. weather
-def matched_rain_effect(df: pd.DataFrame, value: str, by: list[str] | None = None) -> pd.DataFrame:
-    """Mean of `value` in rainy minus dry images within camera x hour x weekend cells."""
+def matched_rain_effect(df, value, by=None):
+    # rainy minus dry mean inside each camera x hour x weekend cell
     keys = ["camera_id", "hour", "is_weekend"] + (by or [])
     df = df[df["is_raining"].notna()].assign(is_raining=lambda d: d["is_raining"].astype(bool))
     cell = (df.groupby(keys + ["is_raining"])[value].mean().unstack("is_raining")
@@ -81,7 +68,7 @@ def matched_rain_effect(df: pd.DataFrame, value: str, by: list[str] | None = Non
     return cell
 
 
-def weather(df: pd.DataFrame, out) -> dict:
+def weather(df, out):
     day = df[df["light_condition"] != "night"]
     res = {}
     for value in ["relative_density", "motorcycle_ratio", "mean_confidence"]:
@@ -118,7 +105,7 @@ def weather(df: pd.DataFrame, out) -> dict:
 
 
 # ---------------------------------------------------------------- 3. day of week
-def day_of_week(df: pd.DataFrame, out) -> dict:
+def day_of_week(df, out):
     day = df[df["hour"].between(7, 18)]          # same hours for every day -> fair comparison
     by_day = (day.groupby("day_of_week", observed=True)
               .agg(mean_relative_density=("relative_density", "mean"), mean_vehicles=("total_vehicles", "mean"),
@@ -147,7 +134,7 @@ def day_of_week(df: pd.DataFrame, out) -> dict:
 
 
 # ---------------------------------------------------------------- 4. holidays
-def holidays(df_all: pd.DataFrame, holiday_table: pd.DataFrame, out) -> dict:
+def holidays(df_all, holiday_table, out):
     start, end = df_all["date"].min(), df_all["date"].max()
     hol = holiday_table.copy()
     hol["in_window"] = hol["date"].between(start, end)
@@ -162,8 +149,8 @@ def holidays(df_all: pd.DataFrame, holiday_table: pd.DataFrame, out) -> dict:
 
 
 # ---------------------------------------------------------------- 5. infrastructure
-def camera_metrics(df: pd.DataFrame) -> pd.DataFrame:
-    """Per-camera traffic 'shape' measures, all relative to the camera's own level."""
+def camera_metrics(df):
+    # per-camera traffic shape, relative to the camera's own level
     wd = df[~df["is_weekend"]]
 
     def ratio(mask_a, mask_b, frame):
@@ -184,7 +171,7 @@ def camera_metrics(df: pd.DataFrame) -> pd.DataFrame:
     return m.reset_index()
 
 
-def infrastructure(df: pd.DataFrame, cams: pd.DataFrame, out) -> dict:
+def infrastructure(df, cams, out):
     metrics = camera_metrics(df).merge(cams[["camera_id"] + [f"near_{c}" for c in CATS] + ["dominant_area_type"]],
                                        on="camera_id", how="left")
     metrics.to_csv(out / "camera_metrics.csv", index=False)
@@ -218,7 +205,7 @@ def infrastructure(df: pd.DataFrame, cams: pd.DataFrame, out) -> dict:
 
 
 # ---------------------------------------------------------------- combined
-def combined(df: pd.DataFrame, out) -> dict:
+def combined(df, out):
     day = df[df["light_condition"] != "night"]
     rows = []
     for cat in CATS:
@@ -234,8 +221,8 @@ def combined(df: pd.DataFrame, out) -> dict:
     return {"rain_effect_by_category": rain_cat.round(4).to_dict("records")}
 
 
-def clustering(df: pd.DataFrame, cams: pd.DataFrame, out, k: int = 4) -> dict:
-    """K-means on each camera's weekday hourly shape (06-21h, normalised) -> camera 'personalities'."""
+def clustering(df, cams, out, k=4):
+    # k-means on each camera's weekday hourly shape (06-21h) -> camera "personalities"
     from sklearn.cluster import KMeans
     wd = df[~df["is_weekend"]]
     shape = wd.pivot_table(index="camera_id", columns="hour", values="relative_density", aggfunc="mean")
@@ -265,9 +252,8 @@ def clustering(df: pd.DataFrame, cams: pd.DataFrame, out, k: int = 4) -> dict:
     return {"clusters": labels["cluster_name"].value_counts().to_dict()}
 
 
-def robustness(df: pd.DataFrame, out) -> dict:
-    """Re-compute headline results with counts from other YOLO confidence thresholds.
-    If a conclusion only holds at one threshold, it is a detector artefact, not a finding."""
+def robustness(df, out):
+    # redo the headline results with the other YOLO thresholds: a finding should not depend on one
     rows = []
     for col in ["total_vehicles"] + sorted(c for c in df.columns if c.startswith("total_vehicles_c")):
         d = df.copy()
@@ -288,20 +274,16 @@ def robustness(df: pd.DataFrame, out) -> dict:
     return {"by_threshold": table.to_dict("records")}
 
 
-def main() -> None:
-    config = load_config()
-    paths = config["paths"]
-    log = get_logger("analysis", paths["outputs"] / "logs" / "analysis.log")
-    out = paths["processed"] / "analysis"
-    out.mkdir(parents=True, exist_ok=True)
-
-    df_all = pd.read_parquet(paths["processed"] / "traffic_dataset.parquet")
+def main():
+    ANALYSIS.mkdir(parents=True, exist_ok=True)
+    out = ANALYSIS
+    df_all = pd.read_parquet(PROCESSED / "traffic_dataset.parquet")
     df = df_all[df_all["is_usable"]].copy()
     for col in VEHICLES + ["total_vehicles"] + [c for c in df.columns if c.startswith("total_vehicles_c")]:
         df[col] = df[col].astype(float)
-    cams = pd.read_csv(paths["processed"] / "cameras.csv", dtype={"camera_id": str})
-    hol = pd.read_csv(paths["external_holidays"] / "holidays.csv")
-    log.info("usable images: %d of %d, cameras: %d", len(df), len(df_all), df["camera_id"].nunique())
+    cams = pd.read_csv(PROCESSED / "cameras.csv", dtype={"camera_id": str})
+    hol = pd.read_csv(IMPORT_DIR / "holidays.csv")
+    print(f"usable images: {len(df)} of {len(df_all)}, cameras: {df['camera_id'].nunique()}")
 
     findings = {
         "dataset": {"images_total": len(df_all), "images_usable": len(df), "cameras": int(df["camera_id"].nunique()),
@@ -318,7 +300,7 @@ def main() -> None:
         "robustness": robustness(df, out),
     }
     (out / "findings.json").write_text(json.dumps(findings, indent=2, default=str), encoding="utf-8")
-    log.info("findings -> %s", out / "findings.json")
+    print("saved", out / "findings.json")
 
 
 if __name__ == "__main__":

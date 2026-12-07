@@ -9,11 +9,11 @@ infrastructure.
 
 | Component | Where |
 |---|---|
-| 1 · Data engineering | `src/extract_images.py` → `inspect_dataset.py` → `detect_vehicles.py` → `build_dataset.py` (cleaning, quality flags, merges with row-count checks, features, camera normalisation) |
-| 2 · Data science | `src/analysis.py` (matched rain-vs-dry comparisons, Wilcoxon / Mann-Whitney tests, bootstrap CIs, k-means camera profiles, threshold robustness), `src/validate_yolo.py` |
-| 3 · Visualisation | `app.py` + `views/` — Streamlit dashboard, 8 pages, global filters |
+| Web scraping / APIs (3 sources) | `data_import/import_data.py` — Open-Meteo API, officeholidays.com (Requests + BeautifulSoup), OpenStreetMap Overpass API. The CSV/JSON/HTML files sit in the same folder |
+| 1 · Data engineering | `src/prepare_images.py` → `src/detect_vehicles.py` → `src/build_dataset.py` (cleaning, quality flags, merges with row-count checks, features, camera normalisation) |
+| 2 · Data science | `src/analysis.py` (matched rain-vs-dry comparisons, Wilcoxon / Mann-Whitney tests, bootstrap CIs, k-means camera profiles, threshold robustness) |
+| 3 · Visualisation | `app.py` + `dashboard_pages.py` + `dashboard_utils.py` — Streamlit dashboard, 8 pages, global filters |
 | 4 · Insights | dashboard page 6 (generated from `findings.json`), presentation |
-| Web scraping / APIs (3 sources) | `src/collect_weather.py` (Open-Meteo API), `src/scrape_holidays.py` (Requests + BeautifulSoup), `src/collect_osm.py` (OpenStreetMap Overpass API) |
 
 ## Quick start (Windows, VS Code)
 
@@ -26,41 +26,38 @@ pip install -r requirements-pipeline.txt   # full pipeline; requirements.txt = d
 # 2a. Just open the dashboard (if data/processed/ is already included)
 streamlit run app.py
 
-# 2b. Or rebuild everything from the raw data
-python -m src.run_all --test     # 500-image smoke test (~2 min)
-python -m src.run_all            # full run (~1.5 h on CPU for YOLO; much faster with an NVIDIA GPU)
-streamlit run app.py
+# 2b. Or rebuild everything from the raw data (commands in the table below, in order)
 ```
 
 On macOS/Linux use `source .venv/bin/activate`. For GPU: install the CUDA build of PyTorch from
-https://pytorch.org before `pip install -r requirements-pipeline.txt`. `detect_vehicles.py` uses the GPU automatically.
+https://pytorch.org before `pip install -r requirements-pipeline.txt`. YOLO uses the GPU automatically.
 
 ## Pipeline
 
 ```
-Google Drive zip ─► extract_images ─► inspect_dataset ─► detect_vehicles (YOLO11s) ─┐
-cctv_info.csv ───────────────────────────────────────────────────────────────────────┤
-Open-Meteo API ─► collect_weather ───────────────────────────────────────────────────┼─► build_dataset ─► analysis ─► Streamlit
-officeholidays.com ─► scrape_holidays ───────────────────────────────────────────────┤
-Overpass API ─► collect_osm ─────────────────────────────────────────────────────────┘
+Google Drive zip ─► prepare_images ─► detect_vehicles (YOLO11s) ─┐
+cctv_info.csv ───────────────────────────────────────────────────┤
+Open-Meteo API ─────┐                                            │
+officeholidays.com ─┼─► data_import/import_data ─────────────────┼─► build_dataset ─► analysis ─► Streamlit
+Overpass API ───────┘                                            ┘
 ```
 
-| Stage | Command | Output |
-|---|---|---|
-| download | `python -m src.download_data` | `data/raw/cctv_images.zip`, `data/raw/metadata/cctv_info.csv` |
-| extract | `python -m src.extract_images --zip data/raw/cctv_images.zip` | `data/raw/images/<camera>/<camera>_<YYYYMMDD_HHMMSS>.jpg`, `data/intermediate/image_manifest.csv` |
-| inspect | `python -m src.inspect_dataset` | `data/intermediate/image_index.parquet`, `outputs/inspection/report.md` |
-| weather | `python -m src.collect_weather` | `data/external/weather/` (cached API response + hourly table) |
-| holidays | `python -m src.scrape_holidays` | `data/external/holidays/holidays.csv`, `coverage.txt` |
-| osm | `python -m src.collect_osm [--radius 500]` | `data/external/osm/pois.csv`, `camera_poi_counts.csv` |
-| detect | `python -m src.detect_vehicles` (resumable; `--limit N` test mode) | `data/intermediate/detections.parquet` |
-| validate | `python -m src.validate_yolo` | `outputs/validation/` |
-| build | `python -m src.build_dataset` | `data/processed/traffic_dataset.parquet`, `cameras.csv`, `outputs/validation/merge_report.md` |
-| analysis | `python -m src.analysis` | `data/processed/analysis/*.csv`, `findings.json` |
-| schema | `python -m src.write_schema_doc` | `docs/schema.md` |
+Run these in order (add `--limit 500` to `extract`, `inspect` and `detect` for a quick test):
 
-Every stage caches its output. If YOLO is interrupted, re-running continues from the last saved chunk
-of 500 images. Settings (paths, model, thresholds, radius) live in `config.yaml`.
+| Step | Command | Output |
+|---|---|---|
+| 1 download | `python -m src.prepare_images download` | `data/raw/cctv_images.zip`, `data/raw/metadata/cctv_info.csv` |
+| 2 extract | `python -m src.prepare_images extract` | `data/raw/images/<camera>/<camera>_<YYYYMMDD_HHMMSS>.jpg`, `data/intermediate/image_manifest.csv` |
+| 3 inspect | `python -m src.prepare_images inspect` | `data/intermediate/image_index.parquet`, `outputs/inspection/report.md` |
+| 4 external data | `python -m data_import.import_data` (or `weather` / `holidays` / `osm`) | files in `data_import/` |
+| 5 detect | `python -m src.detect_vehicles detect` (resumable) | `data/intermediate/detections.parquet` (~1.5 h on CPU) |
+| 6 validate | `python -m src.detect_vehicles validate` | `outputs/validation/` |
+| 7 examples | `python -m src.detect_vehicles examples` | `assets/annotated/<camera>.jpg` |
+| 8 build | `python -m src.build_dataset` | `data/processed/traffic_dataset.parquet`, `cameras.csv`, `docs/schema.md` |
+| 9 analysis | `python -m src.analysis` | `data/processed/analysis/*.csv`, `findings.json` |
+
+Every step caches its output. If YOLO is interrupted, re-running continues from the last saved chunk
+of 500 images. Settings (folders, model, thresholds, radius) live in `src/helpers.py`.
 
 ## Key decisions
 
@@ -84,7 +81,7 @@ of 500 images. Settings (paths, model, thresholds, radius) live in `config.yaml`
 
 | Source | Access | Notes |
 |---|---|---|
-| BMA CCTV images + `cctv_info.csv` | Course Google Drive (`src/download_data.py`) | 100 cameras, coordinates included |
+| BMA CCTV images + `cctv_info.csv` | Course Google Drive (`src/prepare_images.py download`) | 100 cameras, coordinates included |
 | Open-Meteo Historical Weather API | REST/JSON, one multi-location request | free, non-commercial use, attribution: open-meteo.com |
 | officeholidays.com Thailand 2026 | HTML scraping with BeautifulSoup | Bank of Thailand calendar endpoint was in maintenance on 4 Dec 2026 |
 | OpenStreetMap (Overpass API) | Overpass QL, CSV output | © OpenStreetMap contributors, ODbL |
@@ -96,15 +93,18 @@ saved to the cache paths. The scripts make the same requests themselves when no 
 ## Repository layout
 
 ```
-app.py                    dashboard entry (navigation)
-views/                    dashboard pages 0–7
-utils/                    data loading, chart styling, sidebar filters
-src/                      pipeline stages (see table)
-config.yaml               all settings
+app.py                    dashboard menu (start here: streamlit run app.py)
+dashboard_pages.py        the 8 dashboard pages (one function each)
+dashboard_utils.py        data loading, chart style, sidebar filters
+data_import/              import_data.py + the weather / holiday / OSM files it creates
+src/helpers.py            folders and settings
+src/prepare_images.py     download, extract, image quality checks
+src/detect_vehicles.py    YOLO counting, validation, example pictures
+src/build_dataset.py      cleaning + merging -> final dataset
+src/analysis.py           the five analyses + combined analysis
 data/raw/metadata/        cctv_info.csv
-data/external/            cached weather / holidays / OSM
 data/processed/           final dataset + analysis tables
-outputs/                  inspection report, validation, logs
+outputs/                  inspection report, validation
 docs/                     schema.md, presentation material
 tests/                    pytest: pipeline unit tests + dashboard smoke test
 ```
@@ -125,5 +125,5 @@ not speed or flow. The detector misses many motorcycles and vehicles in dense qu
 
 We used Claude (Anthropic) to write and debug the pipeline and dashboard code, to design the statistical
 comparisons and to draft documentation. All data are real downloads, and every number is computed by the code
-in `src/`. The 40 YOLO reference counts were made by AI-assisted visual inspection, not by a human annotator.
+in `src/` and `data_import/`. The 40 YOLO reference counts were made by AI-assisted visual inspection, not by a human annotator.
 The group reviewed the work and is responsible for the conclusions.

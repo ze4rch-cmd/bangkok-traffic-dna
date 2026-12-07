@@ -1,15 +1,11 @@
-"""Unit tests for the parts of the pipeline where a silent mistake would corrupt results.
-Run:  python -m pytest tests/test_pipeline.py -q      (no data needed)"""
-from datetime import datetime
-
+# Unit tests for the steps where a silent mistake would corrupt results (no data needed).
+#   python -m pytest tests/test_pipeline.py -q
 import numpy as np
 import pandas as pd
 
+from data_import.import_data import classify, haversine_m
 from src.build_dataset import add_traffic_index, add_weather, quality_flags
-from src.collect_osm import classify, haversine_m
-from src.common import parse_timestamp_from_path
-from src.extract_images import NAME_RE
-from pathlib import Path
+from src.prepare_images import NAME_RE
 
 
 def test_zip_name_pattern():
@@ -18,11 +14,6 @@ def test_zip_name_pattern():
     # labels may contain underscores and dashes
     m = NAME_RE.match("939_TF-KP-04-แยกมหาดไทย_แยกมหาดไทย_20260831_205506.jpg")
     assert m and m["cam"] == "939"
-
-
-def test_timestamp_from_standard_path():
-    ts, source = parse_timestamp_from_path(Path("1028/1028_20260825_061012.jpg"))
-    assert ts == datetime(2026, 8, 25, 6, 10, 12) and source.startswith("filename")
 
 
 def test_quality_flags_never_hide_problems():
@@ -57,8 +48,7 @@ def test_weather_uses_the_hour_ending_after_the_photo():
                             "relative_humidity_2m": 70, "precipitation": [0.0, 0.0, 3.0, 0.0],  # 15:00 = rain 14-15h
                             "cloud_cover": 100, "wind_speed_10m": 5, "weather_code": 61,
                             "grid_latitude": 13.7, "grid_longitude": 100.5})
-    cfg = {"drizzle_threshold_mm": 0.1, "rain_threshold_mm": 0.5, "heavy_rain_threshold_mm": 7.6}
-    out = add_weather(images, weather, cfg)
+    out = add_weather(images, weather)
     assert out.loc[0, "rainfall"] == 3.0 and bool(out.loc[0, "is_raining"])
     assert out.loc[0, "weather_condition"] == "moderate_rain"
     assert out.loc[0, "rainfall_prev_hour"] == 0.0
