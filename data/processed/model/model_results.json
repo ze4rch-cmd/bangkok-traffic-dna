@@ -1,0 +1,85 @@
+{
+  "tests": [
+    {
+      "test": "random 20% of images",
+      "r2": 0.617,
+      "mae": 3.64,
+      "mae_if_we_just_guess_average": 6.222
+    },
+    {
+      "test": "whole unseen day (Mon 31 Aug)",
+      "r2": 0.557,
+      "mae": 4.061,
+      "mae_if_we_just_guess_average": 6.371
+    },
+    {
+      "test": "unseen camera spots (5-fold)",
+      "r2": 0.016,
+      "mae": 5.822,
+      "mae_if_we_just_guess_average": 6.238
+    }
+  ],
+  "top_features": [
+    {
+      "feature": "hour",
+      "importance": 0.2865
+    },
+    {
+      "feature": "nearest_university_m",
+      "importance": 0.2193
+    },
+    {
+      "feature": "nearest_mall_m",
+      "importance": 0.1267
+    },
+    {
+      "feature": "day_of_week_num",
+      "importance": 0.102
+    },
+    {
+      "feature": "nearest_school_m",
+      "importance": 0.0779
+    },
+    {
+      "feature": "nearest_station_m",
+      "importance": 0.0509
+    }
+  ],
+  "best_spot_per_business": {
+    "Coffee shop": {
+      "best_spot": "68 In front of bangkokbank Worachak Branch on Worachak Road",
+      "score": 94.5,
+      "open": "07:00-17:00"
+    },
+    "Restaurant": {
+      "best_spot": "599 Surasak Intersection",
+      "score": 94.5,
+      "open": "07:00-18:00"
+    },
+    "Convenience store": {
+      "best_spot": "277 Footbridge near Soi Rang Nam on Phayathai Road",
+      "score": 95.5,
+      "open": "06:00-22:00"
+    },
+    "Pharmacy": {
+      "best_spot": "277 Footbridge near Soi Rang Nam on Phayathai Road",
+      "score": 99.5,
+      "open": "06:00-18:00"
+    },
+    "Street food stall": {
+      "best_spot": "604 Silom-Naradhiwas Intersection",
+      "score": 91.5,
+      "open": "11:00-17:00"
+    },
+    "Stationery / print shop": {
+      "best_spot": "432 Pathum Wan  Intersection",
+      "score": 92.5,
+      "open": "08:00-18:00"
+    },
+    "Bar / pub": {
+      "best_spot": "604 Silom-Naradhiwas Intersection",
+      "score": 95.2,
+      "open": "16:00-22:00"
+    }
+  }
+}

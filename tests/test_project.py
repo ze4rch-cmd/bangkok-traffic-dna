@@ -1,11 +1,20 @@
-# Unit tests for the steps where a silent mistake would corrupt results (no data needed).
-#   python -m pytest tests/test_pipeline.py -q
+# tests:  python -m pytest -q
+# (the website tests at the bottom need the processed data)
+import sys
+from pathlib import Path
+
 import numpy as np
 import pandas as pd
+import pytest
 
-from data_import.import_data import classify, haversine_m
-from src.build_dataset import add_traffic_index, add_weather, quality_flags
-from src.prepare_images import NAME_RE
+ROOT = Path(__file__).resolve().parents[1]
+for p in ("data_collection", "model_training", "streamlit_app", ""):
+    sys.path.insert(0, str(ROOT / p))
+
+from business_model import best_hours  # noqa: E402
+from clean_data import add_traffic_index, add_weather, quality_flags  # noqa: E402
+from collect_images import NAME_RE  # noqa: E402
+from import_data import classify, haversine_m  # noqa: E402
 
 
 def test_zip_name_pattern():
@@ -61,3 +70,29 @@ def test_osm_classification_and_distance():
     assert classify({"amenity": "cafe"}) is None
     # 0.001 degree of latitude is about 111 m
     assert abs(haversine_m(13.75, 100.5, 13.751, 100.5) - 111) < 1
+
+
+def test_best_hours_picks_busiest_window():
+    thing = pd.Series([1, 1, 5, 9, 8, 1, 1], index=range(6, 13))
+    assert best_hours(thing, 3) == (8, 11, 22)
+    assert best_hours(thing, 3, lo=10, hi=12)[0] == 10
+
+
+# ===== website smoke tests =====
+PAGES = ["business_finder", "overview", "traffic_conditions", "weather", "day_of_week", "holidays", "surroundings",
+         "combined", "data_quality"]
+
+
+def test_app_starts():
+    from streamlit.testing.v1 import AppTest
+    at = AppTest.from_file(str(ROOT / "app.py"), default_timeout=120).run()
+    assert not at.exception, [e.value for e in at.exception]
+
+
+@pytest.mark.parametrize("page", PAGES)
+def test_page_runs(page):
+    from streamlit.testing.v1 import AppTest
+    code = (f"import sys\nsys.path[:0] = [{str(ROOT / 'streamlit_app')!r}, {str(ROOT)!r}]\n"
+            f"import all_pages\nall_pages.{page}()")
+    at = AppTest.from_string(code, default_timeout=120).run()
+    assert not at.exception, [e.value for e in at.exception]

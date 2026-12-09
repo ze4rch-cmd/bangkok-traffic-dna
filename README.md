@@ -1,129 +1,90 @@
-# Bangkok Traffic DNA — what shapes traffic at 100 Bangkok CCTV cameras
+# Bangkok Traffic DNA — where should you open your business?
 
-2190513 Data Science (ICE), 2026/1 — final project (Bangkok CCTV Image Analysis).
+2190513 Data Science (ICE), 2026/1, final project (Bangkok CCTV Image Analysis).
 
-We turn **61,319 raw CCTV snapshots** (100 BMA cameras, Tue 25 – Mon 31 Aug 2026, 06:00–21:00, every ~10 min)
-into a structured vehicle dataset with YOLO. We merge it with **three external sources** and analyse five
-factors in an interactive Streamlit dashboard: time & location, weather, day of week, holidays and nearby
-infrastructure.
+We turned **61,319 CCTV snapshots** (100 BMA cameras, Tue 25 to Mon 31 Aug 2026, 06:00–21:00) into vehicle
+counts with YOLO, added **weather** (Open-Meteo API), **Thai holidays** (web scraping) and **nearby places**
+(OpenStreetMap API), and built a **business location model**. For a type of business (coffee shop, restaurant,
+convenience store, pharmacy, street food, stationery, bar) it ranks the 100 camera spots by:
 
-| Component | Where |
-|---|---|
-| Web scraping / APIs (3 sources) | `data_import/import_data.py` — Open-Meteo API, officeholidays.com (Requests + BeautifulSoup), OpenStreetMap Overpass API. The CSV/JSON/HTML files sit in the same folder |
-| 1 · Data engineering | `src/prepare_images.py` → `src/detect_vehicles.py` → `src/build_dataset.py` (cleaning, quality flags, merges with row-count checks, features, camera normalisation) |
-| 2 · Data science | `src/analysis.py` (matched rain-vs-dry comparisons, Wilcoxon / Mann-Whitney tests, bootstrap CIs, k-means camera profiles, threshold robustness) |
-| 3 · Visualisation | `app.py` + `dashboard_pages.py` + `dashboard_utils.py` — Streamlit dashboard, 8 pages, global filters |
-| 4 · Insights | dashboard page 6 (generated from `findings.json`), presentation |
+- **traffic**: predicted vehicles passing (busier = more possible customers)
+- **opening hours**: the busiest block of hours at that spot
+- **nearby places**: schools, offices, stations, hospitals, malls, markets... within 500 m
 
-## Quick start (Windows, VS Code)
+Live website: https://bangkok-traffic-dna.streamlit.app
+
+## Folders
+
+```
+app.py              start the website:  streamlit run app.py
+data_collection/    1. get + clean the data
+    collect_images.py   download, extract, quality check, YOLO counting
+    import_data.py      weather API, holiday scraping, OpenStreetMap API (+ the files it saves, next to it)
+    clean_data.py       merge everything into one table
+model_training/     2. analysis + the business model
+    analysis.py         the 5 factors (time, weather, day of week, holidays, surroundings) + combined
+    business_model.py   traffic prediction model + location scores per business
+streamlit_app/      3. the website
+    app.py              menu
+    all_pages.py        the 9 pages
+    tools.py            loading data, chart style, filters
+    pictures/           one YOLO example picture per camera
+data/               raw/ (images, cctv_info.csv), intermediate/, processed/ (final table, analysis, model), reports/
+docs/               schema.md, architecture diagram
+tests/              python -m pytest -q
+```
+
+## Run it (Windows, VS Code)
 
 ```powershell
-# 1. Python 3.11+ — create a virtual environment in the project folder
 python -m venv .venv
 .venv\Scripts\activate
-pip install -r requirements-pipeline.txt   # full pipeline; requirements.txt = dashboard only
-
-# 2a. Just open the dashboard (if data/processed/ is already included)
+pip install -r requirements.txt            # website only
 streamlit run app.py
-
-# 2b. Or rebuild everything from the raw data (commands in the table below, in order)
 ```
 
-On macOS/Linux use `source .venv/bin/activate`. For GPU: install the CUDA build of PyTorch from
-https://pytorch.org before `pip install -r requirements-pipeline.txt`. YOLO uses the GPU automatically.
+To rebuild everything from the raw data use `pip install -r requirements-pipeline.txt`, then run in order:
 
-## Pipeline
-
-```
-Google Drive zip ─► prepare_images ─► detect_vehicles (YOLO11s) ─┐
-cctv_info.csv ───────────────────────────────────────────────────┤
-Open-Meteo API ─────┐                                            │
-officeholidays.com ─┼─► data_import/import_data ─────────────────┼─► build_dataset ─► analysis ─► Streamlit
-Overpass API ───────┘                                            ┘
-```
-
-Run these in order (add `--limit 500` to `extract`, `inspect` and `detect` for a quick test):
-
-| Step | Command | Output |
+| Step | Command | Makes |
 |---|---|---|
-| 1 download | `python -m src.prepare_images download` | `data/raw/cctv_images.zip`, `data/raw/metadata/cctv_info.csv` |
-| 2 extract | `python -m src.prepare_images extract` | `data/raw/images/<camera>/<camera>_<YYYYMMDD_HHMMSS>.jpg`, `data/intermediate/image_manifest.csv` |
-| 3 inspect | `python -m src.prepare_images inspect` | `data/intermediate/image_index.parquet`, `outputs/inspection/report.md` |
-| 4 external data | `python -m data_import.import_data` (or `weather` / `holidays` / `osm`) | files in `data_import/` |
-| 5 detect | `python -m src.detect_vehicles detect` (resumable) | `data/intermediate/detections.parquet` (~1.5 h on CPU) |
-| 6 validate | `python -m src.detect_vehicles validate` | `outputs/validation/` |
-| 7 examples | `python -m src.detect_vehicles examples` | `assets/annotated/<camera>.jpg` |
-| 8 build | `python -m src.build_dataset` | `data/processed/traffic_dataset.parquet`, `cameras.csv`, `docs/schema.md` |
-| 9 analysis | `python -m src.analysis` | `data/processed/analysis/*.csv`, `findings.json` |
+| 1 | `python data_collection/collect_images.py download` | `data/raw/cctv_images.zip`, `cctv_info.csv` |
+| 2 | `python data_collection/collect_images.py extract` | `data/raw/images/...` |
+| 3 | `python data_collection/collect_images.py inspect` | `data/intermediate/image_index.parquet`, `data/reports/inspection/` |
+| 4 | `python data_collection/import_data.py` | weather / holiday / OSM files in `data_collection/` |
+| 5 | `python data_collection/collect_images.py detect` | `data/intermediate/detections.parquet` (~1.5 h on CPU, can resume) |
+| 6 | `python data_collection/collect_images.py validate` | `data/reports/validation/` |
+| 7 | `python data_collection/collect_images.py examples` | `streamlit_app/pictures/` |
+| 8 | `python data_collection/clean_data.py` | `data/processed/traffic_dataset.parquet`, `cameras.csv` |
+| 9 | `python model_training/analysis.py` | `data/processed/analysis/` |
+| 10 | `python model_training/business_model.py` | `data/processed/model/` |
 
-Every step caches its output. If YOLO is interrupted, re-running continues from the last saved chunk
-of 500 images. Settings (folders, model, thresholds, radius) live in `src/helpers.py`.
+Add `--limit 500` to steps 2, 3 and 5 for a quick test.
+
+## The business model
+
+A gradient-boosting regressor (scikit-learn) predicts vehicles per snapshot from hour, day, rain, temperature
+and what is near the camera. Tests: random 20% of images R² 0.62 (error 3.6 vehicles vs 6.2 for guessing the
+average); a whole unseen day R² 0.56; unseen camera spots R² ≈ 0. So it is good at the hourly pattern of
+the 100 known spots, but cannot predict a brand-new street, and it only ranks those 100 spots.
+Score = traffic part + nearby-places part (you choose the balance on the website).
+Vehicles passing are not the same as customers walking in: use it as a first filter.
 
 ## Key decisions
 
-- **File names, not OCR, give the timestamps.** Every file is named `<camera>_<label>_<YYYYMMDD_HHMMSS>`.
-  Overlay clocks are not reliable: one camera's overlay shows *01 Feb 1970*.
-- **Nothing is deleted.** Bad images are flagged: `blank` (504 white frames, network-wide 07:15–08:45),
-  `frozen` (550, near-identical to the previous frame), `no_signal` (33 test-pattern frames). Their vehicle counts
-  stay **NA, never 0**.
-- **YOLO11s, 416 px, confidence 0.07.** It was chosen by timing and by checking against reference counts on
-  40 stratified images. At the default 0.25 threshold YOLO found only 29% of vehicles; at 0.07 it finds ~71%,
-  with rank correlation 0.81. Counts at 0.05 / 0.10 / 0.25 are also stored, and the headline results are
-  re-computed with each (`robustness_thresholds.csv`).
-- **Camera normalisation.** `relative_density` = image count ÷ the camera's median daytime count, so a
-  narrow side-street camera and a wide junction camera can be compared.
-- **Fair weather comparison.** Rainy vs dry images are compared inside the same camera × hour × weekday/weekend
-  cell. Drizzle (0.1–0.5 mm/h) is left out of those tests.
-- **Holidays.** The scraped calendar shows no holiday in 25–31 Aug 2026. The dashboard reports this instead
-  of inventing a comparison.
-
-## Data sources
-
-| Source | Access | Notes |
-|---|---|---|
-| BMA CCTV images + `cctv_info.csv` | Course Google Drive (`src/prepare_images.py download`) | 100 cameras, coordinates included |
-| Open-Meteo Historical Weather API | REST/JSON, one multi-location request | free, non-commercial use, attribution: open-meteo.com |
-| officeholidays.com Thailand 2026 | HTML scraping with BeautifulSoup | Bank of Thailand calendar endpoint was in maintenance on 4 Dec 2026 |
-| OpenStreetMap (Overpass API) | Overpass QL, CSV output | © OpenStreetMap contributors, ODbL |
-
-In our build environment, direct requests to Open-Meteo and Overpass were blocked or rate-limited. The cached
-responses were fetched with the *identical* request through a browser and checked with SHA-256 before being
-saved to the cache paths. The scripts make the same requests themselves when no cache exists.
-
-## Repository layout
-
-```
-app.py                    dashboard menu (start here: streamlit run app.py)
-dashboard_pages.py        the 8 dashboard pages (one function each)
-dashboard_utils.py        data loading, chart style, sidebar filters
-data_import/              import_data.py + the weather / holiday / OSM files it creates
-src/helpers.py            folders and settings
-src/prepare_images.py     download, extract, image quality checks
-src/detect_vehicles.py    YOLO counting, validation, example pictures
-src/build_dataset.py      cleaning + merging -> final dataset
-src/analysis.py           the five analyses + combined analysis
-data/raw/metadata/        cctv_info.csv
-data/processed/           final dataset + analysis tables
-outputs/                  inspection report, validation
-docs/                     schema.md, presentation material
-tests/                    pytest: pipeline unit tests + dashboard smoke test
-```
-
-## Tests
-
-```powershell
-python -m pytest -q
-```
+- Timestamps come from file names (one camera's on-screen clock says 1970).
+- Nothing is deleted: 504 blank, 550 frozen and 33 test-pattern frames are flagged and their counts stay NA, not 0.
+- YOLO11s at confidence 0.07 (the default 0.25 found only 29% of vehicles in our 40-image check; 0.07 finds ~71%).
+- `relative_density` = count ÷ that camera's normal count, so different camera views can be compared.
+- Rain vs dry is compared inside the same camera, hour and weekday/weekend.
+- No holiday falls in the CCTV week, so the holiday effect is reported as not measurable.
 
 ## Limitations
 
-The data covers one week in the rainy season, so each weekday appears once. Snapshots measure visible vehicles,
-not speed or flow. The detector misses many motorcycles and vehicles in dense queues. Weather comes from a
-~9 km grid (9 cells for 100 cameras). OSM is incomplete. All results are correlations.
+One week in the rainy season; snapshots show visible vehicles, not speed or people; YOLO misses many motorcycles;
+weather is on a ~9 km grid; OpenStreetMap is incomplete; everything is correlation, not cause.
 
 ## Generative AI disclosure
 
-We used Claude (Anthropic) to write and debug the pipeline and dashboard code, to design the statistical
-comparisons and to draft documentation. All data are real downloads, and every number is computed by the code
-in `src/` and `data_import/`. The 40 YOLO reference counts were made by AI-assisted visual inspection, not by a human annotator.
-The group reviewed the work and is responsible for the conclusions.
+We used Claude (Anthropic) to write and debug the code, design the statistics and the business model, and draft
+documentation. All data are real downloads and every number is computed by the code here. The 40 YOLO reference
+counts came from AI-assisted inspection, not a human annotator. The group reviewed the work and owns the conclusions.

@@ -1,0 +1,4 @@
+test,r2,mae,mae_if_we_just_guess_average
+random 20% of images,0.617,3.64,6.222
+whole unseen day (Mon 31 Aug),0.557,4.061,6.371
+unseen camera spots (5-fold),0.016,5.822,6.238

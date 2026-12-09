@@ -1,5 +1,5 @@
-# Dashboard helpers: data loading, chart style, sidebar filters.
-# The dashboard only reads the processed files - it never runs YOLO.
+# website helpers: loading data, chart style, sidebar filters
+# (the website only reads finished files, it never runs YOLO)
 import json
 from pathlib import Path
 
@@ -7,11 +7,13 @@ import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 PROCESSED = ROOT / "data" / "processed"
 ANALYSIS = PROCESSED / "analysis"
-IMPORT_DIR = ROOT / "data_import"
-VALIDATION = ROOT / "outputs" / "validation"
+MODEL = PROCESSED / "model"
+IMPORT_DIR = ROOT / "data_collection"
+VALIDATION = ROOT / "data" / "reports" / "validation"
+PICS = ROOT / "streamlit_app" / "pictures"
 
 CATEGORIES = ["school", "university", "mall", "office", "hospital", "station", "market", "nightlife"]
 VEHICLES = ["car", "motorcycle", "bus", "truck"]
@@ -19,7 +21,6 @@ COUNT_COLS = [f"{v}_count" for v in VEHICLES]
 DAY_ORDER = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 WEATHER_ORDER = ["dry", "drizzle", "light_rain", "moderate_rain", "heavy_rain"]
 
-# colours
 TEAL, NAVY, AMBER, RED, GREY = "#0E7C86", "#14212B", "#F2A541", "#D1495B", "#8A99A6"
 VEHICLE_COLORS = {"car": "#2563EB", "motorcycle": "#F2A541", "bus": "#10A37F", "truck": "#7C5CC4"}
 WEATHER_COLORS = {"dry": "#E8B04B", "drizzle": "#9CC7D9", "light_rain": "#4F9FC4", "moderate_rain": "#2B6E9E",
@@ -31,7 +32,7 @@ CATEGORY_COLORS = {"school": "#E07A5F", "university": "#9C6ADE", "mall": "#E5A00
 SEQ_SCALE = ["#F1F7F8", "#BFE0E3", "#6FB8C0", "#0E7C86", "#0B4F57"]
 DIV_SCALE = ["#2B6E9E", "#9CC7D9", "#F5F5F5", "#F2C18B", "#D1495B"]
 
-# columns the dashboard needs (keeps memory low on Streamlit Cloud)
+# only the columns we need (saves memory on streamlit cloud)
 COLUMNS = [
     "image_id", "image_path", "camera_id", "camera_name", "camera_name_th", "latitude", "longitude",
     "timestamp", "date", "hour", "minute_of_day", "day_of_week", "is_weekend", "time_period", "light_condition",
@@ -44,7 +45,7 @@ COLUMNS = [
 ]
 
 
-# ---------------------------------------------------------------- loading
+# ===== loading =====
 def require(path):
     if not path.exists():
         st.error(f"Missing file: `{path.relative_to(ROOT)}`. Run the pipeline first (see README).")
@@ -76,6 +77,17 @@ def load_pois():
 
 
 @st.cache_data
+def load_prediction():
+    temp = pd.read_csv(require(MODEL / "predicted_traffic.csv"), dtype={"camera_id": str})
+    return temp
+
+
+@st.cache_data
+def load_pairs():
+    return pd.read_csv(require(IMPORT_DIR / "camera_poi_pairs.csv"), dtype={"camera_id": str})
+
+
+@st.cache_data
 def load_table(name):
     return pd.read_csv(require(ANALYSIS / name))
 
@@ -85,7 +97,7 @@ def load_findings():
     return json.loads(require(ANALYSIS / "findings.json").read_text(encoding="utf-8"))
 
 
-# ---------------------------------------------------------------- charts
+# ===== charts =====
 def style(fig, height=380, legend=True):
     fig.update_layout(
         height=height, margin=dict(l=10, r=10, t=44, b=10), font=dict(family="Inter, sans-serif", size=13, color=NAVY),
@@ -109,36 +121,35 @@ def map_layout(fig, height, zoom=11.2):
 
 
 def camera_map(cams, color, size, hover, height=520):
-    # coloured + sized camera dots (go.Scattermap renders more reliably than px.scatter_map)
-    text = cams["location_en"].fillna("").astype(str) + "<br>" + cams[hover].astype(str).apply(
+    # px.scatter_map didn't show up, go.Scattermap works
+    txt = cams["location_en"].fillna("").astype(str) + "<br>" + cams[hover].astype(str).apply(
         lambda r: "<br>".join(f"{k}: {v}" for k, v in r.items()), axis=1)
-    sv = cams[size].astype(float)
-    marker = dict(color=cams[color].astype(float), colorscale=SEQ_SCALE, showscale=True,
-                  size=7 + 14 * (sv - sv.min()) / max(sv.max() - sv.min(), 1e-9),
+    sz = cams[size].astype(float)
+    dots = dict(color=cams[color].astype(float), colorscale=SEQ_SCALE, showscale=True,
+                  size=7 + 14 * (sz - sz.min()) / max(sz.max() - sz.min(), 1e-9),
                   colorbar=dict(thickness=10, len=0.6, title=dict(text=color.replace("_", " "))))
-    fig = go.Figure(go.Scattermap(lat=cams["latitude"], lon=cams["longitude"], mode="markers", marker=marker,
-                                  text=text, hovertemplate="%{text}<extra></extra>", showlegend=False))
+    fig = go.Figure(go.Scattermap(lat=cams["latitude"], lon=cams["longitude"], mode="markers", marker=dots,
+                                  text=txt, hovertemplate="%{text}<extra></extra>", showlegend=False))
     return map_layout(fig, height)
 
 
 def shares(df, by):
-    # share of each vehicle type per group, in long format for stacked bars
-    comp = df.groupby(by, observed=True)[COUNT_COLS].sum()
-    comp = comp.div(comp.sum(axis=1), axis=0).reset_index().melt(by, var_name="vehicle", value_name="share")
-    comp["vehicle"] = comp["vehicle"].str.replace("_count", "")
-    return comp
+    temp = df.groupby(by, observed=True)[COUNT_COLS].sum()
+    temp = temp.div(temp.sum(axis=1), axis=0).reset_index().melt(by, var_name="vehicle", value_name="share")
+    temp["vehicle"] = temp["vehicle"].str.replace("_count", "")
+    return temp
 
 
 def day_hour_heat(df, value):
-    heat = df.pivot_table(index="day_of_week", columns="hour", values=value, aggfunc="mean", observed=True)
-    return heat.reindex([d for d in DAY_ORDER if d in heat.index])
+    pog = df.pivot_table(index="day_of_week", columns="hour", values=value, aggfunc="mean", observed=True)
+    return pog.reindex([d for d in DAY_ORDER if d in pog.index])
 
 
 def week_label(is_weekend):
     return is_weekend.map({True: "Weekend", False: "Weekday"})
 
 
-# ---------------------------------------------------------------- filters (shared by every page)
+# ===== filters (shared by every page) =====
 def sidebar_filters(df):
     st.sidebar.markdown("### Filters")
     st.sidebar.caption("Apply to every page. Only usable images are analysed.")
@@ -151,23 +162,23 @@ def sidebar_filters(df):
     area = st.sidebar.multiselect("Near (within 500 m)", CATEGORIES, default=[], key="f_area",
                                   help="Keep cameras that have at least one of these within 500 m.")
     names = df.drop_duplicates("camera_id").sort_values("camera_name")
-    labels = {r.camera_id: f"{r.camera_id} · {r.camera_name}"[:60] for r in names.itertuples()}
-    cams = st.sidebar.multiselect("Cameras", list(labels), default=[], key="f_cams",
-                                  format_func=lambda c: labels[c], help="Empty = all cameras")
+    lbl = {r.camera_id: f"{r.camera_id} · {r.camera_name}"[:60] for r in names.itertuples()}
+    cams = st.sidebar.multiselect("Cameras", list(lbl), default=[], key="f_cams",
+                                  format_func=lambda c: lbl[c], help="Empty = all cameras")
     vehicle = st.sidebar.selectbox("Vehicle type", ["all"] + VEHICLES, key="f_vehicle")
     st.sidebar.caption("Holiday filter: no public holiday falls inside the 25–31 Aug 2026 window, so it is omitted.")
 
-    mask = (df["is_usable"] & df["date"].between(*date_range) & df["hour"].between(*hours)
+    keep = (df["is_usable"] & df["date"].between(*date_range) & df["hour"].between(*hours)
             & df["day_of_week"].astype(str).isin(days) & df["weather_condition"].isin(weather))
     if area:
-        mask &= df[[f"near_{a}" for a in area]].any(axis=1)
+        keep &= df[[f"near_{a}" for a in area]].any(axis=1)
     if cams:
-        mask &= df["camera_id"].isin(cams)
-    out = df[mask].copy()
+        keep &= df["camera_id"].isin(cams)
+    thing = df[keep].copy()
     if vehicle != "all":
-        out["total_vehicles"] = out[f"{vehicle}_count"]
-    st.sidebar.markdown(f"**{len(out):,}** images · **{out['camera_id'].nunique()}** cameras selected")
-    return out
+        thing["total_vehicles"] = thing[f"{vehicle}_count"]
+    st.sidebar.markdown(f"**{len(thing):,}** images · **{thing['camera_id'].nunique()}** cameras selected")
+    return thing
 
 
 def filtered_data():

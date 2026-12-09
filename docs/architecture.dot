@@ -8,15 +8,16 @@ digraph G {
     om [label="Open-Meteo API\nhourly weather", fillcolor="#FDF0DC"];
     hol [label="officeholidays.com\nscraped · BeautifulSoup", fillcolor="#FDF0DC"];
     osm [label="OpenStreetMap\nOverpass API · 3,574 POIs", fillcolor="#FDF0DC"]; }
-  subgraph cluster_de { label="1 · Data engineering"; fontname="Helvetica-Bold"; fontsize=13; color="#D5DDE3"; style="rounded";
+  subgraph cluster_de { label="1 · data_collection/"; fontname="Helvetica-Bold"; fontsize=13; color="#D5DDE3"; style="rounded";
     ext [label="Extract & rename\nmanifest", fillcolor="white"];
     ins [label="Quality inspection\nblank · frozen · no-signal\nbrightness · blur", fillcolor="white"];
     yolo [label="YOLO11s vehicle counts\nresumable · validated", fillcolor="white"];
     build [label="Clean · merge · features\ncamera-normalised density", fillcolor="white"]; }
-  subgraph cluster_ds { label="2 · Data science"; fontname="Helvetica-Bold"; fontsize=13; color="#D5DDE3"; style="rounded";
-    ana [label="Matched comparisons\nstatistical tests · k-means\nrobustness checks", fillcolor="white"]; }
-  dash [label="3 · Streamlit dashboard\n8 pages · global filters", fillcolor="#0E7C86", fontcolor="white", color="#0E7C86"];
-  ins2 [label="4 · Insights\n& applications", fillcolor="#14212B", fontcolor="white", color="#14212B"];
+  subgraph cluster_ds { label="2 · model_training/"; fontname="Helvetica-Bold"; fontsize=13; color="#D5DDE3"; style="rounded";
+    ana [label="Analysis: matched comparisons\nstatistical tests · k-means", fillcolor="white"];
+    biz [label="Business model: traffic prediction\n+ location scores per business", fillcolor="white"]; }
+  dash [label="3 · streamlit_app/\n9 pages · business finder", fillcolor="#0E7C86", fontcolor="white", color="#0E7C86"];
+  ins2 [label="4 · Where to open\na business", fillcolor="#14212B", fontcolor="white", color="#14212B"];
   zip -> ext -> ins -> yolo -> build; meta -> build; om -> build; hol -> build; osm -> build;
-  build -> ana -> dash -> ins2;
+  build -> ana -> dash -> ins2; build -> biz -> dash;
 }

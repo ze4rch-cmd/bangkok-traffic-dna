@@ -3,7 +3,7 @@ data/raw/images/
 data/raw/*.zip
 data/intermediate/
 *.pt
-outputs/logs/
+streamlit_app/__pycache__/
 runs/
 __pycache__/
 *.pyc
