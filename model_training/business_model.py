@@ -86,10 +86,11 @@ def importance(model, ok):
 
 def predict_week(model, ok):
     # a normal weekday + weekend day, dry and rainy, at every camera spot, 06:00-21:00
+    # holiday: no holiday in our week, so we use the sunday pattern as a stand-in
     spots = ok.groupby("camera_id")[PLACE_STUFF].first()
     temps = ok.groupby("hour")["temperature"].median()
     stuff = []
-    for day_type, days in [("weekday", [0, 1, 2, 3, 4]), ("weekend", [5, 6])]:
+    for day_type, days in [("weekday", [0, 1, 2, 3, 4]), ("weekend", [5, 6]), ("holiday", [6])]:
         for wx, mm in [("dry", 0.0), ("rain", 3.0)]:
             for d in days:
                 for h in range(6, 22):
@@ -124,7 +125,11 @@ def rank_spots(pred, cams, pairs, kind, open_len=None, day_type="weekday", weath
     weights = places or info["places"]
     lo, hi = info["range"]
     open_len = open_len or info["hours"]
-    p = pred[(pred["day_type"] == day_type) & (pred["weather"] == weather)]
+    # day_type / weather can be 1 option or a list -> average of the picked ones
+    days = [day_type] if isinstance(day_type, str) else list(day_type)
+    wxs = [weather] if isinstance(weather, str) else list(weather)
+    p = pred[pred["day_type"].isin(days) & pred["weather"].isin(wxs)]
+    p = p.groupby(["camera_id", "hour"], as_index=False)["predicted"].mean()
     stuff = []
     for cam, temp in p.groupby("camera_id"):
         prof = temp.set_index("hour")["predicted"]

@@ -86,56 +86,69 @@ def business_finder():
 
     c1, c2, c3 = st.columns([1.3, 1, 1])
     kind = c1.selectbox("Type of business", list(BUSINESSES))
-    day_type = c2.radio("Days", ["weekday", "weekend"], horizontal=True, format_func=str.capitalize)
-    wx = c3.radio("Weather", ["dry", "rain"], horizontal=True, format_func=str.capitalize)
+    days = c2.multiselect("Days", ["weekday", "weekend", "holiday"], default=["weekday"], format_func=str.capitalize,
+                          help="Pick 1 or more, the model averages them")
+    wx = c3.multiselect("Weather", ["dry", "rain"], default=["dry"], format_func=str.capitalize,
+                        help="Pick 1 or both, the model averages them")
+    days = days or ["weekday", "weekend", "holiday"]   # nothing picked = all of them
+    wx = wx or ["dry", "rain"]
+    if "holiday" in days:
+        st.caption("Holiday: no holiday fell in our CCTV week, so the model uses the Sunday pattern as a stand-in.")
     info = BUSINESSES[kind]
     c1, c2 = st.columns(2)
     open_len = c1.slider("Hours open per day", 3, 16, info["hours"], key=f"len_{kind}")
     tw = c2.slider("What matters more?  traffic  ←→  nearby places", 0, 100, 50, key="tw",
                    help="0 = only nearby places count, 100 = only traffic counts") / 100
-    with st.expander("Change which nearby places help this business"):
+    with st.expander("Change how much each nearby place would help this business"):
         cols = st.columns(4)
-        weights = {cat: cols[i % 4].slider(cat, 0, 3, info["places"].get(cat, 0), key=f"w_{kind}_{cat}")
+        weights = {cat: cols[i % 4].slider(cat, 0, 3, info["places"].get(cat, 0), key=f"w_{kind}_{cat}",
+                                           help="0 = doesn't help, 3 = helps a lot")
                    for i, cat in enumerate(CATEGORIES)}
     if not any(weights.values()):
         weights = info["places"]
 
-    pog = rank_spots(pred, cams, pairs, kind, open_len, day_type, wx, tw, weights)
+    pog = rank_spots(pred, cams, pairs, kind, open_len, days, wx, tw, weights)
+    pog["rank"] = range(1, len(pog) + 1)
     best = pog.iloc[0]
     st.markdown("##### Best spot")
-    a, b, c, d = st.columns([2.2, 1, 1, 1])
+    a, b, c, d = st.columns([1.9, 0.7, 1, 1.6])
     a.metric("Location", f"{best['camera_id']} · {str(best['location_en'])[:34]}")
     b.metric("Score (0-100)", f"{best['score']:.0f}")
     c.metric("Open", f"{int(best['open_from']):02d}:00–{int(best['open_to']):02d}:00")
-    d.metric("Vehicles passing / snapshot", f"{best['vehicles_per_hour']:.1f}",
-             help="Predicted vehicles visible in a camera snapshot during the opening hours")
+    d.metric("Average vehicles passing / snapshot", f"{best['vehicles_per_hour']:.1f}",
+             help="Predicted vehicles visible in a camera snapshot, averaged over the opening hours")
     st.success(f"**Why here:** busier than {best['traffic_score']:.0f}% of spots during those hours, and more useful "
                f"places nearby than {best['place_score']:.0f}% of spots. Closest: {best['useful_places_nearby']}.")
 
     left, right = st.columns([1.2, 1])
-    with left:
-        st.markdown("##### All 100 spots (bigger + darker = better for this business)")
-        m = pog.copy()
-        m["rank"] = range(1, len(m) + 1)
-        show(camera_map(m, "score", "score", ["camera_id", "rank", "score", "open_from", "open_to"], 460))
-    with right:
-        st.markdown("##### Top 10")
-        top = pog.head(10).copy()
-        top.insert(0, "rank", range(1, len(top) + 1))
+    with right:   # table first, so the map knows which row is picked
+        st.markdown("##### Top 20 · click a row to see it on the map")
+        top = pog.head(20).copy()
         top["hours"] = top.apply(lambda r: f"{int(r['open_from']):02d}–{int(r['open_to']):02d}", axis=1)
-        st.dataframe(top[["rank", "camera_id", "location_en", "score", "hours", "vehicles_per_hour"]].rename(
-            columns={"location_en": "location", "vehicles_per_hour": "vehicles"}).round(1),
-            hide_index=True, width="stretch", height=400)
+        pick = st.dataframe(
+            top[["rank", "camera_id", "location_en", "score", "hours", "vehicles_per_hour"]].rename(
+                columns={"location_en": "location", "vehicles_per_hour": "avg vehicles"}).round(1),
+            hide_index=True, width="stretch", height=420, on_select="rerun", selection_mode="single-row",
+            key=f"top_{kind}")
+        rows = pick.selection.rows if pick is not None else []
+        row = top.iloc[rows[0]] if rows else best
+    with left:
+        st.markdown(f"##### All 100 spots · highlighted: #{int(row['rank'])} {row['camera_id']}")
+        fig = camera_map(pog, "score", "score", ["camera_id", "rank", "score", "open_from", "open_to"], 470)
+        fig.add_trace(go.Scattermap(
+            lat=[row["latitude"]], lon=[row["longitude"]], mode="markers+text",
+            marker=dict(size=26, color=RED, opacity=0.9), text=[f"#{int(row['rank'])}"],
+            textposition="top right", textfont=dict(size=16, color=RED), showlegend=False,
+            hovertemplate=f"#{int(row['rank'])} · {row['camera_id']} · {str(row['location_en'])[:40]}<extra></extra>"))
+        show(fig)
 
-    st.markdown("##### Look closer at one spot")
-    labels = {r.camera_id: f"#{i + 1} · {r.camera_id} · {str(r.location_en)[:45]}" for i, r in enumerate(pog.head(20).itertuples())}
-    cam = st.selectbox("Spot", list(labels), format_func=labels.get)
-    row = pog[pog["camera_id"] == cam].iloc[0]
+    st.markdown(f"##### Look closer: #{int(row['rank'])} · {row['camera_id']} · {str(row['location_en'])[:50]}")
     c1, c2 = st.columns([1.3, 1])
     with c1:
-        temp = pred[(pred["camera_id"] == cam) & (pred["weather"] == wx)]
+        temp = (pred[(pred["camera_id"] == row["camera_id"]) & pred["weather"].isin(wx)]
+                .groupby(["day_type", "hour"], as_index=False)["predicted"].mean())
         fig = px.line(temp, x="hour", y="predicted", color="day_type", markers=True,
-                      color_discrete_map={"weekday": TEAL, "weekend": AMBER},
+                      color_discrete_map={"weekday": TEAL, "weekend": AMBER, "holiday": "#9C6ADE"},
                       labels={"predicted": "Predicted vehicles per snapshot", "hour": "Hour"},
                       title="Predicted traffic through the day")
         fig.add_vrect(x0=row["open_from"] - 0.5, x1=row["open_to"] - 0.5, fillcolor=TEAL, opacity=0.1, line_width=0,
